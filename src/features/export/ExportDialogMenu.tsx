@@ -81,7 +81,7 @@ function ExportActionCard({
       disabled={locked}
       onClick={onClick}
       className={cn(
-        "group relative flex min-h-[130px] flex-col justify-center overflow-hidden rounded-3xl border border-border/50 bg-card p-6 pl-[136px] text-left text-card-foreground shadow-sm transition-all duration-500",
+        "group relative flex min-h-[130px] items-center gap-4 overflow-hidden rounded-3xl border border-border/50 bg-card p-6 text-left text-card-foreground shadow-sm transition-all duration-500",
         locked
           ? "cursor-not-allowed opacity-70"
           : cn(
@@ -100,7 +100,7 @@ function ExportActionCard({
       />
       <div
         className={cn(
-          "pointer-events-none absolute left-6 top-1/2 h-24 w-24 -translate-y-1/2 drop-shadow-xl transition-transform duration-500 will-change-transform",
+          "pointer-events-none relative size-16 shrink-0 drop-shadow-xl transition-transform duration-500 will-change-transform sm:size-24",
           locked
             ? "-rotate-6 scale-[1.05] opacity-80"
             : "-rotate-6 group-hover:-rotate-3 group-hover:scale-[1.1]"
@@ -108,7 +108,7 @@ function ExportActionCard({
       >
         <Icon className="h-full w-full object-contain" isLoading={busy} />
       </div>
-      <div className="pointer-events-none relative z-10 flex flex-col">
+      <div className="pointer-events-none relative z-10 flex min-w-0 flex-col">
         <h3 className="mb-1.5 text-[17px] font-semibold tracking-tight text-foreground/90 transition-colors">
           {title}
         </h3>

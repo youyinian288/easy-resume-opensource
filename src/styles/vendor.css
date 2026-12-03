@@ -1,0 +1,4 @@
+/* Entry for editor-only vendor styles. See tailwind.vendor.config.ts. */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;

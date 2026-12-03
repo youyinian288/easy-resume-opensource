@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://resume.zijingling.cn/zh</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/classic</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/classic" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/classic</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/classic" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/modern</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/modern" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/modern</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/modern" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/left-right</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/left-right" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/left-right</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/left-right" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/timeline</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/timeline" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/timeline</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/timeline" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/minimalist</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/minimalist" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/minimalist</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/minimalist" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/elegant</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/elegant" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/elegant</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/elegant" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/creative</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/creative" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/creative</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/creative" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/editorial</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/editorial" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/editorial</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/editorial" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/templates/swiss</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/swiss" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/templates/swiss</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/swiss" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/features</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/features</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/features/markdown-to-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/markdown-to-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/features/markdown-to-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/markdown-to-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/features/pdf-resume-import</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/pdf-resume-import" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/features/pdf-resume-import</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/pdf-resume-import" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/features/ai-resume-optimizer</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/features/ai-resume-optimizer</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/features/free-no-login-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/features/free-no-login-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/guides</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/guides/ats-resume-guide</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/guides/ats-resume-guide</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/guides/star-method-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/guides/star-method-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/guides/fresh-graduate-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/guides/fresh-graduate-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/guides/tech-developer-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/guides/tech-developer-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/guides/resume-pdf-export-tips</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/guides/resume-pdf-export-tips</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/student-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/student-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/student-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/student-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/student-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/student-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/developer-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/developer-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/developer-resume</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/developer-resume" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/examples</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/examples" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/examples" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/examples" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/examples</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/examples" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/examples" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/examples" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/zh/about</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/about" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/about</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/about" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/resume-builder</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/resume-builder" />
+  </url>
+  <url>
+    <loc>https://resume.zijingling.cn/en/cv-maker</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/cv-maker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/cv-maker" />
+  </url>
+</urlset>

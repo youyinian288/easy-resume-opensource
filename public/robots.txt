@@ -1,0 +1,101 @@
+# Public pages are open to search engines and AI answer engines. Private
+# paths stay disallowed and are additionally protected by authentication.
+
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# OpenAI
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Anthropic
+User-agent: Claude-SearchBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: Claude-User
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+User-agent: Perplexity-User
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Kimi
+User-agent: Kimi-SearchBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Google
+User-agent: Googlebot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Microsoft
+User-agent: bingbot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Baidu
+User-agent: Baiduspider
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# ByteDance
+User-agent: Bytespider
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Sogou
+User-agent: Sogou web spider
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# Naver
+User-agent: Yeti
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+
+# GPTBot and ClaudeBot are model-training crawlers, not required for ChatGPT or
+# Claude search. They are allowed through the wildcard group above.
+
+Sitemap: https://resume.zijingling.cn/sitemap.xml

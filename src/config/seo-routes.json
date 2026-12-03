@@ -1,0 +1,30 @@
+{
+  "locales": ["zh", "en"],
+  "templates": [
+    "classic",
+    "modern",
+    "left-right",
+    "timeline",
+    "minimalist",
+    "elegant",
+    "creative",
+    "editorial",
+    "swiss"
+  ],
+  "features": [
+    "markdown-to-resume",
+    "pdf-resume-import",
+    "ai-resume-optimizer",
+    "free-no-login-resume"
+  ],
+  "guides": [
+    "ats-resume-guide",
+    "star-method-resume",
+    "fresh-graduate-resume",
+    "tech-developer-resume",
+    "resume-pdf-export-tips"
+  ],
+  "solutions": ["student-resume", "developer-resume", "examples"],
+  "enSolutions": ["resume-builder", "cv-maker"],
+  "staticPages": ["about"]
+}

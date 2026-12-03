@@ -1,0 +1,55 @@
+import { useState } from "react";
+import { motion } from "framer-motion";
+import { Braces } from "lucide-react";
+import { cn } from "@/shared/utils/formatters";
+import type { Translator } from "@/i18n/LocaleProvider";
+import { Button } from "@/design-system/Button";
+import { PdfIcon } from "@/features/common/icons/DocumentIcons";
+
+export function ImportTriggerButton({
+  onClick,
+  t,
+}: {
+  onClick: () => void;
+  t: Translator;
+}) {
+  const [hovered, setHovered] = useState(false);
+
+  return (
+    <motion.div
+      onHoverStart={() => setHovered(true)}
+      onHoverEnd={() => setHovered(false)}
+      whileHover={{ scale: 1.02 }}
+      whileTap={{ scale: 0.98 }}
+      transition={{ type: "spring", stiffness: 400, damping: 17 }}
+    >
+      <Button
+        onClick={onClick}
+        variant="outline"
+        className={cn(
+          "relative h-10 overflow-hidden px-4 font-medium transition-all duration-300",
+          "border-border/60 bg-background hover:border-primary/50 hover:bg-accent/50 hover:shadow-sm",
+          "dark:border-border/40 dark:hover:border-primary/40",
+        )}
+      >
+        <div className="flex items-center gap-2">
+          <div className="relative h-5 w-5 overflow-hidden">
+            <motion.div
+              animate={{ y: hovered ? -20 : 0 }}
+              transition={{ type: "spring", stiffness: 300, damping: 20 }}
+              className="flex flex-col"
+            >
+              <div className="flex h-5 w-5 items-center justify-center">
+                <Braces className="h-4 w-4 text-blue-500" />
+              </div>
+              <div className="flex h-5 w-5 items-center justify-center">
+                <PdfIcon className="h-4 w-4 text-red-500" />
+              </div>
+            </motion.div>
+          </div>
+          <span className="relative z-10">{t("dashboard.resumes.import")}</span>
+        </div>
+      </Button>
+    </motion.div>
+  );
+}

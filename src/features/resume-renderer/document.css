@@ -1,0 +1,105 @@
+.resume-sheet {
+  width: 100%;
+  font-size: var(--body-size);
+}
+
+div.resume-sheet {
+  display: flex;
+  flex-direction: column;
+}
+
+.resume-section { margin-top: var(--section-gap); }
+.resume-heading {
+  margin-bottom: var(--row-gap);
+  padding-bottom: .5rem;
+  color: var(--ink);
+  border-bottom: 1px solid currentColor;
+  font-size: var(--heading);
+  font-weight: 700;
+}
+
+.resume-entry { margin-top: var(--row-gap); font-size: var(--subheading); }
+.resume-entry-head { display: flex; align-items: center; gap: .5rem; }
+.resume-entry-head h4 { flex: 1.5; min-width: 0; font-weight: bold; }
+.resume-entry-date { flex: 1; text-align: right; }
+.resume-inline-subtitle, .resume-inline-link { flex: 1; min-width: 0; }
+.resume-entry-head[data-flexible="true"] > * { flex: none; }
+.resume-entry-head[data-flexible="true"] .resume-inline-subtitle { margin-left: 1rem; }
+.resume-entry-head[data-flexible="true"] .resume-entry-date { margin-left: auto; }
+.resume-rich { font-size: var(--body-size); line-height: var(--leading); }
+.resume-entry .resume-rich, [data-resume-section-id="education"] .resume-subtitle { margin-top: .25rem; }
+
+.resume-profile, .resume-identity { display: flex; align-items: center; gap: 1.5rem; }
+.resume-profile { justify-content: space-between; }
+.resume-identity { max-width: 42%; min-width: 0; }
+.resume-identity > div { max-width: 16rem; }
+.resume-profile[data-align="right"], .resume-profile[data-align="right"] .resume-identity { flex-direction: row-reverse; }
+.resume-profile[data-align="right"] .resume-identity { text-align: right; }
+.resume-profile[data-align="center"], .resume-profile[data-align="center"] .resume-identity {
+  flex-direction: column; gap: .75rem; max-width: 100%; text-align: center;
+}
+.resume-contacts {
+  flex: 1; display: grid; min-width: 0; max-width: 600px;
+  grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .5rem 1.5rem;
+  line-height: 1.5; color: #4b5563;
+}
+.resume-profile[data-align="center"] .resume-contacts {
+  width: 100%; max-width: none; display: flex; flex-wrap: wrap; justify-content: center; gap: .75rem;
+}
+
+.resume-sheet[data-layout="modern"] { table-layout: fixed; border-collapse: collapse; height: calc(var(--page-height) - 2 * var(--page-inset)); }
+.resume-sidebar { width: 33.3333%; vertical-align: top; padding: var(--section-gap) 1rem 1rem; background: var(--ink); color: white; }
+.resume-sidebar .resume-profile { flex-direction: column; align-items: stretch; gap: .75rem; }
+.resume-sidebar .resume-identity, .resume-sidebar .resume-contacts { width: 100%; max-width: none; }
+.resume-sidebar .resume-profile .resume-contacts { display: flex; flex-direction: column; gap: .5rem; color: inherit; }
+.resume-sidebar .resume-section { margin-top: 1.5rem; }
+.resume-sidebar .resume-heading { color: inherit; border-color: #ffffff40; font-size: calc(var(--heading) - 2px); }
+.resume-sidebar .resume-entry-head { flex-wrap: wrap; }
+.resume-sidebar .resume-entry-head h4 { flex: 1; }
+.resume-sidebar .resume-entry-date, .resume-sidebar .resume-inline-subtitle { flex: 0 0 100%; text-align: left; }
+.resume-sidebar .resume-entry-date, .resume-sidebar .resume-subtitle, .resume-sidebar .resume-inline-subtitle { font-size: 12px; }
+.resume-sidebar .resume-rich { font-size: calc(var(--body-size) - 2px); }
+[data-layout="modern"] .resume-heading { text-transform: uppercase; letter-spacing: .05em; padding-bottom: .25rem; }
+
+[data-layout="left-right"] .resume-heading { position: relative; border: 0; border-left: 3px solid; padding: .25rem 1rem; }
+[data-layout="left-right"] .resume-heading::before { content: ""; position: absolute; inset: 0; background: currentColor; opacity: .1; }
+
+.resume-banner { background: var(--ink); color: white; padding: 2rem 0 2rem 1rem; border-radius: 0 0 1.5rem 1.5rem; }
+.resume-banner .resume-contacts { color: inherit; }
+[data-layout="creative"] .resume-heading {
+  display: table; border: 0; padding: .25rem .75rem; border-radius: .25rem; background: var(--ink); color: white;
+}
+[data-layout="elegant"] .resume-heading {
+  display: flex; align-items: center; gap: 1rem; border: 0; padding: 0; margin-bottom: 1rem; text-align: center;
+}
+[data-layout="elegant"] .resume-heading::before, [data-layout="elegant"] .resume-heading::after {
+  content: ""; flex: 1; border-top: 1px solid; opacity: .3;
+}
+[data-layout="minimalist"] .resume-heading, [data-layout="editorial"] .resume-heading {
+  border: 0; text-transform: uppercase; letter-spacing: .1em; padding-bottom: .25rem;
+}
+[data-layout="timeline"].resume-sheet { padding-left: 6px; }
+[data-layout="timeline"] [data-resume-section-id]:not([data-resume-section-id="basic"]) {
+  position: relative; border-left: 2px solid #e5e7eb; padding-left: 1.5rem; margin-top: var(--section-gap); margin-bottom: 1rem;
+}
+[data-layout="timeline"] .resume-heading { border: 0; padding: 0; }
+[data-layout="timeline"] .resume-heading::before {
+  content: ""; position: absolute; left: -7px; top: .5rem; width: .75rem; height: .75rem; border-radius: 50%; background: var(--ink);
+}
+
+[data-layout="editorial"].resume-sheet {
+  margin: calc(-1 * var(--page-inset)); width: auto; min-height: var(--page-height);
+  padding: calc(var(--page-inset) + 16px) var(--page-inset) var(--page-inset);
+}
+[data-layout="editorial"] .resume-entry { padding-bottom: 1rem; }
+[data-layout="editorial"] .resume-entry-head { flex-wrap: wrap; }
+[data-layout="editorial"] .resume-entry-head h4 { font-weight: 750; }
+[data-layout="editorial"] .resume-entry-date, [data-layout="editorial"] .resume-subtitle {
+  color: #555; text-transform: uppercase; letter-spacing: .08em;
+}
+[data-layout="editorial"] .resume-section:has(.resume-entry:nth-of-type(3)) .resume-entry { padding-left: 1.25rem; border-left: 1.5px solid #e5e7eb; }
+
+[data-layout="swiss"] .resume-heading { padding-left: .75rem; border-left: 6px solid var(--ink); border-bottom-color: #e2e8f0; color: #0f172a; letter-spacing: .08em; text-transform: uppercase; }
+[data-layout="swiss"] .resume-entry h4 { color: #1e293b; font-weight: 800; }
+[data-layout="swiss"] .resume-entry-date { flex: none; margin-left: auto; padding: .125rem .5rem; border-radius: .25rem; background: #f8fafc; color: #64748b; font: 600 11px monospace; }
+[data-layout="swiss"] .resume-rich { padding-left: 1rem; border-left: 2px solid var(--ink); color: #475569; }

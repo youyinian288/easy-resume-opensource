@@ -1,0 +1,84 @@
+name: Deploy to Cloudflare
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+concurrency:
+  group: lucky-resume-production
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Build
+        env:
+          VITE_SITE_OPERATOR: ${{ vars.VITE_SITE_OPERATOR }}
+          VITE_SITE_CONTACT_EMAIL: ${{ vars.VITE_SITE_CONTACT_EMAIL }}
+          VITE_SITE_ICP: ${{ vars.VITE_SITE_ICP }}
+          # Include the IndexNow verification file in the deployed assets.
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: pnpm run build
+
+      - name: Deploy to Cloudflare
+        uses: cloudflare/wrangler-action@v3
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          command: deploy
+
+      - name: Submit changed URLs to IndexNow
+        id: indexnow
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+          INDEXNOW_KEY: ${{ secrets.INDEXNOW_KEY }}
+        run: |
+          if [ -z "${INDEXNOW_KEY//[[:space:]]/}" ]; then
+            echo "INDEXNOW_KEY is unset. Skipping IndexNow."
+            exit 0
+          fi
+          previous_run=$(gh api "repos/$GITHUB_REPOSITORY/actions/artifacts?name=indexnow-state" \
+            --jq '[.artifacts[] | select(.expired == false)] | max_by(.id).workflow_run.id // empty')
+          if [ -n "$previous_run" ]; then
+            gh run download "$previous_run" --name indexnow-state --dir "$RUNNER_TEMP/indexnow"
+          fi
+          node scripts/submit-indexnow.mjs dist/client "$RUNNER_TEMP/indexnow/state.json"
+          echo "saved=true" >> "$GITHUB_OUTPUT"
+
+      - name: Save IndexNow state
+        if: steps.indexnow.outputs.saved == 'true'
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: indexnow-state
+          path: ${{ runner.temp }}/indexnow/state.json
+          if-no-files-found: error
+          overwrite: true
+
+      - name: Submit sitemap to Baidu
+        continue-on-error: true
+        env:
+          BAIDU_PUSH_TOKEN: ${{ secrets.BAIDU_PUSH_TOKEN }}
+        run: pnpm seo:submit:baidu

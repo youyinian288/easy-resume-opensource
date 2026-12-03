@@ -1,0 +1,56 @@
+/fonts/resume/*
+  Cache-Control: public, max-age=31536000, immutable
+  Access-Control-Allow-Origin: *
+
+/fonts/ui/*.woff2
+  Cache-Control: public, max-age=31536000, immutable
+
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+/sw.js
+  Cache-Control: no-cache
+
+/_shell.html
+  X-Robots-Tag: noindex
+
+/template-snapshots/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/landing/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/avatar.*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/features/*
+  Cache-Control: public, max-age=604800, stale-while-revalidate=86400
+
+/og-image*.png
+  Cache-Control: public, max-age=604800
+
+/llms.txt
+  Cache-Control: public, max-age=3600
+
+# HSTS on the shared block. Only meaningful on HTTPS responses; Cloudflare
+# "Always Use HTTPS" upgrades the request before it reaches the Worker.
+# Start at 180 days and do not preload.
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Link: </llms.txt>; rel="describedby"
+  Strict-Transport-Security: max-age=15552000; includeSubDomains
+
+# Locale pages are prerendered. The root redirect varies by locale cookie.
+/zh
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=60
+
+/zh/*
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=60
+
+/en
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=60
+
+/en/*
+  Cache-Control: public, max-age=0, s-maxage=300, stale-while-revalidate=60

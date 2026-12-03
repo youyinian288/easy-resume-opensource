@@ -1,0 +1,22 @@
+{
+  "name": "EasyResume - CV Builder",
+  "lang": "en",
+  "short_name": "EasyResume",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14C7FF",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "description": "Free, no sign-up, privacy-first online resume builder with 9 ATS-friendly templates & AI polish."
+}

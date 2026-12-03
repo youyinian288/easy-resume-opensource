@@ -1,0 +1,22 @@
+{
+  "name": "EasyResume 简历制作专家",
+  "lang": "zh-Hans",
+  "short_name": "EasyResume",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#14C7FF",
+  "icons": [
+    {
+      "src": "/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "description": "免费免登录的在线简历制作工具，提供 9 套 ATS 友好模板、AI 润色和无水印 PDF 导出。"
+}

@@ -171,6 +171,30 @@ export default function McpSetupCard({ locale }: { locale: PublicLocale }) {
 
       <section className="seo-section">
         <h2>{copy.discoveryHeading}</h2>
+        <div style={{ display: "flex", flexWrap: "wrap", gap: "12px", marginBottom: "16px", alignItems: "center" }}>
+          <a
+            href="https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume/badges/score.svg"
+              alt="EasyResume MCP connector"
+              height={36}
+            />
+          </a>
+          <a
+            href="https://glama.ai/mcp/servers/youyinian288/easy-resume-opensource"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            <img
+              src="https://glama.ai/mcp/servers/youyinian288/easy-resume-opensource/badges/card.svg"
+              alt="EasyResume MCP server"
+              height={36}
+            />
+          </a>
+        </div>
         <div className="seo-feature-grid">
           {copy.discovery.map((item) => (
             <article key={item.href} className="seo-feature-card">

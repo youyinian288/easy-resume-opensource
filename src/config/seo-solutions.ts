@@ -1,6 +1,7 @@
-import type { Locale } from "@/i18n/localeConfig";
+import type { SeoCoreLocale } from "@/i18n/config";
 import type { GuideSlug, SeoFaqItem, TemplateSlug } from "./seo-catalog";
 import seoRoutes from "./seo-routes.json";
+import { SOLUTION_SEO_JA } from "./seo-solutions-ja";
 
 export type SolutionSlug =
   | (typeof seoRoutes.solutions)[number]
@@ -49,10 +50,10 @@ export interface SolutionSeoEntry {
    * keyword list ["en"], so hreflang and the sitemap never advertise a
    * translation that does not exist.
    */
-  locales: Locale[];
+  locales: SeoCoreLocale[];
   relatedTemplates: TemplateSlug[];
   relatedGuides: GuideSlug[];
-  content: Partial<Record<Locale, SolutionSeoContent>>;
+  content: Partial<Record<SeoCoreLocale, SolutionSeoContent>>;
 }
 
 export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
@@ -67,7 +68,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         badge: "校招 / 应届生",
         navLabel: "应届生简历",
         title: "应届生简历制作：没有大厂实习，也能写满一页",
-        seoTitle: "应届生简历制作：无实习也能写满一页的免费模板 | EasyResume 简历制作专家",
+        seoTitle: "应届生简历制作：无实习也能写满一页的免费模板 | EasyResume",
         seoDescription:
           "应届生 / 校招简历怎么排版？给出可直接套用的模块顺序、用课程项目补满篇幅的写法与 3 个常见扣分点，配经典单栏、极简、时间线 3 套免费模板，免登录导出无水印 PDF。",
         keywords: [
@@ -80,7 +81,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         lead:
           "校招筛简历的 HR 平均只花 6–10 秒，所以应届生简历不是“经历越多越好”，而是“和这个岗位相关的证据越集中越好”。这一页把模块顺序、项目写法和常见扣分点拆开讲，选好模板就能直接往里填。",
         ctaLabel: "免费制作应届生简历",
-        secondaryCtaLabel: "查看 9 套免费模板",
+        secondaryCtaLabel: "查看 17 套免费模板",
         highlights: [
           {
             title: "一页纸的固定模块顺序",
@@ -134,7 +135,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
             heading: "3 个最常见的扣分点",
             paragraphs: [
               "第一是“自我评价”占掉半页：招聘方不看形容词，只看证据。第二是把 JD 原句抄进简历：面试官一问就露馅。第三是排版花哨，导致 PDF 文字提取错乱，机器初筛读不到你的学校与专业。",
-              "前两点靠删改内容就能解决；第三点要靠版式。单栏、标准字号、正文用真实文本（不要用图片或文本框承载正文）就能规避，EasyResume 9 套模板都按文本流输出，不会把字变成图。",
+              "前两点靠删改内容就能解决；第三点要靠版式。单栏、标准字号、正文用真实文本（不要用图片或文本框承载正文）就能规避，EasyResume 的通用单栏与多国模板都按真实文本层输出，不会把字变成图。",
             ],
             bullets: [
               "删掉“性格开朗、学习能力强”这类无法验证的描述",
@@ -210,7 +211,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         lead:
           "Recruiters spend 6–10 seconds on a campus resume, so the goal is not more experience—it is denser evidence for this one role. This page breaks down the section order, how to write coursework as project experience, and the mistakes that cost you interviews.",
         ctaLabel: "Build My Student Resume",
-        secondaryCtaLabel: "Browse 9 Free Templates",
+        secondaryCtaLabel: "Browse 17 Free Templates",
         highlights: [
           {
             title: "A fixed one-page section order",
@@ -230,7 +231,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
           {
             title: "Free, no sign-up, no watermark",
             detail:
-              "Export a vector PDF straight from the browser that both applicant tracking systems and human readers can parse.",
+              "Export a selectable-text PDF straight from the browser that both applicant tracking systems and human readers can parse.",
           },
         ],
         sections: [
@@ -264,7 +265,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
             heading: "Three Mistakes That Cost You Interviews",
             paragraphs: [
               "First, a half-page objective statement full of adjectives. Second, sentences copied from the job posting that collapse under one follow-up question. Third, decorative layouts that break PDF text extraction so the parser cannot find your university or major.",
-              "The first two are content fixes. The third is structural: single column, standard font sizes, and real text for body copy—never images or text frames. All nine EasyResume templates output a clean text layer.",
+              "The first two are content fixes. The third is structural: single column, standard font sizes, and real text for body copy—never images or text frames. EasyResume templates output a clean selectable text layer.",
             ],
             bullets: [
               "Delete unverifiable claims such as hard-working or detail-oriented",
@@ -336,7 +337,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         badge: "技术岗 / 工程师",
         navLabel: "程序员简历",
         title: "程序员简历制作：技术栈、项目与量化指标怎么写",
-        seoTitle: "程序员简历制作：技术栈与项目经历写法（附免费模板）| EasyResume 简历制作专家",
+        seoTitle: "程序员简历制作：技术栈与项目经历写法（附免费模板）| EasyResume",
         seoDescription:
           "面向前端、后端与全栈工程师的简历写法：技术栈怎么分层、项目经历怎么写清选型与难点、如何用指标证明影响力，附 3 套技术岗模板与免登录无水印 PDF 导出。",
         keywords: [
@@ -605,7 +606,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         badge: "案例拆解",
         navLabel: "优秀简历案例",
         title: "优秀简历案例：3 份可以直接对照改写的结构",
-        seoTitle: "优秀简历案例：应届生、后端工程师、转行求职 3 份范文拆解 | EasyResume 简历制作专家",
+        seoTitle: "优秀简历案例：应届生、后端工程师、转行求职 3 份范文拆解 | EasyResume",
         seoDescription:
           "用 3 份匿名化的真实结构拆解优秀简历：模块顺序、每条要点的句式、量化指标从哪来，以及如何对照自己的经历改写，附免费模板与无水印 PDF 导出。",
         keywords: [
@@ -618,7 +619,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         lead:
           "案例的价值不在“照抄内容”，而在“照抄结构”。下面三份案例覆盖校招、技术岗与转行三种最常见场景，每条要点都标了它为什么这样写。",
         ctaLabel: "用模板开始改写",
-        secondaryCtaLabel: "浏览全部 9 套模板",
+        secondaryCtaLabel: "浏览全部 17 套模板",
         highlights: [
           {
             title: "只拆结构，不抄内容",
@@ -638,7 +639,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
           {
             title: "一键套用版式",
             detail:
-              "对照案例直接在 9 套免费模板里改写，导出无水印 PDF，无需注册登录。",
+              "对照案例直接在 17 套免费模板里改写，导出无水印 PDF，无需注册登录。",
           },
         ],
         examples: [
@@ -789,7 +790,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         lead:
           "The value of an example is not the content you copy—it is the structure you reuse. These three cover campus recruiting, engineering, and career change, with notes on why each bullet works.",
         ctaLabel: "Adapt a Template Now",
-        secondaryCtaLabel: "Browse All 9 Templates",
+        secondaryCtaLabel: "Browse All 17 Templates",
         highlights: [
           {
             title: "Structure, not content",
@@ -809,7 +810,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
           {
             title: "One-click layout",
             detail:
-              "Rewrite against these structures in any of nine free templates, then export a watermark-free PDF with no sign-up.",
+              "Rewrite against these structures in any of 17 free templates, then export a watermark-free PDF with no sign-up.",
           },
         ],
         examples: [
@@ -956,20 +957,21 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         badge: "Online Resume Builder",
         navLabel: "Resume Builder",
         title: "Online Resume Builder: Free, No Sign-Up, Watermark-Free PDF",
-        seoTitle: "Free Online Resume Builder - No Sign-Up, Watermark-Free PDF",
+        seoTitle: "Free ATS Resume Builder & Checker (No Paywall, Local PDF)",
         seoDescription:
-          "Build a resume in the browser: nine ATS-friendly templates, live A4 preview, PDF and Markdown import, and watermark-free export. No account, no upload.",
+          "Build an ATS-friendly resume and run our free ATS Resume Checker in your browser—zero paywall, no sign-up, keyword match, 17 templates & selectable-text PDF.",
         keywords: [
-          "online resume builder",
-          "free resume builder no sign up",
-          "resume maker online",
-          "ats friendly resume builder",
-          "resume builder export pdf",
+          "free resume builder without paywall",
+          "free ATS resume checker",
+          "ATS score checker no login",
+          "no sign up watermark free PDF resume",
+          "offline local first resume builder",
+          "ATS friendly resume builder no login",
         ],
         lead:
-          "Most online resume builders are free until you export. This one is not: nine templates, a live A4 preview, and a PDF rendered in your browser. No account, no watermark, no upload.",
+          "Most online resume builders are free until you export. This one is not: 17 general and regional templates, a built-in local ATS Resume Checker and job description keyword matcher, live A4/Letter preview, and a PDF rendered in your browser. No account, no watermark, no upload.",
         ctaLabel: "Open the Resume Builder",
-        secondaryCtaLabel: "Browse 9 Templates",
+        secondaryCtaLabel: "Browse 17 Templates",
         highlights: [
           {
             title: "No account, no paywall",
@@ -982,14 +984,14 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
               "Every edit reflows the real page, so pagination problems show up while you type instead of after export.",
           },
           {
-            title: "Nine parseable layouts",
+            title: "Built-in ATS Resume Checker & Keyword Match",
             detail:
-              "Single-column and structured two-column templates keep a real text layer for applicant tracking systems.",
+              "Run a local ATS compatibility check for single-column parsing, US Letter / no-photo compliance, quantified impact, strong verbs, and job description keyword coverage—without uploading your file.",
           },
           {
-            title: "Import and re-typeset",
+            title: "Portable Web & iOS JSON",
             detail:
-              "Drop in an existing PDF or Markdown file, review the parsed fields, then apply a layout instead of retyping.",
+              "Drop in a resume JSON file from Web or EasyResume iOS, or sign in with Apple after iOS Pro unlock to sync across devices.",
           },
         ],
         sections: [
@@ -1034,7 +1036,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
           {
             title: "Start from a template or import",
             detail:
-              "Pick one of nine layouts, or import a PDF or Markdown resume and review the parsed fields before applying a layout.",
+              "Pick one of 15 layouts, or import a Web/iOS resume JSON file and switch templates in one click.",
           },
           {
             title: "Write inside the A4 preview",
@@ -1042,9 +1044,9 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
               "Edit on the left and watch the page on the right; the page count updates as you type, so you see overflow immediately.",
           },
           {
-            title: "Check the text layer",
+            title: "Run the ATS Resume Checker & check the text layer",
             detail:
-              "Export the PDF, then search it for a school name and a job title to confirm the text is selectable and not an image.",
+              "Open the built-in ATS Checker to score structure, compliance, and job description keyword match locally, then verify the exported PDF text is selectable.",
           },
           {
             title: "Export and keep a backup",
@@ -1056,7 +1058,7 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
           {
             question: "Is this resume builder really free?",
             answer:
-              "Yes. All nine templates, the editor, and the PDF, PNG, Markdown, and JSON exports are free, with no account and no watermark. AI features need your own model API key, so the provider bills you directly for usage.",
+              "Yes. All 17 templates, the editor, and the PDF, application packet, PNG, Markdown, and JSON exports are free, with no account and no watermark. Built-in Honest AI bullet polish is included as 20 shared cloud credits with EasyResume Pro via Sign in with Apple.",
           },
           {
             question: "Do I need to create an account?",
@@ -1066,12 +1068,12 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
           {
             question: "Do you upload my resume to a server?",
             answer:
-              "No. The PDF is rendered in your browser and resumes are stored locally. When you use AI polish, grammar check, or import, only the relevant text is sent to the model provider you configured.",
+              "No for editing and PDF export—resumes are saved locally in your browser and PDFs are generated on your device. Optional cloud sync (via Sign in with Apple) stores synced resumes in Supabase, and optional AI features send only the selected snippet (for polish) or your contact-stripped resume sections (for translation).",
           },
           {
-            question: "Will the exported PDF pass ATS screening?",
+            question: "Is the exported PDF ATS-friendly?",
             answer:
-              "The templates keep a real text layer and a single reading order, which is what parsers need. No template can guarantee a particular score; confirm that keywords are selectable in the exported file.",
+              "Yes. Standard PDF exports include a real selectable text layer, and our Classic single-column template follows a clean reading order. You can also run our built-in ATS Resume Checker to review formatting, US Letter / no-photo defaults, quantified metrics, and job description keyword match before exporting.",
           },
           {
             question: "Can I build a resume on a phone?",
@@ -1093,18 +1095,19 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
         badge: "CV Maker",
         navLabel: "CV Maker",
         title: "CV Maker: Build an ATS-Friendly CV Online for Free",
-        seoTitle: "Free CV Maker Online - Two-Page Academic and Professional CV",
+        seoTitle: "Free UK & EU CV Maker & ATS CV Checker (A4 PDF, No Login)",
         seoDescription:
-          "Create a CV online for UK, EU and academic applications: two-page layouts, publications and grants sections, a clean text layer and watermark-free PDF export.",
+          "Build a clean A4 UK, European, or academic CV with our free ATS CV Checker—no sign-up, no export paywall, keyword matching, and selectable-text PDF.",
         keywords: [
-          "cv maker",
-          "free cv maker online",
-          "academic cv template",
-          "cv vs resume",
-          "cv maker export pdf",
+          "free UK CV maker A4 PDF",
+          "free ATS CV checker",
+          "ATS CV scanner no login",
+          "CV maker without paywall or sign up",
+          "two page academic CV template PDF",
+          "ATS friendly UK graduate CV builder",
         ],
         lead:
-          "A CV is not a longer resume; it is a different document with different conventions. This page covers the structure committees and recruiters expect in the UK, EU, and academia, built in the same browser editor.",
+          "A CV is not a longer resume; it is a different document with different conventions. Build a UK, EU, or academic CV in your browser and verify parsing and job description keyword coverage with our free local ATS CV Checker.",
         ctaLabel: "Build My CV Free",
         secondaryCtaLabel: "Browse CV Layouts",
         highlights: [
@@ -1124,9 +1127,9 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
               "One citation style, hanging indents for long reference lists, and selectable text throughout.",
           },
           {
-            title: "Free, local export",
+            title: "Built-in ATS CV Checker & local export",
             detail:
-              "Watermark-free PDF, PNG, and Markdown, with no account and no upload of your documents.",
+              "Score ATS compatibility and paste a job description to spot missing keywords locally—then export watermark-free A4 PDF, PNG, or Markdown with no sign-up.",
           },
         ],
         sections: [
@@ -1220,6 +1223,374 @@ export const SOLUTION_SEO_CATALOG: SolutionSeoEntry[] = [
       },
     },
   },
+  {
+    slug: "free-ats-tools",
+    updatedAt: "2026-12-14",
+    relatedTemplates: ["classic", "minimalist", "swiss"],
+    relatedGuides: ["ats-resume-guide", "resume-pdf-export-tips"],
+    locales: ["en"],
+    content: {
+      en: {
+        badge: "100% Browser-Local Tools",
+        navLabel: "Free ATS & PDF Tools",
+        title: "Free ATS Raw-Text X-Ray, PDF Metadata Cleaner & JD Checker",
+        seoTitle: "Free ATS X-Ray & PDF Metadata Cleaner | EasyResume",
+        seoDescription:
+          "Inspect your resume PDF raw text, scrub React/AI metadata tags, and match job description keywords 100% locally in your browser—zero login, zero paywall.",
+        keywords: [
+          "free ats resume checker no paywall",
+          "pdf metadata cleaner resume",
+          "check if resume is ats friendly",
+          "jobscan alternative free",
+          "jake resume generator zero latex",
+        ],
+        lead:
+          "Stop paying for made-up ATS percentage scores or uploading your personal contact details to data-mining servers. Inspect what parsers actually read, strip builder/AI fingerprints from your PDF properties, and compare against any job description right in your browser.",
+        ctaLabel: "Open Free Resume Builder",
+        secondaryCtaLabel: "Browse 17 Free Templates",
+        highlights: [
+          {
+            title: "PDF Metadata & AI-Footprint Cleaner",
+            detail:
+              "Recruiters check PDF Author and Creator fields for React, Jobright, or builder fingerprints. Inspect and scrub them locally in one click.",
+          },
+          {
+            title: "ATS Raw-Text Reading Order X-Ray",
+            detail:
+              "See the exact linear text extracted from your PDF—catching multi-column scrambles, fi/fl ligature bugs, and em-dash parsing hazards.",
+          },
+          {
+            title: "Zero-Paywall JD Keyword & Acronym Matcher",
+            detail:
+              "Every missing keyword and acronym/full-term mismatch (like AWS vs Amazon Web Services) is shown free—never blurred behind a checkout screen.",
+          },
+          {
+            title: "Zero-LaTeX Jake's & Harvard Starters",
+            detail:
+              "Launch a crisp, recruiter-proven single-column US Letter layout modeled on Jake's Resume or Harvard Standard without touching LaTeX syntax.",
+          },
+        ],
+        sections: [
+          {
+            heading: "Why Real Recruiters Ignore Made-Up ATS Scores",
+            paragraphs: [
+              "There is no universal ATS score shared across Workday, Greenhouse, Lever, and Taleo. Commercial checkers routinely give the exact same resume a 31% on one site and an 82% on another just to push a monthly subscription.",
+              "What actually causes resumes to fail online portals is mechanical: multi-column text boxes that scramble reading order, missing selectable text layers, inconsistent date ranges that miscalculate years of experience, or broken font ligatures.",
+            ],
+            bullets: [
+              "Inspect your raw linear plain-text output before submitting anywhere",
+              "Clean your PDF metadata so Author shows your own name, not React or a SaaS brand",
+              "Keep both a crisp vector PDF (for human reviewers) and a table-free DOCX (for Workday & agency recruiters)",
+            ],
+          },
+        ],
+        steps: [
+          {
+            title: "Upload your PDF locally",
+            detail: "Everything runs inside your browser tab via pdf.js—zero server upload.",
+          },
+          {
+            title: "Check X-Ray & metadata",
+            detail: "Verify reading order, ligatures, em-dashes, and Author/Creator tags.",
+          },
+          {
+            title: "Match against your target JD",
+            detail: "Spot missing keywords, acronym gaps, and robotic AI clichés for free.",
+          },
+          {
+            title: "Export clean PDF + DOCX",
+            detail: "Rebuild or polish in EasyResume and export watermark-free files with no account.",
+          },
+        ],
+        faq: [
+          {
+            question: "Does this upload my resume to a server?",
+            answer:
+              "No. PDF text extraction, metadata scrubbing, and JD keyword matching execute 100% locally in your browser. Even if you disconnect your internet, the tools keep running.",
+          },
+          {
+            question: "Why do recruiters check PDF metadata?",
+            answer:
+              "Some web resume builders leave 'React', 'react-pdf', or their brand name inside the PDF Author or Creator field, which recruiters increasingly associate with mass-generated AI applications.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "zety-alternative",
+    updatedAt: "2026-12-14",
+    relatedTemplates: ["classic", "minimalist", "elegant"],
+    relatedGuides: ["ats-resume-guide", "resume-pdf-export-tips"],
+    locales: ["en"],
+    content: {
+      en: {
+        badge: "No Download Paywall",
+        navLabel: "Zety Alternative",
+        title: "Free Zety Alternative: Download Real PDF & DOCX, Never Just .TXT",
+        seoTitle: "Free Zety Alternative: Real PDF, Zero Paywall | EasyResume",
+        seoDescription:
+          "Tired of spending an hour on Zety only to get a plain .txt file? Build locally with EasyResume and export clean, watermark-free PDF & DOCX free—no sign-up.",
+        keywords: [
+          "zety alternative free",
+          "free resume builder no paywall at download",
+          "zety free only txt",
+          "resume builder without subscription",
+        ],
+        lead:
+          "You should never spend an hour typing your career history only to hit a checkout wall or get handed an unformatted .txt file. EasyResume lets you edit locally with zero account and download real, watermark-free vector PDFs and clean table-free DOCX files for $0.",
+        ctaLabel: "Build Free — Zero Paywall",
+        secondaryCtaLabel: "Browse 17 Free Templates",
+        highlights: [
+          {
+            title: "Real Vector PDF + Clean DOCX Free",
+            detail:
+              "Export selectable-text PDFs and table-free Word (.docx) files with zero watermarks, zero page limits, and zero checkout surprises.",
+          },
+          {
+            title: "No Account, No Credit Card, No Auto-Renew",
+            detail:
+              "Open the editor and start writing immediately. We never ask for a card to unlock downloads or trap you in a hidden monthly plan.",
+          },
+          {
+            title: "You Own Your Editable Source Files Forever",
+            detail:
+              "Download open JSON, Markdown, and clean DOCX backups anytime so your resume is never held hostage when you stop job hunting.",
+          },
+          {
+            title: "Built-In Local ATS Checker & Master Resume",
+            detail:
+              "Toggle individual experience bullets per job description and check missing JD keywords 100% locally in your browser.",
+          },
+        ],
+        sections: [
+          {
+            heading: "Why Job Seekers Leave Pay-to-Download Builders",
+            paragraphs: [
+              "Many well-known resume sites advertise themselves as free, let you spend 60 minutes formatting every bullet, and then lock PDF export behind a recurring subscription—offering only a broken plain-text .txt download for free.",
+              "EasyResume runs entirely in your browser, which keeps our hosting cost near zero. That lets us keep all 17 templates, unlimited resumes, local ATS diagnostics, and PDF/DOCX exports genuinely free without an account.",
+            ],
+            bullets: [
+              "Zero download paywall: test export with a single click in 5 seconds",
+              "Clean candidate-owned PDF metadata (no React or builder watermarks)",
+              "Import your existing PDF or DOCX locally in seconds without retyping",
+            ],
+          },
+        ],
+        steps: [
+          {
+            title: "Open EasyResume with zero sign-up",
+            detail: "No email verification, no credit card, no onboarding upsells.",
+          },
+          {
+            title: "Import or pick a single-column template",
+            detail: "Start from Classic, Jake's Style, Harvard Standard, or import an existing PDF/DOCX.",
+          },
+          {
+            title: "Tailor bullets locally",
+            detail: "Toggle bullets on/off per role and check JD keywords without leaving your browser.",
+          },
+          {
+            title: "Download PDF & DOCX free",
+            detail: "Walk away with clean, watermark-free files you own forever.",
+          },
+        ],
+        faq: [
+          {
+            question: "Will EasyResume ask for my credit card when I click Download?",
+            answer:
+              "Never. Editing, all 17 templates, local ATS checks, and PDF, DOCX, Markdown, and JSON exports are 100% free with no account and no card required.",
+          },
+          {
+            question: "Can I migrate my existing resume from another builder?",
+            answer:
+              "Yes. Export or save your current PDF or DOCX and use EasyResume's local importer to extract your sections cleanly into an ATS-safe single-column template.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "resume-io-alternative",
+    updatedAt: "2026-12-14",
+    relatedTemplates: ["classic", "minimalist", "swiss"],
+    relatedGuides: ["ats-resume-guide", "star-method-resume"],
+    locales: ["en"],
+    content: {
+      en: {
+        badge: "Zero Subscription Traps",
+        navLabel: "Resume.io Alternative",
+        title: "Free Resume.io Alternative: No $2.95 Trial That Auto-Renews",
+        seoTitle: "Free Resume.io Alternative (No Trial Trap) | EasyResume",
+        seoDescription:
+          "Skip $2.95 trials that silently renew into $25+/month charges. Build ATS resumes locally in your browser with free PDF & clean DOCX exports—no card needed.",
+        keywords: [
+          "resume.io alternative free",
+          "no subscription resume builder",
+          "one time payment resume builder",
+          "free cv maker no credit card",
+        ],
+        lead:
+          "Job hunting is episodic—paying $25–$40 every single month just to keep editing your own resume makes no sense. EasyResume keeps core editing, all 17 ATS & international templates, and PDF/DOCX exports free forever, with zero recurring subscriptions.",
+        ctaLabel: "Start Free — No Card Needed",
+        secondaryCtaLabel: "Try Free ATS & PDF Tools",
+        highlights: [
+          {
+            title: "Zero Recurring Monthly Fees",
+            detail:
+              "No 7-day or 14-day low-price trial hidden in fine print. Core Web editing and exports stay $0 forever; optional iOS Pro is a transparent one-time unlock.",
+          },
+          {
+            title: "Local-First Privacy — Zero CV Mining",
+            detail:
+              "Drafts live in your browser's local storage by default. We never sell your phone number or email to recruiters or spam lists.",
+          },
+          {
+            title: "Master Resume + Local Application Tracker",
+            detail:
+              "Toggle bullets per posting, archive JD snapshots locally before job links expire, and export an Unemployment Work-Search Log CSV.",
+          },
+          {
+            title: "US-ATS, Japan JIS, German DIN & French CV",
+            detail:
+              "Switch regional compliance rules and photo visibility in one click without rebuilding your career history.",
+          },
+        ],
+        sections: [
+          {
+            heading: "Stop Renting Your Own Resume",
+            paragraphs: [
+              "Subscription resume sites essentially rent your own career history back to you—the moment you cancel, you cannot fix a typo or update a phone number without resubscribing.",
+              "With EasyResume, your editable JSON, Markdown, and clean DOCX source files always belong to you on your own device.",
+            ],
+            bullets: [
+              "Export PDF, clean table-free DOCX, Markdown, and JSON anytime",
+              "Pure Manual (Zero-AI) switch available if you want zero AI prompts in your workspace",
+              "Works offline right in your desktop browser and syncs with iOS",
+            ],
+          },
+        ],
+        steps: [
+          {
+            title: "Launch without registering",
+            detail: "Start immediately in your browser with local auto-save.",
+          },
+          {
+            title: "Build or import your Master Resume",
+            detail: "Store all achievements once and tag roles by skill stack.",
+          },
+          {
+            title: "Toggle bullets per application",
+            detail: "Tailor in minutes instead of maintaining 20 messy Word copies.",
+          },
+          {
+            title: "Export & log locally",
+            detail: "Download clean PDF + DOCX and save the JD snapshot on your own device.",
+          },
+        ],
+        faq: [
+          {
+            question: "Is there any recurring subscription in EasyResume?",
+            answer:
+              "No. Core editing, all 17 templates, local ATS audits, and PDF/DOCX exports are completely free without an account. Optional Pro features on iOS use a single one-time unlock—never a monthly renewal.",
+          },
+        ],
+      },
+    },
+  },
+  {
+    slug: "canva-resume-ats",
+    updatedAt: "2026-12-14",
+    relatedTemplates: ["classic", "minimalist", "swiss"],
+    relatedGuides: ["ats-resume-guide", "resume-pdf-export-tips"],
+    locales: ["en"],
+    content: {
+      en: {
+        badge: "Canva PDF Rescue",
+        navLabel: "Canva ATS Fix",
+        title: "Canva Resume ATS Checker & Clean Single-Column Converter",
+        seoTitle: "Canva Resume ATS Fix: Check & Convert Free | EasyResume",
+        seoDescription:
+          "Test how ATS parsers actually read your Canva PDF, spot multi-column or spacing bugs, and import it into a clean single-column vector PDF or DOCX for free.",
+        keywords: [
+          "are canva resumes ats friendly",
+          "canva resume ats checker",
+          "convert canva pdf to ats resume",
+          "canva resume parsing issues",
+        ],
+        lead:
+          "Canva resumes look sharp to the eye, but detached text boxes, multi-column sidebars, and custom vector spacing frequently scramble Workday and Taleo parsers—and every tiny text edit forces you to drag boxes around again. Inspect your Canva PDF locally below, then migrate it to a clean single-column layout in seconds.",
+        ctaLabel: "Import Canva PDF Free",
+        secondaryCtaLabel: "Browse ATS-Safe Templates",
+        highlights: [
+          {
+            title: "Instant Local Canva X-Ray",
+            detail:
+              "Upload your Canva PDF above to see the exact linear reading order, split columns, and broken kerning ATS parsers extract.",
+          },
+          {
+            title: "Edit Text Once — Auto-Reflow Cleanly",
+            detail:
+              "Unlike Canva's free-form canvas, EasyResume separates your structured career data from layout so adding a bullet never breaks the page.",
+          },
+          {
+            title: "True Single-Column Vector PDF + Clean DOCX",
+            detail:
+              "Export selectable, ligature-safe PDFs for human recruiters and table-free DOCX files for Workday autofill from the exact same draft.",
+          },
+          {
+            title: "No Accidental PNG/JPG Exports on iPhone",
+            detail:
+              "Always outputs standard ATS-accepted PDFs—never flattened raster screenshots that online portals reject.",
+          },
+        ],
+        sections: [
+          {
+            heading: "Why Canva Resumes Fail Online Application Portals",
+            paragraphs: [
+              "Even when you design a single-column look inside Canva, Canva positions independent text boxes on a graphics canvas. When an ATS extracts raw text, dates, company names, and bullet lines can interleave out of order or drop spaces.",
+              "Worse, tailoring a Canva resume for multiple jobs is exhausting because inserting two lines forces you to manually nudge every box below it.",
+            ],
+            bullets: [
+              "Test your Canva PDF in the local X-Ray tool above before submitting more applications",
+              "Import your PDF directly into EasyResume's local importer to extract text cleanly",
+              "Switch to Classic, Minimalist, or Jake's Style single-column layout in one click",
+            ],
+          },
+        ],
+        steps: [
+          {
+            title: "Run the local X-Ray above",
+            detail: "See whether your Canva PDF scrambles columns, loses contact fields, or breaks spacing.",
+          },
+          {
+            title: "Import into EasyResume locally",
+            detail: "Open Dashboard → Import → PDF to extract your content without retyping from scratch.",
+          },
+          {
+            title: "Review & tighten to 1 page",
+            detail: "Use the live decimal page meter and ≥10pt Safe Fit button to avoid awkward 1.07-page spillover.",
+          },
+          {
+            title: "Export ATS-safe PDF & DOCX",
+            detail: "Download both formats free with clean candidate metadata.",
+          },
+        ],
+        faq: [
+          {
+            question: "Are Canva resumes always rejected by ATS?",
+            answer:
+              "ATS systems rarely auto-reject solely because a file came from Canva—instead, broken text order, missing dates, or flattened graphics cause parsers to misread your experience so recruiters never find you in search.",
+          },
+          {
+            question: "Can I keep a modern, clean look without breaking ATS?",
+            answer:
+              "Yes. Clean typography, generous margins, and clear hierarchy in a single-column vector PDF look executive to human reviewers while parsing 100% cleanly in Workday, Greenhouse, and Lever.",
+          },
+        ],
+      },
+    },
+  },
 ];
 
 // `seo-routes.json` is the single source of truth for which solution pages are
@@ -1230,7 +1601,11 @@ const EN_ONLY_SOLUTIONS = new Set<string>(seoRoutes.enSolutions as string[]);
 for (const entry of SOLUTION_SEO_CATALOG) {
   entry.locales = EN_ONLY_SOLUTIONS.has(entry.slug)
     ? ["en"]
-    : (seoRoutes.locales as Locale[]);
+    : (seoRoutes.locales as SeoCoreLocale[]);
+  const jaContent = SOLUTION_SEO_JA[entry.slug];
+  if (jaContent && !entry.content.ja) {
+    entry.content.ja = jaContent;
+  }
 }
 
 export function getSolutionSeo(slug: string): SolutionSeoEntry | undefined {

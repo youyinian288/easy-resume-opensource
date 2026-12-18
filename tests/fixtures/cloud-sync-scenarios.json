@@ -1,0 +1,183 @@
+{
+  "remoteDeleted": {
+    "documentId": "doc-shared-deleted",
+    "localName": "Local Edited Alice",
+    "localTitle": "iOS Engineer",
+    "localUpdatedAt": "2026-12-05T10:00:00.000Z",
+    "remoteDeletedAt": "2026-12-05T12:00:00.000Z",
+    "deletedRow": {
+      "id": "row-del-1",
+      "user_id": "user-1",
+      "client_resume_id": "doc-shared-deleted",
+      "title": "Local Edited Alice - iOS Engineer",
+      "source_platform": "web",
+      "updated_at": "2026-12-05T12:00:00.000Z",
+      "deleted_at": "2026-12-05T12:00:00.000Z",
+      "payload": {
+        "id": "doc-shared-deleted",
+        "title": "Local Edited Alice - iOS Engineer",
+        "templateId": "classic",
+        "basic": {
+          "name": "Local Edited Alice",
+          "title": "iOS Engineer"
+        },
+        "education": [],
+        "experience": [],
+        "projects": []
+      }
+    },
+    "alternateActiveRow": {
+      "id": "row-alt-1",
+      "user_id": "user-1",
+      "client_resume_id": "doc-alt-active",
+      "title": "Fallback Resume",
+      "source_platform": "web",
+      "updated_at": "2026-12-05T11:00:00.000Z",
+      "deleted_at": null,
+      "payload": {
+        "id": "doc-alt-active",
+        "title": "Fallback Resume",
+        "templateId": "swiss",
+        "basic": {
+          "name": "Fallback User",
+          "title": "Designer"
+        },
+        "education": [],
+        "experience": [],
+        "projects": []
+      }
+    }
+  },
+  "concurrentConflict": {
+    "documentId": "doc-conflict-1",
+    "baseUpdatedAt": "2026-12-05T09:00:00.000Z",
+    "localUpdatedAt": "2026-12-05T10:00:00.000Z",
+    "remoteUpdatedAt": "2026-12-05T11:00:00.000Z",
+    "localName": "Local Bob",
+    "localJobTitle": "Staff iOS Engineer",
+    "remoteRow": {
+      "id": "row-conflict-1",
+      "user_id": "user-1",
+      "client_resume_id": "doc-conflict-1",
+      "title": "Cloud Bob - Principal Engineer",
+      "source_platform": "web",
+      "updated_at": "2026-12-05T11:00:00.000Z",
+      "deleted_at": null,
+      "payload": {
+        "id": "doc-conflict-1",
+        "title": "Cloud Bob - Principal Engineer",
+        "templateId": "modern",
+        "updatedAt": "2026-12-05T11:00:00.000Z",
+        "basic": {
+          "name": "Cloud Bob",
+          "title": "Principal Engineer",
+          "email": "bob@example.com"
+        },
+        "education": [],
+        "experience": [],
+        "projects": []
+      }
+    }
+  },
+  "duplicateAndUnsortedRows": {
+    "rows": [
+      {
+        "id": "row-older",
+        "user_id": "user-1",
+        "client_resume_id": "doc-older",
+        "title": "Older Active",
+        "source_platform": "ios",
+        "updated_at": "2026-12-05T08:00:00.000Z",
+        "deleted_at": null,
+        "payload": {
+          "id": "doc-older",
+          "title": "Older Active",
+          "templateId": "classic",
+          "basic": { "name": "Older", "title": "Engineer" },
+          "education": [],
+          "experience": [],
+          "projects": []
+        }
+      },
+      {
+        "id": "row-dup-old",
+        "user_id": "user-1",
+        "client_resume_id": "doc-dup",
+        "title": "Old Dup Title",
+        "source_platform": "ios",
+        "updated_at": "2026-12-05T07:00:00.000Z",
+        "deleted_at": null,
+        "payload": {
+          "id": "doc-dup",
+          "title": "Old Dup Title",
+          "templateId": "classic",
+          "basic": { "name": "Old Dup", "title": "Engineer" },
+          "education": [],
+          "experience": [],
+          "projects": []
+        }
+      },
+      {
+        "id": "row-gone",
+        "user_id": "user-1",
+        "client_resume_id": "doc-gone",
+        "title": "Gone Resume",
+        "source_platform": "web",
+        "updated_at": "2026-12-05T13:00:00.000Z",
+        "deleted_at": "2026-12-05T13:00:00.000Z",
+        "payload": {
+          "id": "doc-gone",
+          "title": "Gone Resume",
+          "templateId": "classic",
+          "basic": { "name": "Gone", "title": "Engineer" },
+          "education": [],
+          "experience": [],
+          "projects": []
+        }
+      },
+      {
+        "id": "row-dup-new",
+        "user_id": "user-1",
+        "client_resume_id": "doc-dup",
+        "title": "Newest Dup Title",
+        "source_platform": "web",
+        "updated_at": "2026-12-05T12:30:00.000Z",
+        "deleted_at": null,
+        "payload": {
+          "id": "doc-dup",
+          "title": "Newest Dup Title",
+          "templateId": "minimalist",
+          "basic": { "name": "Newest Dup", "title": "Staff Engineer" },
+          "education": [],
+          "experience": [],
+          "projects": []
+        }
+      },
+      {
+        "id": "row-newest",
+        "user_id": "user-1",
+        "client_resume_id": "doc-newest",
+        "title": "Newest Active",
+        "source_platform": "web",
+        "updated_at": "2026-12-05T14:00:00.000Z",
+        "deleted_at": null,
+        "payload": {
+          "id": "doc-newest",
+          "title": "Newest Active",
+          "templateId": "editorial",
+          "basic": { "name": "Newest", "title": "Architect" },
+          "education": [],
+          "experience": [],
+          "projects": []
+        }
+      }
+    ]
+  },
+  "serverTimestampAlignment": {
+    "documentId": "doc-ts-align",
+    "clientEditUpdatedAt": "2026-12-05T15:00:00.000Z",
+    "serverReturnedUpdatedAt": "2026-12-05T15:00:02.500Z",
+    "name": "Timestamp Carol",
+    "jobTitle": "Product Engineer"
+  }
+}

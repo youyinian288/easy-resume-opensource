@@ -65,7 +65,12 @@ export async function submitIndexNow(assetsDir, stateFile, key, fetcher = fetch)
   }
 
   const state = stateFile && (await readOptional(stateFile));
-  const previous = state ? JSON.parse(state) : { origin, pages: {} };
+  const parsed = state ? JSON.parse(state) : { origin, pages: {} };
+  const originChanged = typeof parsed?.origin === "string" && parsed.origin !== origin;
+  if (originChanged) {
+    console.log(`[IndexNow] Origin changed (${parsed.origin} -> ${origin}); resetting saved state.`);
+  }
+  const previous = originChanged ? { origin, pages: {} } : parsed;
   if (previous.origin !== origin || !previous.pages || Array.isArray(previous.pages) ||
       typeof previous.pages !== "object" || Object.keys(previous.pages).some((url) =>
         !url.startsWith(`${origin}/`),

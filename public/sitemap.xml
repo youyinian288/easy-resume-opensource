@@ -2,487 +2,2031 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
-    <loc>https://resume.zijingling.cn/zh</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh-hant</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/fr</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh-hant/templates</loc>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/classic</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/templates</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/fr/templates</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/classic</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/classic" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/classic" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/classic" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/classic</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh-hant/templates/classic</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/classic" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/classic" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/classic" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/modern</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/classic</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/modern" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/modern" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/classic" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/modern</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/classic</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/modern" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/modern" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/classic" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/classic" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/left-right</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/jakes-latex</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/left-right" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/left-right" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jakes-latex" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/left-right</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/jakes-latex</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/left-right" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/left-right" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jakes-latex" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/timeline</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/jakes-latex</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/timeline" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/timeline" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jakes-latex" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jakes-latex" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/timeline</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/career-hybrid</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/timeline" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/timeline" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/career-hybrid" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/minimalist</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/career-hybrid</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/minimalist" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/minimalist" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/career-hybrid" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/minimalist</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/career-hybrid</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/minimalist" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/minimalist" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/career-hybrid" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/career-hybrid" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/elegant</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/modern</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/elegant" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/elegant" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/modern" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/elegant</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/modern</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/elegant" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/elegant" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/modern" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/creative</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/modern</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/creative" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/creative" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/modern" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/modern" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/creative</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/left-right</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/creative" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/creative" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/left-right" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/editorial</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/left-right</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/editorial" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/editorial" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/left-right" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/editorial</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/left-right</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/editorial" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/editorial" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/left-right" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/left-right" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/templates/swiss</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/timeline</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/swiss" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/swiss" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/timeline" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/templates/swiss</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/timeline</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/templates/swiss" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/templates/swiss" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/timeline" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/features</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/timeline</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/timeline" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/timeline" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/features</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/minimalist</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/minimalist" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/features/markdown-to-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/minimalist</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/markdown-to-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/minimalist" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/features/markdown-to-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/minimalist</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/markdown-to-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/markdown-to-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/minimalist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/minimalist" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/features/pdf-resume-import</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/elegant</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/pdf-resume-import" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/elegant" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/features/pdf-resume-import</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/elegant</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/pdf-resume-import" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/pdf-resume-import" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/elegant" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/features/ai-resume-optimizer</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/elegant</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/ai-resume-optimizer" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/elegant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/elegant" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/features/ai-resume-optimizer</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/creative</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/ai-resume-optimizer" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/creative" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/features/free-no-login-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/templates/creative</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/free-no-login-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/creative" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/features/free-no-login-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/templates/creative</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/features/free-no-login-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/creative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/creative" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/guides</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/templates/editorial</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/editorial" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/editorial</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/editorial" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/editorial</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/editorial" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/editorial" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/swiss</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/swiss" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/swiss</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/swiss" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/swiss</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/swiss" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/swiss" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/jp-rirekisho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh-hant/templates/jp-rirekisho</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/jp-rirekisho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/jp-rirekisho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-rirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-rirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/jp-shokumukeirekisho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-shokumukeirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/jp-shokumukeirekisho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-shokumukeirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/jp-shokumukeirekisho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/jp-shokumukeirekisho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/jp-shokumukeirekisho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/de-lebenslauf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/de-lebenslauf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/de-lebenslauf</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/templates/de-lebenslauf</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-lebenslauf" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-lebenslauf" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/de-anschreiben</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/de-anschreiben</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/de-anschreiben</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/templates/de-anschreiben</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/templates/de-anschreiben" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/de-anschreiben" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/fr-cv</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-cv" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/fr-cv</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-cv" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/fr-cv</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-cv" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/fr/templates/fr-cv</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-cv" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-cv" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/templates/fr-lettre-motivation</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/templates/fr-lettre-motivation</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/templates/fr-lettre-motivation</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/fr/templates/fr-lettre-motivation</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/templates/fr-lettre-motivation" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/templates/fr-lettre-motivation" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features/ats-resume-checker</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ats-resume-checker" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features/ats-resume-checker</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ats-resume-checker" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features/ats-resume-checker</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ats-resume-checker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ats-resume-checker" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features/regional-application-packet</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features/regional-application-packet</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features/regional-application-packet</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/features/regional-application-packet</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/fr/features/regional-application-packet</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/regional-application-packet" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/regional-application-packet" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features/ios-web-sync</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ios-web-sync" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features/ios-web-sync</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ios-web-sync" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features/ios-web-sync</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ios-web-sync" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ios-web-sync" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features/ai-resume-optimizer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ai-resume-optimizer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features/ai-resume-optimizer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ai-resume-optimizer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features/ai-resume-optimizer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/ai-resume-optimizer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/ai-resume-optimizer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features/free-no-login-resume</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh-hant/features/free-no-login-resume</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features/free-no-login-resume</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features/free-no-login-resume</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/features/free-no-login-resume</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/fr/features/free-no-login-resume</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://cv.oncebench.com/fr/features/free-no-login-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/free-no-login-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/features/mcp-agent-skill</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/mcp-agent-skill" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/features/mcp-agent-skill</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/mcp-agent-skill" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/features/mcp-agent-skill</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/features/mcp-agent-skill" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/features/mcp-agent-skill" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/guides</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/guides</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/guides</loc>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/guides/ats-resume-guide</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/guides</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/guides/ats-resume-guide</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/ats-resume-guide" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/guides/ats-resume-guide</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh-hant/guides/ats-resume-guide</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/ats-resume-guide" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/guides/star-method-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/guides/ats-resume-guide</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/star-method-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/guides/star-method-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/guides/ats-resume-guide</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/star-method-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://cv.oncebench.com/zh-hant/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/ats-resume-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/ats-resume-guide" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/guides/fresh-graduate-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/guides/star-method-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/fresh-graduate-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/star-method-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/guides/fresh-graduate-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/guides/star-method-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/fresh-graduate-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/star-method-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/guides/tech-developer-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/guides/star-method-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/tech-developer-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/star-method-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/star-method-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/guides/tech-developer-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/guides/fresh-graduate-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/tech-developer-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/fresh-graduate-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/guides/resume-pdf-export-tips</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/guides/fresh-graduate-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/resume-pdf-export-tips" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/fresh-graduate-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/guides/resume-pdf-export-tips</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/guides/fresh-graduate-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/guides/resume-pdf-export-tips" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/fresh-graduate-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/fresh-graduate-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/student-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/guides/tech-developer-resume</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/tech-developer-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/guides/tech-developer-resume</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/tech-developer-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/tech-developer-resume</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/tech-developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/tech-developer-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/guides/resume-pdf-export-tips</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/resume-pdf-export-tips" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/guides/resume-pdf-export-tips</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/resume-pdf-export-tips" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/resume-pdf-export-tips</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/resume-pdf-export-tips" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/resume-pdf-export-tips" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/guides/jis-rirekisho-guide</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/jis-rirekisho-guide" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/guides/jis-rirekisho-guide</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/jis-rirekisho-guide" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/jis-rirekisho-guide</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/jis-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/jis-rirekisho-guide" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/student-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/student-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/student-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/student-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/student-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/student-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/student-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/student-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/student-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/student-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/student-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/student-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/student-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/developer-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/student-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/developer-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/developer-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/student-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/student-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/student-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/student-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/developer-resume</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/developer-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/developer-resume" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/developer-resume" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/developer-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/examples</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/developer-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/examples" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/examples" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/examples" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/developer-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/examples</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/developer-resume</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/examples" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/examples" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/examples" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/developer-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/developer-resume" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/zh/about</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/zh/examples</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/software-engineer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/software-engineer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/software-engineer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/software-engineer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/software-engineer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/software-engineer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/software-engineer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/frontend-developer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/frontend-developer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/frontend-developer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/frontend-developer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/frontend-developer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/frontend-developer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/frontend-developer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/backend-developer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/backend-developer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/backend-developer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/backend-developer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/backend-developer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/backend-developer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/backend-developer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/product-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/product-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/product-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/product-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/product-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/product-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/product-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/data-analyst</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/data-analyst" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/data-analyst</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/data-analyst" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/data-analyst</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/data-analyst" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/data-analyst" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/ui-ux-designer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/ui-ux-designer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/ui-ux-designer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/ui-ux-designer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/ui-ux-designer</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/ui-ux-designer" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/ui-ux-designer" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/marketing-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/marketing-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/marketing-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/marketing-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/marketing-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/marketing-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/marketing-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/operations-specialist</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/operations-specialist" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/operations-specialist</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/operations-specialist" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/operations-specialist</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/operations-specialist" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/operations-specialist" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/finance-accountant</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/finance-accountant" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/finance-accountant</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/finance-accountant" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/finance-accountant</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/finance-accountant" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/finance-accountant" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/examples/project-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/project-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/examples/project-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/project-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/examples/project-manager</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/examples/project-manager" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/examples/project-manager" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/zh/about</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/about" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/about" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/about" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/about</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/about</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="zh" href="https://resume.zijingling.cn/zh/about" />
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/about" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/about" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/about" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/resume-builder</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/ja/about</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
-    <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/resume-builder" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/resume-builder" />
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://cv.oncebench.com/zh/about" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/about" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/about" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/about" />
   </url>
   <url>
-    <loc>https://resume.zijingling.cn/en/cv-maker</loc>
-    <lastmod>2026-12-03</lastmod>
+    <loc>https://cv.oncebench.com/en/resume-builder</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
-    <xhtml:link rel="alternate" hreflang="en" href="https://resume.zijingling.cn/en/cv-maker" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://resume.zijingling.cn/en/cv-maker" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/cv-maker</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/cv-maker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/cv-maker" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/free-ats-tools</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/free-ats-tools" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/free-ats-tools" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/zety-alternative</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/zety-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/zety-alternative" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/resume-io-alternative</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/resume-io-alternative" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/resume-io-alternative" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/canva-resume-ats</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/canva-resume-ats" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/canva-resume-ats" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/ats-parser-preview</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/ats-parser-preview" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/ats-parser-preview" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/canva-to-ats-resume</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/canva-to-ats-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/canva-to-ats-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/no-sign-up-resume-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/no-sign-up-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/no-sign-up-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/one-time-payment-resume-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/one-time-payment-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/one-time-payment-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/japanese-resume-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/japanese-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/japanese-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/german-lebenslauf-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/german-lebenslauf-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/german-lebenslauf-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/anonymize-resume-tool</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/anonymize-resume-tool" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/anonymize-resume-tool" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/jakes-resume-builder</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/jakes-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/jakes-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/canadian-resume-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/canadian-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/canadian-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/australian-resume-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/australian-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/australian-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/singapore-resume-builder</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/singapore-resume-builder" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/singapore-resume-builder" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/uk-cv-maker</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/uk-cv-maker" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/uk-cv-maker" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/guides/ats-pdf-parsing-benchmark-2026</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/guides/ats-pdf-parsing-benchmark-2026" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/guides/ats-pdf-parsing-benchmark-2026" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/zety</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/zety" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/zety" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/resume-io</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/resume-io" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/alternatives/resume-io" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/resume-io" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/alternatives/resume-io</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/resume-io" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/alternatives/resume-io" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/resume-io" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/jobscan</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/jobscan" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/jobscan" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/flowcv</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/flowcv" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/flowcv" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/rezi</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/rezi" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/rezi" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/teal</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/teal" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/teal" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/novoresume</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/novoresume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/novoresume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/enhancv</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/enhancv" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/enhancv" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/canva-resume</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/canva-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/canva-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/en/alternatives/overleaf-resume</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://cv.oncebench.com/en/alternatives/overleaf-resume" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/en/alternatives/overleaf-resume" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/security</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/security" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/security" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/tokushoho</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/tokushoho" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/tokushoho" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/tools/gakureki-calculator</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/tools/gakureki-calculator" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/tools/gakureki-calculator" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/tools/photo-crop</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/tools/photo-crop" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/tools/photo-crop" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/tools/sofujo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/tools/sofujo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/tools/sofujo" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/jis-vs-mhlw</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/jis-vs-mhlw" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/guides/jis-vs-mhlw" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/convenience-store-print</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/convenience-store-print" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/guides/convenience-store-print" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/safe-resume-tool-comparison</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/safe-resume-tool-comparison" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/guides/safe-resume-tool-comparison" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/foreigner-rirekisho-guide</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/foreigner-rirekisho-guide" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/guides/foreigner-rirekisho-guide" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/ai-resume-natural</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/ai-resume-natural" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/guides/ai-resume-natural" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/guides/resume-size-a4-b5</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/guides/resume-size-a4-b5" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/guides/resume-size-a4-b5" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/ja/rirekisho-shokumukeirekisho-sync</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://cv.oncebench.com/ja/rirekisho-shokumukeirekisho-sync" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/ja/rirekisho-shokumukeirekisho-sync" />
+  </url>
+  <url>
+    <loc>https://cv.oncebench.com/de/lebenslauf-ohne-abo</loc>
+    <lastmod>2026-12-14</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+    <xhtml:link rel="alternate" hreflang="de" href="https://cv.oncebench.com/de/lebenslauf-ohne-abo" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://cv.oncebench.com/de/lebenslauf-ohne-abo" />
   </url>
 </urlset>

@@ -1,4 +1,4 @@
-import { DEFAULT_FIELD_ORDER, DEFAULT_FIELD_ORDER_EN } from "./constants";
+import { DEFAULT_FIELD_ORDER, DEFAULT_FIELD_ORDER_EN, getDefaultFieldOrder } from "./constants";
 import { GlobalSettings, DEFAULT_CONFIG, ResumeData } from "../types/resume";
 const initialGlobalSettings: GlobalSettings = {
   baseFontSize: 16,
@@ -17,6 +17,12 @@ const initialGlobalSettings: GlobalSettings = {
 // and North American ATS workflows default to US Letter paper without photos.
 const initialGlobalSettingsEn: GlobalSettings = {
   ...initialGlobalSettings,
+  baseFontSize: 13,
+  headerSize: 15.5,
+  subheaderSize: 13.5,
+  lineHeight: 1.4,
+  paragraphSpacing: 7,
+  sectionSpacing: 11,
   dateFormat: "short-month",
   pageSize: "LETTER",
 };
@@ -180,10 +186,10 @@ export const initialResumeStateEn = {
   title: "Backend Engineer Resume",
   basic: {
     name: "Ethan Lin",
-    title: "Backend Engineer",
+    title: "Senior Backend Engineer",
     employementStatus: "",
     email: "ethan.lin@example.com",
-    phone: "+1 415 555 0142",
+    phone: "(206) 555-0142",
     location: "Seattle, WA",
     birthDate: "",
     fieldOrder: DEFAULT_FIELD_ORDER_EN,
@@ -195,7 +201,24 @@ export const initialResumeStateEn = {
       location: "MapPin",
     },
     photoConfig: { ...DEFAULT_CONFIG, visible: false },
-    customFields: [],
+    customFields: [
+      {
+        id: "linkedin",
+        label: "LinkedIn",
+        value: "linkedin.com/in/ethanlin",
+        icon: "Linkedin",
+        visible: true,
+        custom: true,
+      },
+      {
+        id: "github",
+        label: "GitHub",
+        value: "github.com/ethanlin",
+        icon: "Github",
+        visible: true,
+        custom: true,
+      },
+    ],
     // US/UK-style resumes generally omit a headshot, so the English sample starts without one.
     photo: "",
     githubKey: "",
@@ -214,20 +237,15 @@ export const initialResumeStateEn = {
       gpa: "",
       logo: "",
       description: `<ul>
-        <li>Coursework: Data Structures, Algorithms, Operating Systems, Computer Networks, and Database Systems</li>
-        <li>Built a strong foundation in Java backend development and relational database design</li>
-        <li>Developed REST APIs and persistence modules for a university lab project</li>
+        <li>Relevant coursework: Distributed Systems, Database Internals, Operating Systems, and Computer Networks</li>
       </ul>`,
     },
   ],
   skillContent: `<div class="skill-content">
   <ul>
-    <li>Languages: Java, concurrency fundamentals, JVM basics, and common design patterns</li>
-    <li>Backend: Spring Boot, Spring MVC, MyBatis, and REST API design</li>
-    <li>Data: MySQL indexing and transactions, Redis caching, and basic MongoDB</li>
-    <li>Messaging: Kafka, idempotency, retry handling, and eventual consistency</li>
-    <li>Distributed systems: Microservice fundamentals, service discovery, rate limiting, and distributed locks</li>
-    <li>Tools: Linux, Docker, Git, Maven, CI/CD, JUnit, and Mockito</li>
+    <li><strong>Languages &amp; Frameworks:</strong> Java, Go, TypeScript, SQL, Spring Boot, Hibernate / JPA, gRPC, REST APIs</li>
+    <li><strong>Data &amp; Messaging:</strong> PostgreSQL, MySQL, Redis, Apache Kafka, DynamoDB</li>
+    <li><strong>Infrastructure &amp; Tooling:</strong> AWS (ECS, RDS, SQS), Docker, Kubernetes, GitHub Actions, Datadog, JUnit</li>
   </ul>
 </div>`,
   selfEvaluationContent: "",
@@ -235,16 +253,28 @@ export const initialResumeStateEn = {
     {
       id: "1",
       company: "Northstar Software",
-      position: "Backend Engineer",
+      position: "Senior Backend Engineer",
       date: "2022.07 - Present",
       visible: true,
       logo: "",
       details: `<ul>
-      <li>Build and maintain transaction and order services with Spring Boot, MyBatis, and REST APIs</li>
-      <li>Refactored order queries and tuned MySQL indexes, reducing average response time by about 35%</li>
-      <li>Added Redis caching for hot product and inventory data with explicit cache consistency handling</li>
-      <li>Introduced Kafka for asynchronous order notifications with retries and alerting</li>
-      <li>Expanded automated tests, structured logs, and service metrics to improve issue diagnosis</li>
+      <li>Architected order and checkout microservices in Java and Spring Boot serving 12K+ peak req/min</li>
+      <li>Tuned PostgreSQL indexes and query plans, cutting P95 order latency by 38% across 40M+ rows</li>
+      <li>Built Redis caching and idempotent Kafka consumers, reducing duplicate payment alerts by 94%</li>
+      <li>Led zero-downtime migrations and Datadog SLO dashboards, cutting incident recovery time by 45%</li>
+    </ul>`,
+    },
+    {
+      id: "2",
+      company: "Cascade Commerce",
+      position: "Software Engineer",
+      date: "2019.07 - 2022.06",
+      visible: true,
+      logo: "",
+      details: `<ul>
+      <li>Built inventory reservation and webhook services in Java, Go, and AWS SQS for 300+ retail partners</li>
+      <li>Implemented backoff retries and dead-letter replay tooling, raising webhook delivery to 99.95%</li>
+      <li>Raised integration test coverage from 42% to 84% using JUnit and Testcontainers in GitHub Actions</li>
     </ul>`,
     },
   ],
@@ -252,41 +282,12 @@ export const initialResumeStateEn = {
   projects: [
     {
       id: "p1",
-      name: "Commerce Order Service",
-      role: "Backend Engineer",
-      date: "2023.01 - Present",
+      name: "PulseQueue — Distributed Job Scheduler",
+      role: "Creator & Maintainer",
+      date: "2023.04 - Present",
       description: `<ul>
-        <li>REST APIs for order creation, lookup, status transitions, and after-sales workflows</li>
-        <li>Spring Boot services use MySQL transactions to protect critical order operations</li>
-        <li>Redis locks and idempotency checks handle duplicate submissions and concurrent inventory updates</li>
-        <li>Kafka decouples order events from notification tasks with retry support</li>
-        <li>Added service monitoring and slow-query analysis to improve response times and recovery</li>
-      </ul>`,
-      visible: true,
-    },
-    {
-      id: "p2",
-      name: "Messaging and Job Platform",
-      role: "Backend Engineer",
-      date: "2022.09 - 2023.06",
-      description: `<ul>
-        <li>Internal service for submitting, scheduling, and executing asynchronous jobs</li>
-        <li>Spring Boot and Kafka handle job delivery, consumption, and status tracking</li>
-        <li>Added backoff retries and idempotent processing to handle duplicate messages and transient failures</li>
-        <li>MySQL stores job state while Redis supports short-term deduplication and scheduling locks</li>
-      </ul>`,
-      visible: true,
-    },
-    {
-      id: "p3",
-      name: "Service Health and Alert Center",
-      role: "Backend Engineer",
-      date: "2022.07 - 2022.12",
-      description: `<ul>
-        <li>Built APIs for service health collection and alert rule management</li>
-        <li>Designed alert event persistence and status transitions with service and environment filters</li>
-        <li>Scheduled threshold checks and notifications with deduplication to reduce repeated alerts</li>
-        <li>Added Docker development setup and deployment documentation for team onboarding</li>
+        <li>Open-source Go &amp; Redis scheduler with cron triggers, worker heartbeats, and idempotent retries</li>
+        <li>Published Docker quickstart and OpenTelemetry tracing; adopted by 600+ developers on GitHub</li>
       </ul>`,
       visible: true,
     },
@@ -300,30 +301,30 @@ export const initialResumeStateEn = {
       order: 0,
     },
     {
-      id: "skills",
-      title: "Skills",
-      icon: "⚡",
-      enabled: true,
-      order: 1,
-    },
-    {
       id: "experience",
       title: "Experience",
       icon: "💼",
       enabled: true,
-      order: 2,
+      order: 1,
     },
     {
       id: "projects",
       title: "Projects",
       icon: "🚀",
       enabled: true,
-      order: 3,
+      order: 2,
     },
     {
       id: "education",
       title: "Education",
       icon: "🎓",
+      enabled: true,
+      order: 3,
+    },
+    {
+      id: "skills",
+      title: "Skills",
+      icon: "⚡",
       enabled: true,
       order: 4,
     },
@@ -358,6 +359,154 @@ export const blankResumeState = {
   publications: [],
   certificates: [],
   menuSections: [initialResumeState.menuSections[0]],
+};
+
+export const initialResumeStateZhHant = {
+  title: "後端開發工程師履歷",
+  basic: {
+    name: "林知遠",
+    title: "後端開發工程師",
+    employementStatus: "在職，考慮機會",
+    email: "lin.zhiyuan@example.com",
+    phone: "0912-345-678",
+    location: "臺北市信義區",
+    birthDate: "1996-08",
+    fieldOrder: getDefaultFieldOrder("zh-hant"),
+    icons: {
+      email: "Mail",
+      phone: "Phone",
+      birthDate: "CalendarRange",
+      employementStatus: "Briefcase",
+      location: "MapPin",
+    },
+    photoConfig: DEFAULT_CONFIG,
+    customFields: [
+      {
+        id: "personal",
+        label: "技術部落格",
+        value: "https://blog.example.com",
+        icon: "Globe",
+      },
+    ],
+    photo: "/avatar.png",
+    githubKey: "",
+    githubUseName: "",
+    githubContributionsVisible: false,
+  },
+  education: [
+    {
+      id: "1",
+      school: "國立臺灣大學",
+      major: "資訊工程學系",
+      degree: "學士",
+      startDate: "2015-09",
+      endDate: "2019-06",
+      visible: true,
+      gpa: "",
+      logo: "",
+      description: `<ul>
+        <li>主修資料結構、作業系統、電腦網路與資料庫系統，於課程專案實作執行緒池與基於 TCP 的檔案傳輸服務</li>
+        <li>於資料庫課程完成圖書借閱系統，規劃館藏、讀者與借閱紀錄三類資料表，透過交易確保借還一致性</li>
+        <li>參與實驗室設備預約服務開發，負責預約與取消介面，透過時段衝突檢查避免重複佔用</li>
+      </ul>`,
+    },
+  ],
+  skillContent: `<div class="skill-content">
+  <ul>
+    <li>Java 開發：熟悉集合、執行緒池與併發控制，能結合執行緒堆疊與 JVM 垃圾回收日誌排查介面阻塞與延遲抖動</li>
+    <li>介面設計：使用 Spring Boot、Spring MVC 與 MyBatis 開發商業邏輯介面，統一處理參數驗證、分頁查詢與例外回應</li>
+    <li>資料儲存：使用 MySQL 設計資料表並分析慢查詢，依執行計畫調整複合索引，搭配 Redis 快取高頻讀取資料</li>
+    <li>訊息處理：使用 Kafka 拆分非同步任務，以業務唯一鍵辨識重複訊息，並為暫時性失敗設計退避重試與人工補償機制</li>
+    <li>服務治理：熟悉逾時、限流與熔斷的適用場景，依下游服務回應時間設定呼叫預算，避免故障向上游擴散</li>
+    <li>開發交付：使用 Maven 管理相依套件、Docker 打包服務，在持續整合流程完成編譯測試並保留可回滾映像版本</li>
+    <li>品質保障：使用 JUnit 與 Mockito 覆蓋訂單狀態變更的正常與異常分支，透過日誌請求編號追蹤跨服務呼叫</li>
+  </ul>
+</div>`,
+  selfEvaluationContent: "",
+  experience: [
+    {
+      id: "1",
+      company: "雲杉科技",
+      position: "後端開發工程師",
+      date: "2022.07 - 至今",
+      visible: true,
+      logo: "",
+      details: `<ul>
+      <li>負責交易與訂單服務的介面設計與交付，與產品、支付及倉儲團隊制定狀態流轉規則，處理取消訂單與出貨併發情境</li>
+      <li>分析訂單清單慢查詢日誌，依商戶、狀態與建立時間調整複合索引，核心查詢介面平均回應時間降低約 35%</li>
+      <li>將高頻存取商品資訊寫入 Redis，商品異動時主動失效快取，並為熱門鍵設定錯開過期時間以減輕資料庫瞬時壓力</li>
+      <li>將訂單通知移交 Kafka 非同步處理，記錄每次投遞結果與失敗原因，協助客服依訂單編號查詢並補發遺漏通知</li>
+      <li>為上線流程補齊介面回歸測試與監控儀表板，依版本對比錯誤率、介面耗時與消費積壓，加速發佈後故障定位</li>
+    </ul>`,
+    },
+  ],
+  draggingProjectId: null,
+  projects: [
+    {
+      id: "p1",
+      name: "交易訂單服務",
+      role: "後端開發",
+      date: "2023.01 - 至今",
+      description: `<ul>
+        <li>設計訂單建立、付款確認、取消與售後介面，集中驗證允許的狀態變更，避免已取消訂單被延遲回呼重新啟用</li>
+        <li>於同一 MySQL 交易內儲存訂單主表、商品明細與待發佈事件，確保交易回滾後不會向倉儲系統送出無效訂單</li>
+        <li>以請求唯一鍵辨識用戶端重複提交，透過帶庫存條件的更新語句扣減可用量，防止併發下單造成超賣</li>
+        <li>透過 Kafka 向履約服務派發訂單事件，消費端依事件編號去重，並支援依訂單編號重放處理失敗的訊息</li>
+        <li>依商戶與時間區間最佳化歷史訂單檢索，以游標分頁取代深分頁，大幅減少連續翻頁的資料庫掃描筆數</li>
+      </ul>`,
+      visible: true,
+    },
+    {
+      id: "p2",
+      name: "統一訊息與任務平台",
+      role: "後端開發",
+      date: "2022.09 - 2023.06",
+      description: `<ul>
+        <li>為通知發送、報表產製等業務提供統一任務介面，呼叫端提交後取得任務編號，可即時查詢進度與失敗原因</li>
+        <li>基於 Spring Boot 與 Kafka 分離任務提交與執行，依任務類型切分消費組，避免耗時報表阻塞即時通知</li>
+        <li>區分暫時故障與無效請求，僅對暫時故障執行退避重試，超過上限後保留現場資訊供維運人員檢查與重放</li>
+        <li>以 MySQL 儲存任務狀態、嘗試次數與最近錯誤，透過條件更新領取待執行任務，避免多實例重複排程</li>
+      </ul>`,
+      visible: true,
+    },
+  ],
+  menuSections: [
+    { id: "basic", title: "基本資訊", icon: "👤", enabled: true, order: 0 },
+    { id: "skills", title: "專業技能", icon: "⚡", enabled: true, order: 1 },
+    { id: "experience", title: "工作經歷", icon: "💼", enabled: true, order: 2 },
+    { id: "projects", title: "專案經驗", icon: "🚀", enabled: true, order: 3 },
+    { id: "education", title: "學歷背景", icon: "🎓", enabled: true, order: 4 },
+  ],
+  publications: [],
+  certificates: [],
+  customData: {},
+  activeSection: "basic",
+  globalSettings: initialGlobalSettings,
+};
+
+export const blankResumeStateZhHant = {
+  ...initialResumeStateZhHant,
+  title: "新建履歷",
+  basic: {
+    ...initialResumeStateZhHant.basic,
+    name: "",
+    title: "",
+    email: "",
+    phone: "",
+    location: "",
+    birthDate: "",
+    employementStatus: "",
+    photo: "",
+    customFields: [],
+  },
+  education: [],
+  skillContent: "",
+  selfEvaluationContent: "",
+  experience: [],
+  projects: [],
+  publications: [],
+  certificates: [],
+  menuSections: [initialResumeStateZhHant.menuSections[0]],
 };
 
 export const blankResumeStateEn = {

@@ -1,0 +1,15 @@
+{
+  "version": "1.0",
+  "skills": [
+    {
+      "name": "easy-resume",
+      "description": "Build, tailor, audit ATS/JD keyword gaps, anonymize PII, and import/export multilingual resumes across 17 templates via EasyResume MCP.",
+      "url": "https://cv.oncebench.com/.well-known/skills/easy-resume/SKILL.md",
+      "mcp": "https://cv.oncebench.com/mcp",
+      "files": [
+        "SKILL.md",
+        "references/templates-and-compliance.md"
+      ]
+    }
+  ]
+}

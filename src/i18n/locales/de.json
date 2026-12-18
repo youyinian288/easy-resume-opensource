@@ -1,0 +1,2694 @@
+{
+  "common": {
+    "title": "EasyResume - Lebenslauf-Editor",
+    "subtitle": "Kostenloser Online-Lebenslauf-Editor ohne Anmeldung",
+    "description": "Datenschutzfreundlicher Lebenslauf-Editor mit Live-Vorschau, KI-Formulierungshilfe und PDF-Export ohne Wasserzeichen.",
+    "dashboard": "Übersicht",
+    "edit": "Bearbeiten",
+    "delete": "Löschen",
+    "newResume": "Neuer Lebenslauf",
+    "copy": "Duplizieren",
+    "cancel": "Abbrechen",
+    "confirm": "Bestätigen",
+    "deleteSuccess": "Gelöscht",
+    "deleteModuleConfirm": "Möchtest du diesen Abschnitt wirklich löschen? Dies kann nicht rückgängig gemacht werden.",
+    "configured": "Konfiguriert",
+    "notConfigured": "Nicht konfiguriert",
+    "toggleSidebar": "Seitenleiste umschalten"
+  },
+  "home": {
+    "seo": {
+      "title": "EasyResume: Lebenslauf & DIN-5008-Bewerbungsmappe als PDF",
+      "description": "Tabellarischen Lebenslauf, DIN-5008-Anschreiben & Zeugnisse lokal ohne Abo als Bewerbungsmappe (PDF) ohne Wasserzeichen erstellen – inkl. KI-Hilfe."
+    },
+    "paperStudio": {
+      "title": "Lebenslauf schreiben,\ndirekt als PDF laden.",
+      "intro": "EasyResume ist ein kostenloser Online-Lebenslauf-Editor ohne Anmeldung mit 17 Vorlagen inkl. tabellarischem DACH-Lebenslauf & DIN-5008-Anschreiben, KI-Formulierungshilfe und PDF-Export ohne Wasserzeichen. Klicke unten in den Mustertext, um ihn direkt zu testen.",
+      "sampleLabel": "Interaktiver Muster-Lebenslauf",
+      "import": "Lebenslauf-JSON importieren",
+      "create": "Lebenslauf erstellen",
+      "name": "Lukas Weber",
+      "role": "Senior Softwareentwickler · München",
+      "experience": "Berufserfahrung",
+      "position": "Tech Lead Mobile / AlpenCloud GmbH",
+      "sample": "Architektur der Cloud-Synchronisation für iOS und Web aufgebaut und die Ladezeit um 38 % reduziert.",
+      "edit": "Mustertext bearbeiten",
+      "skills": "Kenntnisse",
+      "skillList": "TypeScript · Swift · React · Cloud-Architektur",
+      "trustBar": "Ohne Anmeldung · Lokal gespeichert · PDF ohne Wasserzeichen · Open Source",
+      "mockupAlt": "Vorschau der EasyResume Editor-Oberfläche",
+      "tryHint": "Klicke auf die Zeile unten, um direkt zu testen"
+    },
+    "features": {
+      "title": "Warum EasyResume für deine Bewerbung?",
+      "subtitle": "Formuliere Stationen präziser mit KI, wähle deutsche DIN-Vorlagen und exportiere eine komplette Bewerbungsmappe.",
+      "ai": {
+        "badge": "KI & DIN-Standards",
+        "title": "Bessere Formulierungen, echte DACH-Normen",
+        "description": "Optimiere Stichpunkte gezielt mit KI und wechsle mit einem Klick zwischen deutschem Lebenslauf, DIN-5008-Anschreiben, US-ATS, JIS und CV.",
+        "item1": "KI-Optimierung",
+        "item1_description": "Schärft Tätigkeiten und messbare Erfolge – du bestätigst jede Änderung",
+        "item2": "DACH-Norm & Bewerbungsmappe",
+        "item2_description": "Fügt Anschreiben, Lebenslauf und Zeugnisse in ein einziges PDF zusammen",
+        "eyebrow": "Schreiben"
+      },
+      "storage": {
+        "badge": "Datenschutz & Sync",
+        "title": "Lokal zuerst, bereit für Web & iOS",
+        "description": "Deine Daten bleiben standardmäßig im Browser. Nutze lokale Ordner-Backups, JSON-Austausch oder optionalen Apple-Cloud-Sync.",
+        "item1": "Lokale Speicherung & Apple-Sync",
+        "item1_description": "Ohne Konto nutzbar – optionaler Sync mit der EasyResume iOS-App",
+        "item2": "PDF-, Mappen- & JSON-Export",
+        "item2_description": "Exportiert Text-PDFs, komplette Bewerbungsmappen, PNG, JSON & Markdown",
+        "eyebrow": "Speicherung"
+      },
+      "preview": {
+        "badge": "Echtzeit-Vorschau",
+        "description": "Bearbeite und prüfe deinen Lebenslauf Seite an Seite in Echtzeit – mit professionellen Vorlagen und schnellem PDF-Export.",
+        "item1": "Live-Vorschau jeder Änderung",
+        "item2": "Mehrere Exportformate",
+        "title": "Echtzeit-Vorschau (WYSIWYG)"
+      }
+    },
+    "cta": {
+      "title": "Mit einer sauberen Bewerbungsmappe zum nächsten Job",
+      "description": "Starte ohne Registrierung und lade Lebenslauf und Anschreiben kostenlos als PDF herunter.",
+      "button": "Kostenlos starten"
+    },
+    "pricing": {
+      "title": "Preise: Kernfunktionen kostenlos, keine Abo-Falle",
+      "subtitle": "Editor, alle 17 Vorlagen und wasserzeichenfreie PDF-Exporte sind dauerhaft kostenlos ohne Anmeldung. Pro gibt es einmalig über die iOS-App inklusive Cloud-Sync und 20 KI-Credits.",
+      "plans": [
+        {
+          "name": "Kostenlos (Ohne Konto)",
+          "price": "0 €",
+          "priceNote": "dauerhaft kostenlos",
+          "description": "Vollständiger Editor inkl. DIN-Vorlagen und Bewerbungsmappen-PDF.",
+          "features": [
+            "17 Vorlagen inkl. Lebenslauf, DIN-5008-Anschreiben & ATS",
+            "Wasserzeichenfreier PDF-, Bewerbungsmappe-, PNG- & JSON-Export",
+            "Kompatibel mit EasyResume Web & iOS JSON-Dateien",
+            "Lokale Speicherung im Browser ohne Registrierung"
+          ],
+          "note": "Keine Anmeldung nötig"
+        },
+        {
+          "name": "Pro-Dauerlizenz (Web + iOS)",
+          "price": "Einmalig",
+          "priceNote": "kein Abo",
+          "description": "Einmalig in der EasyResume iOS-App freischalten und per Apple-Login im Web mitnutzen.",
+          "features": [
+            "Verschlüsselter Cloud-Sync zwischen Web und iOS",
+            "20 integrierte KI-Credits für Optimierung & Übersetzung",
+            "iOS-Spracheingabe, Zeugnis-Scanner & Bewerbungs-Tracker",
+            "Einmalig freischalten – Cloud-Sync & alle weiteren Pro-Funktionen bleiben dauerhaft aktiv"
+          ],
+          "note": "Mit Apple anmelden"
+        }
+      ],
+      "cta": "Jetzt kostenlos starten",
+      "footnote": "Kein kostenpflichtiger PDF-Download und keine monatlichen Abogebühren."
+    },
+    "faq": {
+      "title": "Häufige Fragen",
+      "items": [
+        {
+          "question": "Ist der PDF-Export wirklich kostenlos und ohne Wasserzeichen?",
+          "answer": "Ja. Alle 17 Vorlagen, die Bewerbungsmappe sowie der PDF-, PNG-, JSON- und Markdown-Export sind komplett kostenlos, ohne Wasserzeichen und ohne Registrierung. Die integrierte KI-Optimierung und Übersetzung ist in der einmaligen EasyResume iOS-Pro-Lizenz enthalten (20 geteilte Cloud-Credits via Apple-Login)."
+        },
+        {
+          "question": "Bleiben meine Bewerbungsdaten privat?",
+          "answer": "Standardmäßig werden alle Lebensläufe ausschließlich lokal in deinem Browser gespeichert. Nur wenn du aktiv den Apple-Cloud-Sync nutzt, werden Daten verschlüsselt synchronisiert."
+        },
+        {
+          "question": "Kann ich Anschreiben, Lebenslauf und Zeugnisse in ein PDF packen?",
+          "answer": "Ja. Im Export-Dialog steht die Funktion „Bewerbungsmappe (PDF)“ bereit, die DIN-5008-Anschreiben, Lebenslauf und hochgeladene Zeugnisse automatisch zusammenfügt."
+        },
+        {
+          "question": "Wie übertrage ich meinen Lebenslauf zwischen iPhone und PC?",
+          "answer": "Du kannst jederzeit eine JSON-Datei zwischen Web und der EasyResume iOS-App austauschen – oder dich nach dem einmaligen Pro-Kauf auf beiden Geräten mit derselben Apple-ID anmelden."
+        },
+        {
+          "question": "Sind die PDFs ATS-tauglich und durchsuchbar?",
+          "answer": "Ja. Die lokalen Exporte enthalten eine echte, markierbare Textebene sowie klickbare Links statt gerasterter Bilder."
+        }
+      ]
+    },
+    "redesign": {
+      "start": "Jetzt starten",
+      "nav": {
+        "features": "Funktionen",
+        "templates": "Vorlagen",
+        "pricing": "Preise",
+        "label": "Hauptnavigation",
+        "home": "EasyResume Startseite",
+        "language": "Sprache wechseln",
+        "theme": "Design wechseln",
+        "menu": "Menü öffnen",
+        "close": "Menü schließen",
+        "skip": "Zum Inhalt springen",
+        "contact": "Kontakt",
+        "xiaohongshuAlt": "Kontakt QR-Code",
+        "guides": "Ratgeber",
+        "jpRirekisho": "JIS Rirekisho",
+        "jpShokumukeirekisho": "Shokumukeirekisho",
+        "jpGuide": "JIS-Ratgeber",
+        "deLebenslauf": "Lebenslauf",
+        "deAnschreiben": "Anschreiben",
+        "dePacket": "Bewerbungsmappe",
+        "frCv": "CV Français",
+        "frLettre": "Bewerbungsschreiben",
+        "frPacket": "Mappe PDF"
+      },
+      "hero": {
+        "editorAlt": "EasyResume Arbeitsbereich mit Editor und Live-Vorschau",
+        "free": "Kostenlos. Ohne Konto.",
+        "ai": "KI-Hilfe",
+        "local": "Lokal & Apple-Sync"
+      },
+      "templates": {
+        "title": "Klare Designs für Deutschland, DACH & weltweit",
+        "description": "Vom tabellarischen Lebenslauf und DIN-5008-Anschreiben bis hin zu internationalen ATS-Vorlagen.",
+        "browse": "Vorlagen ansehen",
+        "all": "Alle 17 Vorlagen",
+        "samplePdf": "Beispiel-PDF ansehen",
+        "choose": "Vorlage auswählen",
+        "classic": "Klassisch",
+        "minimalist": "Minimalistisch",
+        "editorial": "Editorial",
+        "swiss": "Schweizer Stil",
+        "jp-rirekisho": "JIS Rirekisho",
+        "jp-shokumukeirekisho": "Shokumukeirekisho",
+        "de-lebenslauf": "DACH-Lebenslauf",
+        "de-anschreiben": "DIN-5008-Anschreiben",
+        "fr-cv": "Französischer CV",
+        "fr-lettre-motivation": "Lettre de motivation",
+        "preview": "Vorschau für {name}",
+        "alt": "Beispiel-Lebenslauf in der Vorlage {name}",
+        "previewDescription": "Vorschau der Vorlage. Öffne den Editor, um direkt mit deinen Daten zu starten.",
+        "use": "Vorlage verwenden",
+        "details": "Details"
+      },
+      "footer": {
+        "note": "Kostenlos und ohne Anmeldung. Viel Erfolg bei deiner Bewerbung.",
+        "source": "Quellcode"
+      },
+      "illustrations": {
+        "experience": "Berufserfahrung",
+        "draft": "ENTWURF",
+        "before": "Cloud-Sync für Web und iOS entwickelt und Performance verbessert.",
+        "polished": "Präziser formuliert",
+        "after": "Cloud-Synchronisation zwischen iOS und Web aufgebaut und Ladezeiten um 38 % gesenkt.",
+        "clear": "Klarer Fokus",
+        "concise": "Auf den Punkt",
+        "yourVoice": "Dein Stil bleibt",
+        "review": "Du bestätigst jeden Vorschlag",
+        "complianceHeading": "DIN-Normen & Bewerbungsmappe",
+        "complianceTag": "Schnellwechsel",
+        "complianceLine1": "DE-DIN · 3:4-Foto, Geburtsort & Unterschrift",
+        "complianceLine2": "US-ATS · Foto & Datum automatisch ausblenden",
+        "complianceLine3": "Mappe · Anschreiben + Lebenslauf + Zeugnisse PDF",
+        "complianceBadge": "17 Vorlagen · DACH & Global",
+        "yourResume": "Dein Lebenslauf",
+        "apply": "Bewerbung",
+        "backup": "Web / iOS Austausch",
+        "share": "Bild teilen",
+        "alsoMarkdown": "Auch als Markdown & Druck",
+        "yourDevice": "Dein Gerät. Deine Daten.",
+        "localTitle": "Lokal gespeichert · Optional Apple-Sync",
+        "localCaption": "Jederzeit bearbeiten und sichern."
+      }
+    },
+    "changelog": "Änderungsprotokoll",
+    "footer": {
+      "copyright": " 2025 EasyResume. Alle Rechte vorbehalten."
+    },
+    "header": {
+      "about": "Über uns",
+      "dashboard": "Arbeitsbereich",
+      "features": "Funktionen",
+      "login": "Anmelden",
+      "pricing": "Preise",
+      "register": "Registrieren",
+      "startButton": "Jetzt starten",
+      "title": "EasyResume – Lebenslauf-Editor"
+    },
+    "hero": {
+      "badge": "Intelligente Lebenslauf-Erstellung",
+      "cta": "Jetzt starten",
+      "secondary": "Vorlagen ansehen",
+      "splashTagline": "Ein wenig Glück für jeden Neuanfang",
+      "splashTitle": "EasyResume – Lebenslauf-Editor",
+      "subtitle": "EasyResume kombiniert KI-Optimierung mit DIN-5008- und internationalen Vorlagen – ganz ohne Registrierung.",
+      "title": "Lebensläufe einfach und smart erstellen"
+    },
+    "news": {
+      "content": "Vorlagen für Deutschland DIN, Japan JIS, Frankreich CV & Web/iOS-Sync sind live",
+      "label": "Neu"
+    },
+    "craft": {
+      "pillars": {
+        "titlePrefix": "EasyResume ist mehr als eine Vorlage – es ist ",
+        "titleEmphasis": "dein",
+        "titleSuffix": " Bewerbungsbereich.",
+        "items": [
+          {
+            "label": "17 Vorlagen"
+          },
+          {
+            "label": "ATS-Röntgen"
+          },
+          {
+            "label": "Ehrliche KI"
+          },
+          {
+            "label": "DIN & Global"
+          },
+          {
+            "label": "Sauberes PDF"
+          }
+        ]
+      },
+      "write": {
+        "cta": "Kostenlos starten",
+        "subfeatures": [
+          "17 Profi-Vorlagen",
+          "ATS-Keyword-Check",
+          "KI-Formulierung",
+          "Bewerbungsmappe"
+        ]
+      },
+      "imagine": {
+        "cta": "Lokal & Sync entdecken",
+        "formatsTitle": "Alle Formate direkt lokal",
+        "formats": [
+          "Vektor-PDF",
+          "Word (.docx)",
+          "Mappe PDF",
+          "Langes PNG",
+          "JSON-Backup",
+          "Markdown"
+        ],
+        "devicesTitle": "Web + iOS nahtlos",
+        "devicesSubtitle": "JSON-Austausch ohne Konto oder verschlüsselter Apple-Sync"
+      },
+      "plan": {
+        "eyebrow": "DIAGNOSTIK",
+        "title": "Qualitätsprüfung vor dem Absenden",
+        "description": "Prüfe die ATS-Lesereihenfolge im Klartext, vergleiche Stellenanzeigen-Keywords, kontrolliere Änderungen im Diff und verwalte Varianten lokal.",
+        "cta": "Arbeitsbereich öffnen",
+        "cards": [
+          {
+            "title": "ATS-Klartext-Check",
+            "tag": "Lesefluss",
+            "line1": "1 · Kontakt & Profil",
+            "line2": "2 · Berufserfahrung"
+          },
+          {
+            "title": "Keyword-Abgleich",
+            "tag": "Lokal",
+            "line1": "Treffer: TypeScript · React",
+            "line2": "Empfohlen: Ladezeit-Kennzahl"
+          },
+          {
+            "title": "Versions-Diff",
+            "tag": "Änderungen",
+            "line1": "− Cloud-Sync mitentwickelt",
+            "line2": "+ Ladezeit um 38 % gesenkt"
+          },
+          {
+            "title": "Ziel-Varianten",
+            "tag": "Versionen",
+            "line1": "Tech Lead · München DACH",
+            "line2": "Engineering · US-ATS"
+          }
+        ]
+      },
+      "organize": {
+        "eyebrow": "STRUKTUR",
+        "title": "Aufbau passend für jeden Bewerbungsmarkt",
+        "subtitle": "Ein Lebenslauf als Quelle: wechsle flexibel zwischen deutschem DIN-5008-Standard, US-ATS, japanischem JIS und französischem CV.",
+        "cards": [
+          {
+            "title": "US & Global ATS",
+            "description": "Einspaltige Lesefolge mit ausgeblendetem Foto und Geburtsdatum",
+            "badge1": "Classic Einspaltig",
+            "badge2": "Jake's LaTeX Stil",
+            "badge3": "100 % lesbarer Text"
+          },
+          {
+            "title": "DE / JP / FR Normen",
+            "description": "Tabellarischer Lebenslauf, DIN-5008-Anschreiben & Zeugnismappe",
+            "badge1": "DIN 5008 Anschreiben",
+            "badge2": "JIS 履歴書 & 職務経歴書",
+            "badge3": "Komplette PDF-Mappe"
+          },
+          {
+            "title": "Lokal zuerst & Sync",
+            "description": "Bleibt im Browser, mit Ordner-Backup und optionalem Apple-Sync",
+            "badge1": "Ohne Anmeldung nutzbar",
+            "badge2": "Lokaler Backup-Ordner",
+            "badge3": "Web / iOS JSON-Austausch"
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "name": "Lukas",
+          "initials": "L",
+          "role": "Softwareentwickler · München",
+          "text": "„Direkt im Browser bearbeitet und eine saubere PDF-Bewerbungsmappe ohne Wasserzeichen oder verstecktes Abo heruntergeladen.“"
+        },
+        {
+          "name": "Kenji",
+          "initials": "K",
+          "role": "Produktmanager · Berlin",
+          "text": "„Vom deutschen Lebenslauf mit DIN-Anschreiben bis zum englischen ATS-Format: alles bleibt in einem Profil synchron.“"
+        }
+      ],
+      "customization": {
+        "eyebrow": "VORLAGEN"
+      },
+      "pricing": {
+        "eyebrow": "PREISE",
+        "proBadge": "PRO",
+        "freeCta": "Kostenlos starten",
+        "proCta": "Pro-Tools ansehen"
+      },
+      "cta": {
+        "webButton": "Im Web starten",
+        "iosButton": "Im App Store laden"
+      }
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "appName": "EasyResume - Bewerbung",
+      "resumes": "Lebensläufe",
+      "settings": "Einstellungen",
+      "templates": "Vorlagen",
+      "pro": "Pro-Tools",
+      "ai": "KI-Konfiguration",
+      "proSynced": "Pro synchronisiert",
+      "freeAccount": "Kostenloses Konto",
+      "appleSyncCta": "Mit Apple anmelden",
+      "creditsRemaining": "Noch {remaining}/{total} KI-Credits",
+      "appleSyncHint": "iOS Pro, 20 KI-Credits & Cloud-Sync verknüpfen"
+    },
+    "resumes": {
+      "created": "Erstellt am",
+      "synced": "Synchronisiert",
+      "view": "Ansicht",
+      "myResume": "Meine Lebensläufe",
+      "create": "Lebenslauf erstellen",
+      "newResume": "Neuer Lebenslauf",
+      "newResumeDescription": "Erstelle einen neuen Lebenslauf oder ein Anschreiben.",
+      "import": "Importieren",
+      "untitled": "Unbenannter Lebenslauf",
+      "importSuccess": "Lebenslauf importiert",
+      "importError": "Import fehlgeschlagen. Dateiformat prüfen.",
+      "importErrors": {
+        "invalidJson": "Die Datei enthält kein gültiges JSON.",
+        "unrecognizedResume": "Unbekanntes JSON-Format (unterstützt Web- und iOS-Exporte).",
+        "emptyResume": "Diese JSON-Datei enthält keine ausgefüllten Felder."
+      },
+      "importDialog": {
+        "title": "Lebenslauf importieren",
+        "jsonTitle": "JSON importieren",
+        "jsonDescription": "Exportierte Lebenslauf-Datei (.json) einlesen",
+        "jsonDialogDescription": "Importiere eine JSON-Datei aus EasyResume Web oder der iOS-App.",
+        "iosCompatHint": "Plattformübergreifend: funktioniert mit Web-JSON und nativen iOS-Exporten.",
+        "markdownTitle": "Markdown (.md) importieren",
+        "markdownDescription": "Strukturierte Markdown-Lebensläufe direkt übernehmen.",
+        "pdfTitle": "PDF-Lebenslauf importieren (Canva / Alt-PDF)",
+        "pdfDescription": "Text lokal auslesen, Felder im Assistenten prüfen und sauber neu aufbauen.",
+        "confirmImport": "Kalibrierten Lebenslauf erstellen",
+        "cancelImport": "Abbrechen",
+        "additionalInformation": "Weitere Angaben",
+        "aiSectionTitle": "KI-Extraktion",
+        "backToMarkdown": "Zurück zum Dokument",
+        "cancelParsing": "Analyse abbrechen",
+        "configRequired": "Füge in den KI-Einstellungen ein PDF-fähiges Modell hinzu und weise es dem PDF-Import zu.",
+        "configure": "Modell konfigurieren",
+        "description": "Importmethode wählen und extrahierte Inhalte vor der Übernahme prüfen.",
+        "education": "Ausbildung",
+        "errors": {
+          "authenticationFailed": "Der API-Schlüssel wurde abgelehnt. Prüfe bei Relay-Diensten die Basis-URL.",
+          "configRequired": "Konfiguriere und wähle zuerst ein KI-Modell für den Import.",
+          "emptyMarkdown": "Lade zuerst eine Datei hoch oder füge Markdown-Text ein.",
+          "emptyOutput": "Keine verwertbaren Lebenslaufdaten extrahiert. Dokument prüfen oder anderes Modell wählen.",
+          "fileTooLarge": "PDF ist größer als 20 MB. Komprimieren und erneut versuchen.",
+          "invalidEndpoint": "Die Basis-URL muss eine HTTP(S)-Adresse ohne Query-Parameter oder Zugangsdaten sein.",
+          "invalidImages": "Ungültige Seitenbilder. Wähle das PDF erneut aus.",
+          "invalidMarkdown": "Markdown nicht lesbar. UTF-8-.md- oder .markdown-Datei wählen.",
+          "invalidOutput": "Das Modell lieferte eine ungültige Struktur. Erneut versuchen oder anderes Modell wählen.",
+          "invalidPdf": "PDF konnte nicht gelesen werden. Auf Beschädigung oder Verschlüsselung prüfen.",
+          "invalidProvider": "Anbieter und API-Protokoll stimmen nicht überein. Modelleinstellungen prüfen.",
+          "invalidRequest": "Ungültige Importanfrage. Seite neu laden und erneut versuchen.",
+          "markdownTooLarge": "Markdown überschreitet 128 KB bzw. 30.000 Zeichen. Inhalt kürzen.",
+          "modelAccessDenied": "Der API-Schlüssel ist gültig, hat aber keinen Zugriff auf das gewählte Modell.",
+          "modelOrEndpointError": "Modell oder Endpunkt hat die Anfrage abgelehnt. Modell-ID, Basis-URL, Protokoll und Bild-Unterstützung prüfen.",
+          "networkError": "Verbindung zum Modelldienst fehlgeschlagen. Netzwerk, Proxy und Basis-URL prüfen.",
+          "rateLimited": "Ratenlimit oder Kontingent des Anbieters erreicht. Später erneut versuchen.",
+          "refused": "Das Modell hat die Verarbeitung abgelehnt. Datei prüfen oder anderes Modell wählen.",
+          "requestTooLarge": "Seitenbilder überschreiten das Größenlimit. PDF aufteilen und erneut versuchen.",
+          "timeout": "Zeitüberschreitung bei der Extraktion. Dokument kürzen oder schnelleres Modell wählen.",
+          "tooManyPages": "PDF hat mehr als 10 Seiten. Aufteilen und erneut versuchen.",
+          "truncatedOutput": "Die Modellantwort war unvollständig. Dokument kürzen und erneut versuchen.",
+          "upstreamError": "Der Modelldienst ist vorübergehend nicht verfügbar. Später erneut versuchen.",
+          "visionTestFailed": "Testbild wurde nicht korrekt erkannt. Bildunterstützung von Modell und Endpunkt prüfen."
+        },
+        "experience": "Berufserfahrung",
+        "importFailed": "Datei konnte nicht eingelesen werden. Bitte Dateiformat prüfen und erneut versuchen.",
+        "scannedPdfError": "Dieses PDF scheint ein reiner Bild-Scan ohne auswählbare Textebene zu sein. Bitte führe zuerst eine OCR-Erkennung durch oder importiere ein textbasiertes PDF, Markdown oder JSON.",
+        "importing": "Wird importiert…",
+        "markdownDefaultTitle": "Aus Markdown importierter Lebenslauf",
+        "markdownImageNote": "Nur Text. Bilder im Dokument werden nicht geladen oder erkannt.",
+        "markdownInstructions": "Dokument hochladen oder einfügen. Die KI ordnet die Inhalte zur Prüfung den Lebenslauf-Feldern zu.",
+        "markdownLimit": "UTF-8-.md- / .markdown-Dateien bis 128 KB und 30.000 Zeichen.",
+        "markdownParse": "Importieren",
+        "markdownParsing": "KI liest deinen Lebenslauf. Du kannst das Ergebnis gleich prüfen…",
+        "markdownPlaceholder": "# Name\n\n## Berufserfahrung\nUnternehmen, Position, Zeitraum und Erfolge…\n\nOder bestehenden Markdown-Lebenslauf hier einfügen.",
+        "markdownPreviewDescription": "Prüfe unten die erkannten Daten. Mit Bestätigung wird ein neuer Lebenslauf in der Standardvorlage erstellt.",
+        "markdownSuccess": "Markdown-Lebenslauf importiert",
+        "markdownTextLabel": "Markdown-Dokument",
+        "markdownUpload": "Markdown-Datei wählen",
+        "missingName": "Kein Name erkannt. Nach dem Erstellen im Editor ergänzen.",
+        "modelLabel": "Import-Modell: {model}",
+        "modelNotConfigured": "Kein Modell zugewiesen",
+        "pdfError": "PDF-Import fehlgeschlagen. Datei und PDF-Modell prüfen.",
+        "pdfSuccess": "PDF importiert",
+        "previewDescription": "Übernahme erfolgt in die Standardvorlage. Details danach im Editor anpassen; Original-Layout und Fotos werden nicht übernommen.",
+        "previewTitle": "Extrahierten Lebenslauf prüfen",
+        "projects": "Projekte",
+        "publications": "Publikationen",
+        "selfEvaluation": "Profil",
+        "skills": "Kenntnisse",
+        "multiFormatDesc": "Importieren Sie PDF (inkl. Canva), Word (.docx), Markdown, JSON oder ZIP-Backups — 100 % lokal im Browser.",
+        "docxTitle": "Word-Dokument (.docx) importieren",
+        "docxDescription": ".docx-Absätze lokal parsen und vor dem Import prüfen.",
+        "zipTitle": "ZIP-Backup wiederherstellen",
+        "zipShortDesc": "Alle Dokumente laden",
+        "zipEmptyError": "Keine gültigen Lebenslauf-JSON-Dateien im ZIP gefunden.",
+        "zipRestoreSuccess": "{count} Lebensläufe aus ZIP wiederhergestellt",
+        "calibrateTitle": "Importierte Felder prüfen & kalibrieren",
+        "calibrateDesc": "Kontaktdaten und einspaltige ATS-Vorlage vor dem Öffnen bestätigen.",
+        "targetTemplate": "Ziel-Vorlage",
+        "statExperience": "Berufserfahrung",
+        "statProjects": "Projekte",
+        "statEducation": "Ausbildung",
+        "parseWarningsHint": "{count} Parsing-Hinweise im Quell-PDF gefunden — der Neuaufbau behebt diese automatisch.",
+        "backButton": "Zurück",
+        "zipDuplicateTitle": "Doppelte Lebensläufe erkannt",
+        "zipDuplicateDesc": "Das Backup enthält {total} Lebenslauf/Lebensläufe, davon stimmen {duplicates} mit vorhandenen Einträgen überein. Wie möchten Sie fortfahren?",
+        "zipDuplicateListLabel": "Übereinstimmende Lebensläufe:",
+        "zipSkipDuplicates": "Duplikate überspringen ({count} neu importieren)",
+        "zipOverwriteDuplicates": "Vorhandene Lebensläufe überschreiben",
+        "zipImportAsCopies": "Alle als neue Kopien importieren",
+        "zipAllDuplicatesSkipped": "{count} doppelte(r) Lebenslauf/Lebensläufe übersprungen"
+      },
+      "notice": {
+        "title": "Hinweis",
+        "description": "Richte in den Einstellungen einen lokalen Sicherungsordner ein, um Datenverlust beim Leeren des Browser-Caches zu vermeiden.",
+        "goToSettings": "Zu den Einstellungen"
+      },
+      "deleteConfirmTitle": "Lebenslauf wirklich löschen?",
+      "deleteConfirmDescription": "Dieser Vorgang kann nicht rückgängig gemacht werden. Alle Daten dieses Dokuments werden lokal gelöscht.",
+      "createDialog": {
+        "title": "Neuen Lebenslauf erstellen",
+        "description": "Mit einer Vorlage oder einer leeren Seite beginnen",
+        "cancel": "Abbrechen",
+        "create": "Erstellen",
+        "blankTitle": "Leerer Lebenslauf",
+        "startFromBlank": "Leer starten",
+        "startFromTemplate": "Aus Vorlage starten",
+        "blankCardDescription": "Standardlayout verwenden und komplett neu beginnen.",
+        "blankThumbnailDescription": "Mit einer leeren Seite starten und alle Bereiche frei aufbauen.",
+        "createNow": "Jetzt erstellen",
+        "backToGrid": "Zurück zur Vorlagenübersicht",
+        "blankPreviewDescription": "Ohne Vorgaben auf einer leeren Seite beginnen.",
+        "useThisTemplate": "Diese Vorlage verwenden",
+        "namePlaceholder": "Lebenslauftitel",
+        "sample": {
+          "company": "Google",
+          "position": "Senior Softwareentwickler",
+          "present": "heute",
+          "workDescription": "Leitete das Frontend-Team und verbesserte die Seitenleistung um 40 %."
+        },
+        "switchTemplate": "Vorlage wechseln",
+        "tabs": {
+          "fromTemplate": "Aus Vorlage",
+          "uploadFile": "Datei hochladen"
+        },
+        "gradWizardTitle": "Berufseinsteiger- & Werkstudent-Assistent",
+        "gradWizardDesc": "In 4 kurzen Fragen Studium, Projekte und Nebenjobs in einen ATS-Lebenslauf umwandeln.",
+        "gradWizardCta": "Assistent starten",
+        "gradSchool": "Hochschule / Schule",
+        "gradMajor": "Studiengang & Abschlussjahr",
+        "gradProject": "Studienprojekt / Abschlussarbeit",
+        "gradActivity": "Werkstudent / Verein / Nebenjob",
+        "gradSkills": "Kenntnisse (kommagetrennt)",
+        "gradBuildAction": "Einsteiger-Lebenslauf erstellen",
+        "gradTitle": "Berufseinsteiger",
+        "gradNamePlaceholder": "Lukas Weber",
+        "gradRolePlaceholder": "Junior Softwareentwickler / Werkstudent",
+        "gradSchoolPlaceholder": "Technische Universität München",
+        "gradMajorPlaceholder": "Informatik (Abschluss 2026)",
+        "gradProjectPlaceholder": "Abschlussarbeit / Forschungsprojekt",
+        "gradProjectImpactPlaceholder": "Y mit X umgesetzt und Z um [N %] verbessert...",
+        "gradActivityPlaceholder": "Tutor / Fachschaft / Werkstudententätigkeit",
+        "gradActivityImpactPlaceholder": "N Studierende betreut / Event mit N Teilnehmenden organisiert...",
+        "gradSkillsPlaceholder": "Python, TypeScript, React, SQL, Git",
+        "gradDefaultDegree": "B.Sc.",
+        "gradDefaultProjectRole": "Studienprojekt / Abschlussarbeit",
+        "gradDefaultActivityCompany": "Hochschulengagement / Nebenjob"
+      },
+      "lastEdited": "Zuletzt bearbeitet",
+      "continueEditing": "Weiterbearbeiten",
+      "compareDiff": "Diff-Vergleich",
+      "zipBackup": "ZIP-Backup",
+      "zipBackupSuccess": "{count} Lebensläufe als ZIP-Backup exportiert",
+      "branchVariant": "Stellen-Variante ableiten",
+      "branchShort": "Variante",
+      "branchCreated": "Neue stellenbezogene Variante vom Master-Lebenslauf erstellt",
+      "variantBadge": "Variante",
+      "diffDialog": {
+        "title": "Master-Profil & Versions-Diff",
+        "description": "Vergleichen Sie zwei Lebenslauf-Versionen wortgenau mit Rot/Grün-Markierung.",
+        "baseLabel": "Basis / Master",
+        "targetLabel": "Ziel-Variante",
+        "addedLabel": "Ergänzungen",
+        "removedLabel": "Entfernungen",
+        "identical": "Beide gewählten Versionen haben identischen Textinhalt."
+      }
+    },
+    "settings": {
+      "title": "Einstellungen",
+      "description": "Darstellung, Anzeigesprache und lokale Datensicherung verwalten.",
+      "appearance": {
+        "title": "Erscheinungsbild",
+        "description": "Wähle ein helles oder dunkles Design.",
+        "light": "Hell",
+        "dark": "Dunkel",
+        "system": "Systemstandard"
+      },
+      "language": {
+        "title": "Sprache",
+        "description": "Wähle deine Anzeigesprache – regionale Lebenslauf-Standards werden automatisch priorisiert.",
+        "zh": "简体中文",
+        "zhDesc": "Chinesisch (Vereinfacht)",
+        "zhHant": "繁體中文",
+        "zhHantDesc": "Chinesisch (Traditionell / TW & HK)",
+        "en": "English",
+        "enDesc": "Englisch (US ATS)",
+        "ja": "日本語",
+        "jaDesc": "Japanisch (JIS Rirekisho)",
+        "de": "Deutsch",
+        "deDesc": "Deutsch (DIN / DACH)",
+        "fr": "Français",
+        "frDesc": "Französisch (CV / Alternance)",
+        "loadError": "Die Sprachdatei konnte nicht geladen werden. Prüfe deine Verbindung und lade die Seite neu."
+      },
+      "syncDirectory": {
+        "title": "Lokaler Sicherungsordner",
+        "description": "Wähle einen Ordner zur lokalen Sicherung und Synchronisierung deiner Lebensläufe.",
+        "currentSyncFolder": "Aktueller Sicherungsordner",
+        "noFolderConfigured": "Kein Sicherungsordner konfiguriert",
+        "changeFolder": "Ordner ändern",
+        "selectFolder": "Ordner auswählen",
+        "statusConfigured": "Konfiguriert",
+        "statusNotConfigured": "Nicht konfiguriert",
+        "removeFolder": "Sicherungsordner entfernen",
+        "syncNow": "Jetzt synchronisieren",
+        "browserSupported": "Automatischer Ordner-Sync unterstützt",
+        "browserUnsupported": "Ordner-API nicht verfügbar (JSON-Import/Export nutzen)",
+        "guideTitle": "Web & iOS Sync-Anleitung",
+        "macGuideStep1": "In der iOS-App Einstellungen → iCloud-Sync-Ordner öffnen und einen Ordner in iCloud Drive wählen (z. B. iCloud Drive/EasyResume).",
+        "macGuideStep2": "Auf dem Mac in Chrome oder Edge oben auf Ordner wählen klicken und denselben iCloud-Drive-Ordner verbinden.",
+        "macGuideStep3": "Änderungen auf beiden Geräten bleiben per Standard-JSON synchron.",
+        "macGuideTitle": "Mac (Chrome / Edge) · Automatische iCloud-Drive-Synchronisierung",
+        "nonMacGuideStep1": "Unter Windows, Linux, Safari oder Firefox ist keine Ordnerverknüpfung nötig.",
+        "nonMacGuideStep2": "iPhone → Web: In iOS Lebenslauf-JSON → Web-JSON exportieren wählen und im Web unter Lebensläufe → Importieren laden.",
+        "nonMacGuideStep3": "Web → iPhone: JSON im Web exportieren, per AirDrop/Dateien ans iPhone senden und in iOS JSON importieren wählen.",
+        "nonMacGuideTitle": "Ohne Mac / Safari / Firefox · JSON-Austausch",
+        "syncDone": "Synchronisiert: {pulled, plural, one {# Aktualisierung} other {# Aktualisierungen}} geladen, {pushed, plural, one {# Lebenslauf} other {# Lebensläufe}} geschrieben.",
+        "syncFailed": "Ordner-Sync fehlgeschlagen. Berechtigungen prüfen und erneut versuchen.",
+        "unsupportedBrowser": "Dieser Browser unterstützt keine Ordnerauswahl. Nutze Chrome/Edge am Desktop oder tausche JSON-Dateien manuell aus.",
+        "statusNeedsPermission": "Freigabe nötig",
+        "reauthorize": "Neu freigeben",
+        "reauthorized": "Schreibzugriff für den lokalen Ordner wiederhergestellt",
+        "reauthorizeFailed": "Schreibzugriff konnte nicht wiederhergestellt werden. Bitte erneut versuchen oder anderen Ordner wählen.",
+        "folderRemoved": "Lokaler Backup-Ordner getrennt",
+        "needsPermissionHint": "Nach einem Neuladen setzt der Browser die Ordnerfreigabe zurück. Klicke auf „Neu freigeben“, um weiter automatisch zu speichern.",
+        "needsPermissionBanner": "Für den lokalen Backup-Ordner „{folder}“ ist eine erneute Freigabe erforderlich.",
+        "saveModeLabel": "Lokal zu speichernde Dateien",
+        "saveModeJsonTitle": "Nur Lebenslaufdaten (JSON)",
+        "saveModeJsonDesc": "Speichert Änderungen automatisch als JSON-Datei im gewählten Ordner für Backup und Synchronisierung.",
+        "saveModeJsonAndPdfTitle": "Lebenslaufdaten (JSON) + Exportierte PDFs",
+        "saveModeJsonAndPdfDesc": "Speichert JSON automatisch und legt zusätzlich jedes exportierte PDF im Unterordner pdf/ ab.",
+        "modeBadgeJson": "Nur JSON",
+        "modeBadgeJsonAndPdf": "JSON + PDF",
+        "dialogTitle": "Automatisch im lokalen Ordner speichern",
+        "dialogDesc": "Wähle einen lokalen Ordner, um Lebenslauf-JSONs automatisch zu sichern und exportierte PDFs optional dort zu archivieren. Alles bleibt auf deinem Gerät.",
+        "dialogPrivacyNote": "Alle Dateien werden direkt in deinen gewählten Ordner geschrieben – ohne Server.",
+        "openSettings": "Alle Einstellungen",
+        "pdfSavedToast": "PDF exportiert und lokal gespeichert unter: {path}",
+        "pdfPermissionHintToast": "PDF heruntergeladen, aber der Ordner „{folder}“ benötigt eine erneute Freigabe zur Synchronisierung.",
+        "pdfSaveFailedToast": "PDF heruntergeladen, aber das Speichern im lokalen Ordner ist fehlgeschlagen.",
+        "exportBarUnconfiguredTitle": "In lokalem Ordner mitabspeichern",
+        "exportBarUnconfiguredDesc": "Wähle einen lokalen Pfad, um JSON-Daten und exportierte PDFs automatisch dort zu sichern.",
+        "exportBarReadyDesc": "Speichert beim PDF-Export auch eine Kopie in „{folder}/pdf“",
+        "exportBarToggleLabel": "PDF auch im lokalen Ordner speichern",
+        "exportBarNeedsAuthDesc": "Ordner „{folder}“ muss für den automatischen PDF-Export neu freigegeben werden"
+      },
+      "sync": {
+        "title": "Lokaler Sicherungsordner",
+        "description": "Wähle einen lokalen Sicherungsordner.",
+        "select": "Ordner auswählen"
+      },
+      "cloudAccount": {
+        "title": "Apple-Konto & Pro-Cloud-Sync",
+        "description": "Wenn du Pro in der EasyResume iOS-App freigeschaltet hast, melde dich hier mit derselben Apple-ID an.",
+        "badgePro": "Pro-Dauerlizenz",
+        "badgeFree": "Kostenlos",
+        "badgeSignedOut": "Abgemeldet",
+        "signInWithApple": "Mit Apple anmelden",
+        "refreshEntitlement": "Status aktualisieren",
+        "syncNow": "Jetzt synchronisieren",
+        "signOut": "Abmelden",
+        "accountLabel": "Apple-Account",
+        "backToSettings": "Zurück zu den Einstellungen",
+        "callbackMissingCode": "Apple-Anmeldecode fehlt.",
+        "cloudSyncDone": "Cloud-Sync abgeschlossen: {pulled, plural, one {# Aktualisierung} other {# Aktualisierungen}} geladen, {pushed, plural, one {# Lebenslauf} other {# Lebensläufe}} hochgeladen",
+        "cloudSyncLabel": "Cloud-Lebenslauf-Sync",
+        "completingSignIn": "Apple-Anmeldung wird abgeschlossen und Pro-Status synchronisiert...",
+        "creditsExhaustedHint": "Alle 20 enthaltenen KI-Credits sind aufgebraucht (Cloud-Sync und alle anderen Pro-Funktionen bleiben dauerhaft aktiv).",
+        "creditsHint": "Auf iOS & Web gemeinsam nutzbar; nutzt gehostetes AI ohne eigenen API-Schlüssel",
+        "creditsLabel": "Cloud-KI-Credits",
+        "entitlementFree": "Noch keine Pro-Berechtigung in diesem Konto",
+        "entitlementProSynced": "Pro synchronisiert: noch {remaining} / {total} KI-Credits",
+        "freeDetail": "Noch kein Pro-Kauf verknüpft. In der iOS-App kaufen oder wiederherstellen und hier aktualisieren.",
+        "neverSynced": "Noch nicht synchronisiert",
+        "notConfiguredHint": "Cloud-Sync ist in dieser Bereitstellung nicht aktiv (lokales Speichern & Ordner-Sync funktionieren weiterhin).",
+        "proUnlockedDetail": "Pro-Dauerlizenz aktiv mit Cloud-Sync und Web-Pro-Tools",
+        "signInFailed": "Apple-Anmeldung fehlgeschlagen. Über die Einstellungen erneut versuchen.",
+        "signInFailedTitle": "Apple-Anmeldung fehlgeschlagen",
+        "signInSuccess": "Mit Apple angemeldet und Konto synchronisiert",
+        "signedOut": "Vom Apple-Account abgemeldet",
+        "syncFailed": "Synchronisation fehlgeschlagen. Später erneut versuchen.",
+        "syncStates": {
+          "error": "Sync-Fehler",
+          "conflict": "Konflikt",
+          "idle": "Bereit",
+          "synced": "Synchronisiert",
+          "syncing": "Wird synchronisiert..."
+        },
+        "conflictTitle": "Sync-Konflikt erkannt ({count})",
+        "conflictDescription": "„{title}“ wurde in diesem Browser und auf {platform} geändert. Wähle die Version, die du behalten möchtest.",
+        "remoteDeletedDescription": "„{title}“ wurde auf {platform} gelöscht, aber dieser Browser hat noch nicht synchronisierte Änderungen.",
+        "useCloudVersion": "Cloud-Version nutzen",
+        "keepLocalVersion": "Lokale Version behalten",
+        "keepBothVersions": "Beide behalten",
+        "deleteLocalCopy": "Lokale Kopie löschen",
+        "keepAsNewResume": "Als neuen Lebenslauf behalten",
+        "conflictResolved": "Sync-Konflikt gelöst",
+        "guestDraftsTitle": "{count, plural, one {# Gast-Entwurf gefunden} other {# Gast-Entwürfe gefunden}}",
+        "guestDraftsDescription": "Diese Lebensläufe wurden vor der Anmeldung lokal erstellt oder bearbeitet. In dieses Konto importieren und synchronisieren?",
+        "importGuestDrafts": "In Cloud importieren",
+        "discardGuestDrafts": "Entwürfe verwerfen",
+        "guestDraftsImported": "Gast-Entwürfe importiert und synchronisiert",
+        "guestDraftsDismissed": "Lokale Gast-Entwürfe verworfen"
+      },
+      "ai": {
+        "title": "KI-Konfiguration",
+        "currentModel": "Aktuelles Modell",
+        "selectModel": "Modell auswählen",
+        "getApiKey": "API-Schlüssel abrufen",
+        "deepseek": {
+          "apiKey": "DeepSeek API-Schlüssel",
+          "description": "API-Schlüssel auf der DeepSeek-Plattform abrufen",
+          "title": "DeepSeek"
+        },
+        "doubao": {
+          "apiKey": "Doubao API-Schlüssel",
+          "description": "API-Schlüssel bei Volcengine abrufen",
+          "modelId": "Modell-ID",
+          "title": "Doubao"
+        },
+        "gemini": {
+          "apiKey": "Gemini API-Schlüssel",
+          "description": "Unterstützt Optimierung, Grammatikprüfung und PDF-Bildimport. Empfohlenes Modell: gemini-flash-latest",
+          "modelId": "Gemini Modell-ID",
+          "title": "Gemini"
+        },
+        "openai": {
+          "apiEndpoint": "API-Endpunkt, z. B. https://openai.example.org/v1",
+          "apiKey": "OpenAI API-Schlüssel",
+          "description": "API-Schlüssel von OpenAI oder einer OpenAI-kompatiblen Plattform verwenden",
+          "modelId": "Modell-ID",
+          "title": "OpenAI"
+        },
+        "workspace": {
+          "active": "Aktiv",
+          "add": "Hinzufügen",
+          "addModel": "Modell hinzufügen",
+          "advanced": "Verbindungs- & erweiterte Einstellungen",
+          "apiEndpoint": "API-Endpunkt",
+          "apiKey": "API-Schlüssel",
+          "assignmentSaved": "Modellzuweisung aktualisiert",
+          "assignments": "Modellzuweisungen",
+          "autoSaved": "Änderungen automatisch gespeichert",
+          "availableModels": "Verfügbare Modelle",
+          "builtinModels": "Integrierte Modelle",
+          "builtinModelsHint": "Keine Modell-ID erforderlich",
+          "cancel": "Abbrechen",
+          "catalogDescription": "Hinterlege pro Anbieter einen API-Schlüssel, wähle Modelle aus und weise sie Textaufgaben sowie dem PDF-Import zu.",
+          "compatibleService": "OpenAI-kompatiblen Dienst nutzen",
+          "compatibleServiceHint": "Für offizielle OpenAI-Schlüssel Standard-URL belassen. Für Proxys oder kompatible Dienste die Basis-URL eintragen.",
+          "configured": "Konfiguriert",
+          "configuredProviders": "{count} / {total} Anbieter konfiguriert",
+          "connectionErrors": {
+            "authenticationFailed": "API-Schlüssel-Authentifizierung fehlgeschlagen. Schlüssel und Endpunkt prüfen.",
+            "configRequired": "API-Schlüssel, Modell-ID und Basis-URL eingeben.",
+            "emptyOutput": "Das Modell lieferte eine leere Antwort. Modell- und Endpunkteinstellungen prüfen.",
+            "invalidEndpoint": "Basis-URL muss eine gültige HTTP(S)-Adresse ohne Query-Parameter oder Zugangsdaten sein.",
+            "invalidOutput": "Unerwartete Testantwort des Modells. Modell- und Endpunkteinstellungen prüfen.",
+            "invalidProvider": "Anbieter und API-Protokoll passen nicht zusammen.",
+            "invalidRequest": "Ungültige Testanfrage. Neu laden und erneut versuchen.",
+            "modelAccessDenied": "Dieser API-Schlüssel hat keinen Zugriff auf das Modell.",
+            "modelOrEndpointError": "Modell oder Endpunkt unterstützt diese Anfrage nicht. Modell-ID, Basis-URL und Protokoll prüfen.",
+            "networkError": "Keine Verbindung zum Modelldienst. Netzwerk, Proxy und Basis-URL prüfen.",
+            "rateLimited": "Raten- oder Kontingentlimit erreicht. Später erneut versuchen.",
+            "refused": "Testanfrage vom Modell abgelehnt. Einstellungen prüfen.",
+            "requestTooLarge": "Verbindungseinstellungen überschreiten das Größenlimit.",
+            "timeout": "Zeitüberschreitung beim Verbindungstest. Später erneut versuchen.",
+            "truncatedOutput": "Testantwort war unvollständig. Erneut versuchen.",
+            "upstreamError": "Modelldienst vorübergehend nicht erreichbar. Später erneut versuchen."
+          },
+          "connectionFailed": "Verbindung fehlgeschlagen. Einstellungen prüfen.",
+          "connectionSuccess": "Verbindung erfolgreich",
+          "customEndpointActive": "Benutzerdefinierter kompatibler Endpunkt aktiv",
+          "delete": "Modell löschen",
+          "deleteDescription": "Entfernt die lokale Modellkonfiguration. Bestehende Lebensläufe bleiben unberührt.",
+          "deleteModel": "Modell {model} löschen",
+          "deleteTitle": "„{name}“ löschen?",
+          "description": "Modelle zentral verwalten und gezielt für Textoptimierung, Markdown-Import und PDF-Erkennung zuweisen.",
+          "detectConnection": "Verbindung testen",
+          "detecting": "Verbindung wird getestet…",
+          "discard": "Änderungen verwerfen",
+          "editModel": "Modelleinstellungen",
+          "emptyDescription": "API-Schlüssel und Modell-ID eintragen, um Lebensläufe zu optimieren. Modelle mit Bilderkennung importieren auch PDFs.",
+          "emptyTitle": "Erstes Modell verbinden",
+          "endpointHint": "Offizieller Endpunkt ist vorausgefüllt. Bei Proxys oder kompatiblen Diensten anpassen.",
+          "endpointInvalid": "Gültige HTTP(S)-Basis-URL ohne Query-Parameter oder Zugangsdaten eingeben.",
+          "eyebrow": "ARBEITSBEREICH / EINSTELLUNGEN",
+          "fetchModels": {
+            "add": "Hinzufügen",
+            "addModel": "Modell {model} hinzufügen",
+            "added": "Hinzugefügt",
+            "button": "Modellliste abrufen",
+            "customModel": "Benutzerdefiniertes Modell aus der Anbieterliste",
+            "empty": "Anbieter hat keine Modelle zurückgegeben",
+            "errors": {
+              "authenticationFailed": "API-Schlüssel ungültig.",
+              "configRequired": "API-Schlüssel prüfen",
+              "invalidEndpoint": "API-Endpunkt prüfen",
+              "invalidProvider": "Ungültige Anbieterkonfiguration",
+              "invalidRequest": "Ungültige Anfrage. Erneut versuchen.",
+              "modelAccessDenied": "Dieser API-Schlüssel kann keine Modellliste abrufen",
+              "modelOrEndpointError": "Anfrage abgelehnt. API-Endpunkt prüfen.",
+              "networkError": "Verbindung fehlgeschlagen. Netzwerk und API-Endpunkt prüfen.",
+              "rateLimited": "Anfragen begrenzt. Später erneut versuchen.",
+              "requestTooLarge": "Anfrage zu groß",
+              "timeout": "Zeitüberschreitung beim Abrufen der Modellliste.",
+              "upstreamError": "Anbieter vorübergehend nicht verfügbar."
+            },
+            "failed": "Modellliste konnte nicht abgerufen werden",
+            "listTitle": "Modelle des Anbieters",
+            "loading": "Modelle werden abgerufen…",
+            "noKey": "Zuerst API-Schlüssel eingeben",
+            "retry": "Erneut abrufen",
+            "success": "Modellliste abgerufen"
+          },
+          "formHint": "Einstellungen werden automatisch in diesem Browser gespeichert",
+          "getKey": "API-Schlüssel holen",
+          "hideKey": "API-Schlüssel ausblenden",
+          "incomplete": "Unvollständig",
+          "keepEditing": "Weiter bearbeiten",
+          "keyPlaceholder": "API-Schlüssel des Anbieters eingeben",
+          "keyRequired": "API-Schlüssel eingeben.",
+          "keySharedHint": "Alle Modelle dieses Anbieters teilen sich diesen lokal gespeicherten Schlüssel.",
+          "library": "Meine Modelle",
+          "libraryEmpty": "Füge ein Modell hinzu, um es hier zu verwalten.",
+          "localStorage": "Einstellungen bleiben in diesem Browser. Anfragen gehen direkt an den gewählten Anbieter.",
+          "modelCount": "{count, plural, one {# Modell} other {# Modelle}}",
+          "modelDescriptions": {
+            "balancedQualityCost": "Ausgewogenes Verhältnis aus Qualität und Kosten",
+            "balancedQualitySpeed": "Ausgewogene Qualität und Geschwindigkeit",
+            "balancedQualitySpeedCost": "Ausgewogen bei Qualität, Tempo und Kosten",
+            "complexUnderstanding": "Komplexe Aufgaben & hohes Textverständnis",
+            "experimentalVision": "Experimentelle Bilderkennung",
+            "fastBatchParsing": "Schnelle, günstige Stapelverarbeitung",
+            "fastEveryday": "Schnell und günstig für den Alltag",
+            "fastText": "Schnelle, günstige Textverarbeitung",
+            "flagshipVision": "Flaggschiff-Bilderkennung & strukturierte Extraktion",
+            "highThroughput": "Günstiges Parsing mit hohem Durchsatz",
+            "multimodal": "Hochwertige multimodale Verarbeitung",
+            "reasoningAndExtraction": "Erweitertes Schlussfolgern & präzise Extraktion",
+            "textAndReasoning": "Fortschrittliche Textgenerierung & Analyse",
+            "visionAndResume": "Bildverständnis & Lebenslauf-Analyse",
+            "writingAndParsing": "Hochwertiges Schreiben & präzises Parsing",
+            "writingAndReasoning": "Anspruchsvolles Schreiben & tiefes Reasoning"
+          },
+          "modelHint": "Exakte Modell-ID des Anbieters verwenden (bei Doubao auch Endpoint-ID).",
+          "modelId": "Modell-ID",
+          "modelPlaceholder": "Modell-ID des Anbieters eingeben",
+          "modelRequired": "Modell-ID eingeben.",
+          "name": "Anzeigename",
+          "namePlaceholder": "z. B. Bewerbungstexte, PDF-Leser",
+          "newModel": "Modellverbindung hinzufügen",
+          "noConfiguredProviders": "Keine Anbieter konfiguriert",
+          "noModels": "Zuerst ein Modell hinzufügen",
+          "noPdfModels": "Keine PDF-fähigen Modelle",
+          "optional": "Optional",
+          "pdfBadge": "PDF-Import",
+          "pdfChange": "PDF-Modell wählen",
+          "pdfDescription": "PDF-Import · Seiten lesen & Daten extrahieren",
+          "pdfHint": "Nur für Modelle mit Bildeingabe aktivieren. Danach oben im PDF-Import auswählbar.",
+          "pdfSimpleHint": "Aktivieren, wenn das Modell Bilder verarbeitet (für PDF-Import).",
+          "pdfTestSuccess": "Bilderkennung und JSON-Antwort bestätigt.",
+          "pdfTitle": "PDF-Analyse",
+          "protocol": "API-Protokoll",
+          "protocols": {
+            "anthropic": "Anthropic Messages",
+            "chat-completions": "Chat Completions",
+            "gemini": "Gemini API",
+            "responses": "Responses"
+          },
+          "provider": "Anbieter",
+          "providerConfig": "Modelleinstellungen",
+          "providerConfigHint": "Anbieter wählen und Zugangsdaten eingeben",
+          "providerKeyPlaceholder": "API-Schlüssel für diesen Anbieter",
+          "providerModelsHint": "API-Schlüssel eingeben, um Modelle unten zu nutzen",
+          "providers": {
+            "anthropic": "Claude",
+            "deepseek": "DeepSeek",
+            "doubao": "Doubao",
+            "gemini": "Gemini",
+            "openai": "OpenAI / kompatibel",
+            "qwen": "Qwen"
+          },
+          "providersHint": "Anbieter auswählen und einmalig einrichten",
+          "providersTitle": "Modellanbieter",
+          "recommended": "Empfohlen",
+          "save": "Modell speichern",
+          "saveAndContinue": "Speichern & wechseln",
+          "saveHint": "Aktualisiert alle Funktionen, die dieses Modell nutzen.",
+          "saveSuccess": "Modell gespeichert",
+          "saved": "Gespeichert · Bereit zum Test",
+          "showKey": "API-Schlüssel anzeigen",
+          "supportsPdf": "Unterstützt PDF-Bilderkennung",
+          "testHint": "Tests nutzen Beispieldaten und minimalen API-Verbrauch. Änderungen werden nicht gespeichert.",
+          "testPdf": "PDF-Erkennung testen",
+          "testText": "Textverbindung testen",
+          "textBadge": "Schreiben",
+          "textChange": "Schreibmodell wählen",
+          "textDescription": "Optimierung · Grammatik · Markdown-Import",
+          "textTag": "Text",
+          "textTestSuccess": "Textverbindung bestätigt.",
+          "textTitle": "Schreibassistent",
+          "title": "KI-Modelle",
+          "unassigned": "Modell auswählen",
+          "unsaved": "Ungespeicherte Änderungen",
+          "unsavedDescription": "Dieses Modell enthält ungespeicherte Änderungen. Vor dem Wechsel speichern oder verwerfen.",
+          "unsavedTitle": "Änderungen behalten?",
+          "usedByPdf": "Für PDF-Analyse genutzt",
+          "usedByText": "Für Textarbeit genutzt"
+        }
+      }
+    },
+    "templates": {
+      "title": "Vorlagen",
+      "useTemplate": "Vorlage verwenden",
+      "preview": "Vorschau",
+      "switchTemplate": "Vorlage wechseln",
+      "classic": {
+        "name": "Klassisch",
+        "description": "Schlichtes einspaltiges Layout mit optimaler ATS-Lesbarkeit"
+      },
+      "modern": {
+        "name": "Zweispaltig Modern",
+        "description": "Übersichtliche Sidebar für Kontaktdaten und Ausbildung"
+      },
+      "leftRight": {
+        "name": "Akzent-Titel",
+        "description": "Markante Überschriften mit Farbakzent"
+      },
+      "timeline": {
+        "name": "Zeitleiste",
+        "description": "Chronologische Darstellung deiner Berufserfahrung"
+      },
+      "minimalist": {
+        "name": "Minimalistisch",
+        "description": "Großzügiger Weißraum für maximale Klarheit"
+      },
+      "elegant": {
+        "name": "Elegant",
+        "description": "Zentrierte Kopfzeile mit feinen Trennlinien"
+      },
+      "creative": {
+        "name": "Kreativ",
+        "description": "Kontrastreiches Design mit individueller Note"
+      },
+      "editorial": {
+        "name": "Editorial",
+        "description": "Kombination aus Serif-Überschriften und moderner Sans-Serif"
+      },
+      "swiss": {
+        "name": "Schweizer Stil",
+        "description": "Bauhaus-inspirierte Typografie mit starken Kontrasten"
+      },
+      "jpRirekisho": {
+        "name": "Japanisches JIS Rirekisho",
+        "description": "Standard-Rirekisho mit Wareki-Datum, 3:4-Foto und Pendeldaten"
+      },
+      "jpShokumukeirekisho": {
+        "name": "Japanisches Shokumukeirekisho",
+        "description": "Detaillierte japanische Karriere- und Projektübersicht"
+      },
+      "deLebenslauf": {
+        "name": "Tabellarischer Lebenslauf (DACH)",
+        "description": "Deutscher Standard-Lebenslauf mit 3:4-Bewerbungsfoto, Geburtsort und Unterschrift"
+      },
+      "deAnschreiben": {
+        "name": "DIN-5008-Anschreiben",
+        "description": "Deutsches Bewerbungsanschreiben nach DIN 5008 auf Basis realer Lebenslaufdaten"
+      },
+      "frCv": {
+        "name": "Französischer moderner CV",
+        "description": "Zweispaltiger CV mit 3:4-Foto, Führerschein (Permis) und Alternance-Rhythmus"
+      },
+      "frLettreMotivation": {
+        "name": "Lettre de motivation (Frankreich)",
+        "description": "Französisches Motivationsschreiben für Alternance und CDI"
+      },
+      "regions": {
+        "all": "Alle Vorlagen",
+        "general": "Allgemein / US ATS",
+        "jp": "Japan (JIS-Norm)",
+        "de": "DACH / Deutschland",
+        "fr": "Frankreich"
+      },
+      "showFeatured": "Nur ausgewählte Vorlagen anzeigen",
+      "viewAll": "Alle Vorlagen ansehen",
+      "previewContent": "Vorschauinhalt",
+      "sampleResume": "Musterlebenslauf",
+      "createCopyWithTemplate": "Kopie mit dieser Vorlage erstellen",
+      "jakesLatex": {
+        "name": "Jake's Engineering (LaTeX ohne Code)",
+        "description": "Einspaltiges LaTeX-Engineering-Layout ohne Code-Fehler mit Vektor-PDF."
+      },
+      "careerHybrid": {
+        "name": "Quereinsteiger Hybrid (Kompetenzen)",
+        "description": "ATS-sicheres einspaltiges Layout mit Fokus auf übertragbare Kompetenzen & Lücken."
+      },
+      "defaultColor": "Vorlagen-Standard",
+      "defaultColorShort": "Standard"
+    },
+    "pro": {
+      "activeBadge": "Pro-Dauerlizenz aktiv",
+      "activeSummary": "Angemeldet als {email} · Alle Pro-Funktionen dauerhaft freigeschaltet",
+      "cards": {
+        "aiDiagnosis": {
+          "description": "Vollständige Lebenslauf-Analyse, Wirkungs-Score und Lückenerkennung für deine Zielposition (geplante Web-Pro-Funktion).",
+          "title": "Tiefgehende KI-Diagnose",
+          "action": "10s-Recruiter-Check öffnen"
+        },
+        "cloudPolish": {
+          "action": "Lebensläufe öffnen",
+          "description": "Abschnitte direkt über die in Pro enthaltene gehostete KI optimieren ({remaining} / {total} Credits frei).",
+          "title": "Integrierte KI-Optimierung"
+        },
+        "cloudSync": {
+          "action": "Jetzt synchronisieren",
+          "description": "Bidirektionale JSON-Synchronisation mit der EasyResume iOS-App über Windows, Linux, Safari und Chrome.",
+          "title": "Plattformübergreifender Cloud-Sync"
+        },
+        "jdMatch": {
+          "description": "Stellenanzeige einfügen, um ATS-Keyword-Abdeckung zu prüfen und passende Bullet-Point-Vorschläge zu erhalten (geplante Web-Pro-Funktion).",
+          "title": "Stellenanzeigen-Abgleich",
+          "action": "JD-Keyword-Abgleich öffnen"
+        },
+        "proTemplates": {
+          "action": "Vorlagen ansehen",
+          "description": "Layouts jederzeit wechseln und wasserzeichenfreie Vektor-PDFs exportieren, konsistent zur iOS-App.",
+          "title": "Pro-Vorlagen & Vektor-PDF"
+        }
+      },
+      "creditsLabel": "Gemeinsame KI-Credits",
+      "gateBadgeFree": "iOS-Pro-Dauerlizenz erforderlich",
+      "gateBadgeSignedOut": "Apple-Anmeldung erforderlich",
+      "gateDescriptionFree": "Öffne in der EasyResume iOS-App Einstellungen → Apple-Account-Sync, melde dich mit demselben Apple-Account an und aktualisiere unten.",
+      "gateDescriptionSignedOut": "Wenn du Pro in der EasyResume iOS-App freigeschaltet hast, melde dich hier mit demselben Apple-Account an.",
+      "gateTitleFree": "Kein Pro-Kauf mit diesem Apple-Account verknüpft",
+      "gateTitleSignedOut": "Mit Apple anmelden, um Pro & 20 KI-Credits zu synchronisieren",
+      "openSettings": "Einstellungen öffnen",
+      "refreshStatus": "Pro-Status prüfen",
+      "signInWithApple": "Mit Apple anmelden",
+      "statusComingSoon": "Demnächst",
+      "statusLocked": "Gesperrt",
+      "statusUnlocked": "Freigeschaltet",
+      "subtitle": "Synchronisiere deine iOS-Pro-Dauerlizenz per Apple-Anmeldung für integrierte KI-Optimierung, Cloud-Sync und kommende Web-Pro-Tools.",
+      "syncFailed": "Synchronisation fehlgeschlagen. Verbindung prüfen.",
+      "syncNow": "Jetzt synchronisieren",
+      "syncSuccess": "Cloud-Sync abgeschlossen: {pulled, plural, one {# Aktualisierung} other {# Aktualisierungen}} geladen, {pushed, plural, one {# Lebenslauf} other {# Lebensläufe}} hochgeladen",
+      "title": "Pro-Werkzeuge",
+      "webCheckoutCta": "Lifetime Pro im Web kaufen (Kein Abo)"
+    }
+  },
+  "pdfExport": {
+    "modal": {
+      "title": "Lebenslauf exportieren",
+      "subtitle": "Wähle das gewünschte Exportformat",
+      "pageSizeLabel": "Papierformat",
+      "pdfDesc": "Erstellt im Browser ein mehrseitiges PDF (A4 / B5 / US Letter) mit auswählbarem Text und Links.",
+      "packetDescDe": "Fügt DIN-5008-Anschreiben → Lebenslauf → Zeugnisse automatisch zu einer kompletten Bewerbungsmappe (PDF) zusammen.",
+      "packetDescFr": "Fügt Lettre de motivation → CV → Nachweise zu einem Dossier de candidature (PDF) zusammen.",
+      "packetDescDefault": "Kombiniert den aktuellen Lebenslauf mit deinen hochgeladenen Zertifikaten zu einem A4-PDF.",
+      "longPagePdfDesc": "Speichert den gesamten Lebenslauf als einseitiges Bild-PDF (ideal für Online-Vorschau).",
+      "longPageImageDesc": "Speichert den gesamten Lebenslauf als langes PNG-Bild.",
+      "printDesc": "Öffnet den System-Druckdialog (inkl. „Als PDF sichern“).",
+      "jsonDesc": "Speichert alle Daten als JSON zur Sicherung oder Übertragung zur iOS-App.",
+      "markdownDesc": "Exportiert reines Markdown für KI-Tools oder Texteditoren.",
+      "privacyNotice": "EasyResume verarbeitet deine Bewerbungsdaten ausschließlich lokal – ohne Upload auf fremde Server.",
+      "moreFormats": "Weitere Formate (Bild-PDF, PNG, JSON, Markdown)",
+      "docxDesc": "Erstellt eine saubere, einspaltige ATS-kompatible .docx-Datei lokal im Browser.",
+      "targetCompanyPlaceholder": "Optional: Zielunternehmen (für Dateinamen)",
+      "targetRolePlaceholder": "Optional: Zielposition (z. B. Backend Engineer)",
+      "redactContactsLabel": "E-Mail & Telefon ausblenden (für Headhunter)",
+      "logApplicationLabel": "Beim Export im lokalen Bewerbungs-Log speichern",
+      "packetDescJp": "Exportiert japanische Rirekisho und Shokumukeirekisho aus einer Datenquelle als 1 PDF.",
+      "anonymizedPdfDesc": "Schwärzt Name, E-Mail, Telefon, Foto, Firmen und Hochschulen für sicheres Community-Feedback.",
+      "sizeCheckBadge": "Letzte Dateigröße: {size} — Portal-Limit geprüft",
+      "deckblattTitle": "Deutsches Deckblatt einschließen",
+      "deckblattDesc": "Fügt vor Anschreiben und Lebenslauf ein formelles Bewerbungs-Deckblatt mit Anlagenverzeichnis ein.",
+      "jpConveniencePrintTitle": "Japan Convenience-Store-Druckbereit",
+      "jpConveniencePrintDesc": "Komprimiertes A4-PDF unter 2 MB für japanische Bewerbungsportale und Copy-Shops.",
+      "sizeCheckOverLimit": "Letzte Exportgröße: {size} — Überschreitet das 2-MB-Upload-Limit",
+      "emptyResumeTitle": "Lebenslauf ist noch leer",
+      "emptyResumeDesc": "Es wurden noch keine Inhalte eingetragen. Ein direkter Export würde eine leere weiße PDF-Seite erzeugen. Bitte fügen Sie zuerst Inhalte hinzu."
+    },
+    "button": {
+      "export": "Exportieren",
+      "exportPdf": "Lokales PDF",
+      "exportPacket": "Bewerbungsmappe (PDF)",
+      "exportLongPagePdf": "PDF (Einzelseite)",
+      "exportLongPageImage": "PNG (Einzelbild)",
+      "exportJson": "JSON-Backup",
+      "exportMarkdown": "Markdown",
+      "exporting": "Exportiere...",
+      "exportingJson": "Exportiere...",
+      "exportingMarkdown": "Exportiere...",
+      "print": "Drucken",
+      "exportDocx": "Bearbeitbares Word (.docx)",
+      "exportPacketJp": "JIS Rirekisho + Shokumukeirekisho PDF",
+      "exportAnonymizedPdf": "Anonymisiertes PDF (für Feedback)"
+    },
+    "toast": {
+      "success": "PDF exportiert",
+      "packetSuccess": "Bewerbungsmappe (PDF) exportiert",
+      "error": "PDF-Export fehlgeschlagen",
+      "imageSuccess": "PNG exportiert",
+      "imageError": "PNG-Export fehlgeschlagen",
+      "jsonSuccess": "JSON exportiert",
+      "jsonError": "JSON-Export fehlgeschlagen",
+      "markdownSuccess": "Markdown exportiert",
+      "markdownError": "Markdown-Export fehlgeschlagen",
+      "docxSuccess": "Word-Datei (.docx) exportiert",
+      "docxError": "DOCX-Export fehlgeschlagen",
+      "anonymizedSuccess": "Anonymisiertes PDF exportiert",
+      "emptyResumeWarning": "Ihr Lebenslauf ist leer. Bitte fügen Sie zuerst Inhalte hinzu."
+    }
+  },
+  "previewDock": {
+    "switchTemplate": "Vorlage wechseln",
+    "translateResume": "KI-Übersetzung (Zielmarkt)",
+    "pageBreak": "Ende Seite {page}",
+    "grammarCheck": {
+      "idle": "KI-Korrektur",
+      "checking": "Prüfe...",
+      "configurePrompt": "KI-Modell konfigurieren",
+      "configureButton": "Konfigurieren",
+      "errorToast": "Sprachprüfung fehlgeschlagen"
+    },
+    "sidePanel": {
+      "expand": "Design-Panel einblenden",
+      "collapse": "Design-Panel ausblenden"
+    },
+    "editPanel": {
+      "expand": "Editor einblenden",
+      "collapse": "Editor ausblenden"
+    },
+    "previewPanel": {
+      "expand": "Vorschau einblenden",
+      "collapse": "Vorschau ausblenden"
+    },
+    "github": "GitHub",
+    "contact": "Kontakt",
+    "backToDashboard": "Zur Übersicht",
+    "copyResume": {
+      "tooltip": "Lebenslauf kopieren",
+      "success": "Kopiert",
+      "error": "Kopieren fehlgeschlagen"
+    },
+    "export": {
+      "tooltip": "Exportieren",
+      "pdf": "PDF exportieren",
+      "json": "JSON exportieren",
+      "markdown": "Markdown exportieren",
+      "print": "Drucken"
+    },
+    "autoOnePage": {
+      "tooltip": "Auf 1 Seite anpassen",
+      "enabled": "Ein-Seiten-Modus aktiviert",
+      "disabled": "Ein-Seiten-Modus deaktiviert",
+      "cannotFit": "Selbst bei 90 % Skalierung passt der Inhalt nicht auf eine Seite. Text oder Abstände reduzieren.",
+      "enabledTwoPage": "Automatisch auf 2 Seiten aktiviert",
+      "tooltipOff": "Seiten automatisch anpassen (1S / 2S)",
+      "tooltipOnePage": "Automatisch auf 1 Seite (Klick für 2 Seiten)",
+      "tooltipTwoPage": "Automatisch auf 2 Seiten (Klick zum Deaktivieren)",
+      "disabledTwoPage": "Automatische 2-Seiten-Anpassung deaktiviert",
+      "cannotFitOnePage": "Auf {minScale} % skaliert, aber der Inhalt überschreitet weiterhin 1 Seite. Kürzen Sie den Text oder passen Sie Schriftgröße, Abstände und Ränder an.",
+      "cannotFitTwoPage": "Auf {minScale} % skaliert, aber der Inhalt überschreitet weiterhin 2 Seiten. Kürzen Sie den Text oder passen Sie Schriftgröße, Abstände und Ränder an."
+    },
+    "backup": {
+      "configured": "Gesichert",
+      "notConfigured": "Nicht gesichert",
+      "clickToConfigure": "Zum Einrichten klicken",
+      "needsPermission": "Freigabe nötig",
+      "clickToReauthorize": "Klicken, um den lokalen Ordnerzugriff wiederherzustellen",
+      "clickToManage": "Klicken, um lokalen Ordner und PDF-Sync zu verwalten"
+    },
+    "pageMeter": {
+      "fitsOnePage": "{pages} S. · Passt auf 1 Seite",
+      "slightOverflow": "{pages} S. · +{lines} Zeilen Überhang",
+      "multiPage": "{pages} Seiten",
+      "safeFitButton": "Sicher auf 1 S. (≥10pt)",
+      "safeFitApplied": "Abstände sicher auf 1 Seite angepasst (≥10pt Schrift erhalten)"
+    }
+  },
+  "workbench": {
+    "sidePanel": {
+      "layout": {
+        "title": "Bereiche & Layout",
+        "addCustomSection": "Bereich hinzufügen",
+        "addCustomSectionOption": "Eigenen Bereich hinzufügen",
+        "standardSections": {
+          "skills": "Kenntnisse & Fähigkeiten",
+          "experience": "Berufserfahrung",
+          "projects": "Projekte",
+          "education": "Ausbildung",
+          "selfEvaluation": "Profil / Kurzvorstellung",
+          "publications": "Publikationen",
+          "certificates": "Zertifikate & Zeugnisse"
+        },
+        "pageMarginIncrease": "Erhöhen",
+        "pageMarginDecrease": "Verringern",
+        "structurePresets": {
+          "title": "1-Klick-Strukturvorlagen",
+          "freshGrad": "Absolvent",
+          "careerChange": "Quereinstieg",
+          "experienced": "Berufserfahren"
+        }
+      },
+      "theme": {
+        "title": "Akzentfarbe",
+        "custom": "Benutzerdefiniert"
+      },
+      "typography": {
+        "title": "Typografie",
+        "font": {
+          "title": "Schriftart",
+          "notosanssc": "Noto Sans",
+          "sourcehanserifsc": "Source Han Serif",
+          "note": "Unter der SIL Open Font License."
+        },
+        "lineHeight": {
+          "title": "Zeilenhöhe",
+          "normal": "Standard",
+          "relaxed": "Mittel",
+          "loose": "Weit"
+        },
+        "baseFontSize": {
+          "title": "Grundschriftgröße"
+        },
+        "headerSize": {
+          "title": "Abschnittstitel"
+        },
+        "subheaderSize": {
+          "title": "Untertitelgröße"
+        }
+      },
+      "spacing": {
+        "title": "Abstände",
+        "pagePadding": {
+          "title": "Seitenrand"
+        },
+        "sectionSpacing": {
+          "title": "Abschnittsabstand"
+        },
+        "paragraphSpacing": {
+          "title": "Absatzabstand"
+        },
+        "densityPresets": {
+          "title": "Layout-Dichte (≥10pt sicher)",
+          "compact": "Kompakt",
+          "balanced": "Ausgewogen",
+          "spacious": "Luftig"
+        }
+      },
+      "mode": {
+        "title": "Format & Norm",
+        "pageSize": {
+          "title": "Papierformat",
+          "a4": "A4 (210 × 297 mm · DACH / Europa)",
+          "letter": "US Letter (8.5 × 11 in · USA / Kanada)"
+        },
+        "usAtsMode": {
+          "title": "US-ATS-Modus ohne Foto",
+          "description": "Blendet Foto, Geburtsdatum und Status aus und stellt auf US Letter (US-ATS-Standard) um."
+        },
+        "complianceMode": {
+          "title": "Regionale Bewerbungsnorm",
+          "options": {
+            "standard": "Standard (A4)",
+            "us-ats": "US ATS (ohne Foto · Letter)",
+            "jp-jis": "Japan JIS (3:4 Foto · A4)",
+            "de-din": "Deutschland / DACH (DIN · 3:4 Foto)",
+            "fr-cv": "Frankreich / Alternance (CV · 3:4 Foto)",
+            "uk-cv": "UK CV (ohne Foto · A4)",
+            "au-resume": "Australien (ohne Foto · A4)",
+            "sg-resume": "Singapur (Foto optional · A4)",
+            "ca-resume": "Kanada (ohne Foto · Letter)"
+          },
+          "descriptions": {
+            "standard": "Alle Basisfelder sichtbar, Standardformat A4.",
+            "us-ats": "Blendet Foto, Geburtsdatum und Status aus und stellt auf US Letter (US-ATS-Standard) um.",
+            "jp-jis": "Japanischer JIS-Standard (A4, 3:4-Foto, Furigana, Bahnhof & Angehörige).",
+            "de-din": "DACH-Standard (A4, MM/JJJJ, 3:4-Bewerbungsfoto) inkl. Geburtsort, Staatsangehörigkeit, Anschreiben & Bewerbungsmappe.",
+            "fr-cv": "Französischer CV-Standard (A4, MM/JJJJ, 3:4-Foto) inkl. Permis, Alternance & Lettre de motivation.",
+            "uk-cv": "A4-Format ohne Foto für britische 2-Seiten-CVs.",
+            "au-resume": "A4-Format ohne Foto für Bewerbungen in Australien.",
+            "sg-resume": "A4-Format ohne Foto inkl. Work-Authorization-Feld (PR/EP/S Pass).",
+            "ca-resume": "US-Letter ohne Foto und sensible Felder für kanadische ATS-Portale."
+          }
+        },
+        "useIconMode": {
+          "title": "Icons anzeigen"
+        },
+        "centerSubtitle": {
+          "title": "Untertitel zentrieren"
+        },
+        "flexibleHeaderLayout": {
+          "title": "Langer Kopftitel"
+        },
+        "dateFormat": {
+          "title": "Datumsformat",
+          "shortMonth": "Jun. 2024 (MMM YYYY)"
+        },
+        "zeroAiMode": {
+          "title": "Reiner Handbetrieb (Ohne KI)",
+          "description": "Alle KI-Schaltflächen im Editor ausblenden"
+        }
+      }
+    },
+    "basicPanel": {
+      "emailUnderline": "Unterstreichen",
+      "title": "Persönliche Daten",
+      "avatar": "Bewerbungsfoto",
+      "usAtsMode": {
+        "title": "US-ATS-Modus ohne Foto",
+        "description": "In den USA sind Foto, Geburtsdatum und Status unüblich. Blendet diese Felder aus und wechselt zu US Letter."
+      },
+      "complianceMode": {
+        "title": "Regionale Bewerbungsnorm",
+        "options": {
+          "standard": "Standard (A4)",
+          "us-ats": "US ATS (ohne Foto · Letter)",
+          "jp-jis": "Japan JIS (3:4 Foto · A4)",
+          "de-din": "Deutschland / DACH (DIN · 3:4 Foto)",
+          "fr-cv": "Frankreich / Alternance (CV · 3:4 Foto)",
+          "uk-cv": "UK CV (ohne Foto · A4)",
+          "au-resume": "Australien (ohne Foto · A4)",
+          "sg-resume": "Singapur (Foto optional · A4)",
+          "ca-resume": "Kanada (ohne Foto · Letter)"
+        },
+        "descriptions": {
+          "standard": "Alle Basisfelder sichtbar, Standardformat A4.",
+          "us-ats": "Blendet Foto, Geburtsdatum und Status aus und stellt auf US Letter (US-ATS-Standard) um.",
+          "jp-jis": "Japanischer JIS-Standard (A4, 3:4-Foto, Furigana, Bahnhof & Angehörige).",
+          "de-din": "DACH-Standard (A4, MM/JJJJ, 3:4-Bewerbungsfoto) inkl. Geburtsort, Staatsangehörigkeit, Anschreiben & Bewerbungsmappe.",
+          "fr-cv": "Französischer CV-Standard (A4, MM/JJJJ, 3:4-Foto) inkl. Permis, Alternance & Lettre de motivation.",
+          "uk-cv": "A4-Format ohne Foto für britische 2-Seiten-CVs.",
+          "au-resume": "A4-Format ohne Foto für Bewerbungen in Australien.",
+          "sg-resume": "A4-Format ohne Foto inkl. Work-Authorization-Feld (PR/EP/S Pass).",
+          "ca-resume": "US-Letter ohne Foto und sensible Felder für kanadische ATS-Portale."
+        }
+      },
+      "regionalFields": {
+        "title": "Regionale Zusatzfelder",
+        "fields": {
+          "furigana": {
+            "label": "Furigana",
+            "placeholder": "z. B. サトウ ケンタ"
+          },
+          "nearestStation": {
+            "label": "Nächster Bahnhof",
+            "placeholder": "z. B. Shibuya"
+          },
+          "commuteTime": {
+            "label": "Pendelzeit",
+            "placeholder": "z. B. ca. 35 Min."
+          },
+          "dependentsCount": {
+            "label": "Unterhaltsberechtigte",
+            "placeholder": "z. B. 0"
+          },
+          "hasSpouse": {
+            "label": "Ehepartner",
+            "placeholder": "z. B. Nein / Ja"
+          },
+          "birthPlace": {
+            "label": "Geburtsort",
+            "placeholder": "z. B. Augsburg"
+          },
+          "nationality": {
+            "label": "Staatsangehörigkeit",
+            "placeholder": "z. B. Deutsch"
+          },
+          "drivingLicense": {
+            "label": "Führerschein (Permis)",
+            "placeholder": "z. B. Permis B"
+          },
+          "alternanceRhythm": {
+            "label": "Alternance-Rhythmus",
+            "placeholder": "z. B. 3 sem. entreprise / 1 sem. école"
+          },
+          "targetCompany": {
+            "label": "Zielunternehmen (Anschreiben)",
+            "placeholder": "z. B. AlpenCloud GmbH"
+          },
+          "salaryExpectation": {
+            "label": "Gehaltsvorstellung",
+            "placeholder": "z. B. 72.000 € brutto/Jahr"
+          },
+          "earliestStartDate": {
+            "label": "Eintrittstermin / Kündigungsfrist",
+            "placeholder": "z. B. ab sofort / 3 Monate zum Quartalsende"
+          },
+          "workAuthorization": {
+            "label": "Arbeitserlaubnis / Visumsstatus",
+            "placeholder": "z. B. EU-Bürger / US Citizen / Blue Card"
+          }
+        }
+      },
+      "basicField": "Standardfelder",
+      "customField": "Eigene Felder",
+      "layout": "Ausrichtung",
+      "customFields": {
+        "placeholders": {
+          "label": "Bezeichnung",
+          "value": "Wert"
+        },
+        "displayLabel": "Feldnamen anzeigen",
+        "addButton": "Eigenes Feld hinzufügen"
+      },
+      "basicFields": {
+        "name": "Name",
+        "title": "Berufsbezeichnung",
+        "email": "E-Mail",
+        "phone": "Telefon",
+        "website": "Website",
+        "location": "Anschrift / Ort",
+        "birthDate": "Geburtsdatum",
+        "employementStatus": "Verfügbarkeit",
+        "workAuthorization": "Arbeitserlaubnis",
+        "languagesLabel": "Sprachen"
+      },
+      "fieldVisibility": {
+        "show": "Anzeigen",
+        "hide": "Ausblenden"
+      },
+      "githubContributions": "GitHub-Aktivität",
+      "layoutCenter": "Zentriert",
+      "layoutLeft": "Links",
+      "layoutRight": "Rechts",
+      "placeholders": {
+        "field": "{field} eingeben",
+        "githubToken": "GitHub-Zugangstoken eingeben",
+        "githubUsername": "GitHub-Benutzernamen eingeben"
+      },
+      "align": {
+        "left": "Linksbündig",
+        "center": "Zentriert",
+        "right": "Rechtsbündig"
+      },
+      "atsGuardrail": {
+        "title": "Aktuelles Layout kann US-ATS-Parser beeinträchtigen",
+        "description": "Mehrspaltige oder regionale Vorlagen können die Textreihenfolge in ATS-Systemen durcheinanderbringen. Wechsle für US-Bewerbungen auf das einspaltige Classic-Layout.",
+        "switchClassic": "Zu ATS Classic wechseln",
+        "openAudit": "ATS- & JD-Check öffnen"
+      },
+      "signature": {
+        "title": "Unterschrift",
+        "description": "Zeichne oder lade eine Unterschrift für deinen Lebenslauf und dein DIN-5008-Anschreiben hoch.",
+        "save": "Unterschrift speichern",
+        "clear": "Leeren",
+        "upload": "Bild hochladen",
+        "remove": "Entfernen"
+      },
+      "coverLetter": {
+        "titleDe": "Anschreiben (DIN 5008)",
+        "titleFr": "Motivationsschreiben (Lettre)",
+        "description": "Leer lassen für automatische Erstellung aus deinem Lebenslauf oder individuell bzw. per KI auf die Stellenanzeige zuschneiden.",
+        "subjectLabel": "Betreff",
+        "subjectPlaceholderDe": "Leer für automatischen Betreff",
+        "subjectPlaceholderFr": "Leer für automatisches Objet",
+        "salutationLabel": "Anrede",
+        "salutationPlaceholderDe": "Sehr geehrte Damen und Herren,",
+        "salutationPlaceholderFr": "Madame, Monsieur,",
+        "bodyLabel": "Brieftext (Absätze durch Leerzeilen trennen)",
+        "bodyPlaceholder": "Eigenen Text eingeben oder Standard-Entwurf / KI-Generator nutzen...",
+        "insertDraft": "Standard-Entwurf einfügen",
+        "resetAuto": "Auf Automatik zurücksetzen",
+        "draftInserted": "Standard-Entwurf eingefügt",
+        "resetDone": "Anschreiben auf Automatik zurückgesetzt",
+        "aiButton": "KI aus Stellenanzeige",
+        "aiDialogTitle": "KI-Anschreiben-Generator",
+        "aiDialogDesc": "Erstellt einen faktenbasierten Anschreiben-Text passend zu deinem Lebenslauf und der Stellenbeschreibung.",
+        "jdLabel": "Stellenbeschreibung / Job Description (optional)",
+        "jdPlaceholder": "Stellenanzeige oder Kernanforderungen hier einfügen...",
+        "previewLabel": "Generierter Brieftext (bearbeitbar)",
+        "generating": "Wird erstellt...",
+        "generateAction": "Entwurf generieren",
+        "applyAction": "In Anschreiben übernehmen",
+        "aiApplied": "Anschreiben-Text übernommen",
+        "emptyResume": "Lebenslauf ist leer. Zuerst Erfahrungen oder Profil ausfüllen.",
+        "titleEn": "Englisches Cover Letter (verknüpft)",
+        "titleJp": "Japanische Motivation (verknüpft)",
+        "subjectPlaceholderJp": "Leer lassen für automatischen Betreff (応募書類の送付について)",
+        "subjectPlaceholderEn": "Bewerbung als [Positionsbezeichnung]",
+        "salutationPlaceholderJp": "採用ご担当者様",
+        "salutationPlaceholderEn": "Dear Hiring Manager,"
+      },
+      "languages": {
+        "title": "Sprachkenntnisse (GER / CEFR)",
+        "description": "Strukturierte Sprachniveaus (A1–C2 / Muttersprache / Zweisprachig) für DACH-, Frankreich- und internationale Vorlagen.",
+        "sectionLabel": "Sprachen",
+        "addButton": "Sprache hinzufügen",
+        "namePlaceholder": "z. B. Deutsch / Englisch / Französisch",
+        "notePlaceholder": "Zertifikat oder Hinweis (optional, z. B. C1 Goethe / TOEIC 920)"
+      },
+      "jpEduCalc": {
+        "title": "Japanischer Schulzeit-Rechner",
+        "action": "Daten einfügen",
+        "desc": "Berechnet japanische Schul- und Studienzeiten automatisch aus dem Geburtsdatum.",
+        "needBirthDate": "Bitte zuerst das Geburtsdatum eintragen.",
+        "highSchoolPlaceholder": "Oberschule",
+        "universityPlaceholder": "Universität",
+        "success": "Japanischer Bildungsverlauf ergänzt"
+      },
+      "github": {
+        "accessToken": "Zugangstoken",
+        "username": "Benutzername"
+      }
+    },
+    "experiencePanel": {
+      "title": "Berufserfahrung",
+      "addButton": "Station hinzufügen",
+      "defaultProject": {
+        "company": "MusterTech GmbH",
+        "date": "2020 - heute",
+        "details": "Verantwortlich für die Kernproduktentwicklung...",
+        "position": "Senior Frontend Engineer"
+      },
+      "placeholders": {
+        "company": "Unternehmen",
+        "date": "Beschäftigungszeitraum",
+        "details": "Aufgaben und Erfolge",
+        "position": "Position"
+      },
+      "addCareerBreakButton": "Auszeit / Weiterbildung",
+      "careerBreakDefaults": {
+        "title": "Berufliche Auszeit — Weiterbildung / Umzug / Pflege",
+        "subtitle": "Geplante Auszeit",
+        "date": "2024-01 - 2024-12",
+        "details": "<ul><li><p>Fachliche Weiterbildung und Zertifizierungen während einer geplanten beruflichen Auszeit.</p></li></ul>"
+      }
+    },
+    "experienceItem": {
+      "labels": {
+        "company": "Unternehmen",
+        "position": "Position",
+        "date": "Zeitraum",
+        "details": "Tätigkeiten & Erfolge",
+        "tags": "Master-Lebenslauf-Tags"
+      },
+      "buttons": {
+        "edit": "Bearbeiten",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "delete": "Löschen"
+      },
+      "visibility": {
+        "show": "Anzeigen",
+        "hide": "Ausblenden"
+      },
+      "placeholders": {
+        "company": "Unternehmen eingeben",
+        "date": "z. B. 04/2021 - heute",
+        "details": "Aufgaben und Erfolge als Stichpunkte eingeben",
+        "position": "z. B. Senior Software Engineer",
+        "tags": "z. B. Backend, Führung, Cloud (kommagetrennt)"
+      },
+      "untitled": "Unbenanntes Unternehmen"
+    },
+    "projectPanel": {
+      "title": "Projekte",
+      "addButton": "Projekt hinzufügen",
+      "defaultProject": {
+        "date": "01/2023 - 06/2023",
+        "description": "Projektbeschreibung",
+        "name": "Eigenes Projekt",
+        "role": "Verantwortlichkeiten",
+        "technologies": "Tech-Stack"
+      },
+      "placeholders": {
+        "date": "Projektzeitraum",
+        "description": "Projektziel und Hintergrund kurz beschreiben",
+        "link": "Projektlink",
+        "name": "Projektname",
+        "role": "Deine Rolle und Aufgaben",
+        "technologies": "Eingesetzte Technologien und Tools"
+      }
+    },
+    "projectItem": {
+      "labels": {
+        "name": "Projektname",
+        "role": "Rolle",
+        "date": "Zeitraum",
+        "description": "Beschreibung",
+        "link": "Link",
+        "linkLabel": "Anzeigetext",
+        "technologies": "Tech-Stack"
+      },
+      "buttons": {
+        "edit": "Bearbeiten",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "delete": "Löschen"
+      },
+      "visibility": {
+        "show": "Anzeigen",
+        "hide": "Ausblenden"
+      },
+      "hints": {
+        "linkLabel": "Ohne Anzeigetext wird automatisch die Domain oder vollständige URL angezeigt. Nur http://- und https://-Links werden unterstützt."
+      },
+      "placeholders": {
+        "date": "Projektzeitraum",
+        "description": "Projektziel und Hintergrund kurz beschreiben",
+        "link": "Projektlink",
+        "linkLabel": "Anzeigetext",
+        "name": "Projektnamen eingeben",
+        "role": "Deine Rolle im Projekt",
+        "technologies": "Eingesetzte Technologien und Tools"
+      },
+      "untitled": "Unbenanntes Projekt"
+    },
+    "educationPanel": {
+      "title": "Ausbildung & Studium",
+      "addButton": "Ausbildung hinzufügen",
+      "defaultProject": {
+        "date": "09/2020 - 06/2024",
+        "degree": "Abschluss",
+        "major": "Fachrichtung",
+        "school": "Bildungseinrichtung"
+      },
+      "placeholders": {
+        "date": "Zeitraum eingeben",
+        "degree": "Abschluss wählen",
+        "major": "Fachrichtung eingeben",
+        "school": "Schule / Universität eingeben"
+      }
+    },
+    "educationItem": {
+      "labels": {
+        "school": "Hochschule / Schule",
+        "degree": "Abschluss",
+        "major": "Fachrichtung",
+        "date": "Zeitraum",
+        "description": "Schwerpunkte",
+        "gpa": "Note",
+        "startDate": "Beginn",
+        "endDate": "Ende",
+        "location": "Ort"
+      },
+      "buttons": {
+        "edit": "Bearbeiten",
+        "save": "Speichern",
+        "cancel": "Abbrechen",
+        "delete": "Löschen"
+      },
+      "visibility": {
+        "show": "Anzeigen",
+        "hide": "Ausblenden"
+      },
+      "placeholders": {
+        "date": "Studienzeitraum eingeben",
+        "degree": "Abschluss wählen",
+        "description": "Schwerpunkte & Leistungen eingeben",
+        "gpa": "Note / GPA eingeben",
+        "location": "Ort eingeben",
+        "major": "Studiengang eingeben",
+        "school": "Hochschule / Schule eingeben"
+      },
+      "untitled": "Unbenannte Ausbildung"
+    },
+    "certificatesPanel": {
+      "title": "Zeugnisse & Zertifikate",
+      "addButton": "Zeugnis / Zertifikat hinzufügen",
+      "tips": "Lade Zeugnisse oder Zertifikate als Bild hoch (oder füge sie per Strg/Cmd+V ein) für deine Bewerbungsmappe.",
+      "width": "Breite (%)",
+      "delete": "Löschen",
+      "empty": "Noch keine Nachweise hochgeladen.",
+      "formatError": "Nicht unterstütztes Dateiformat",
+      "uploadError": "Upload fehlgeschlagen"
+    },
+    "logoUploader": {
+      "applyUrl": "Bild-URL übernehmen",
+      "close": "Schließen",
+      "config": {
+        "aspectRatio": "Seitenverhältnis",
+        "borderRadius": "Eckenradius",
+        "borderRadiusOptions": {
+          "custom": "Benutzerdefiniert",
+          "customPlaceholder": "Radius eingeben",
+          "full": "Kreis",
+          "medium": "Mittel",
+          "none": "Keine"
+        },
+        "heightPlaceholder": "Höhe",
+        "ratios": {
+          "custom": "Benutzerdefiniert"
+        },
+        "size": "Größe",
+        "widthPlaceholder": "Breite"
+      },
+      "dragHint": "Bild zum Hochladen hierher ziehen",
+      "drawerTitle": "Logo-Einstellungen",
+      "hide": "Logo ausblenden",
+      "invalidUrl": "Ungültige oder nicht erreichbare Bild-URL",
+      "label": "Logo",
+      "loading": "Bild wird geladen…",
+      "remove": "Logo entfernen",
+      "schoolSearch": {
+        "empty": "Keine passende Hochschule gefunden. Vollständigen Namen prüfen oder eigenes Logo hochladen.",
+        "enterName": "Mindestens 2 Zeichen für die Suche eingeben.",
+        "error": "Hochschulsuche nicht verfügbar. Erneut versuchen oder eigenes Logo hochladen.",
+        "hint": "Logos von University Logos. Wähle ein Logo oder lade ein eigenes hoch.",
+        "loading": "Hochschulen werden gesucht…",
+        "next": "Weiter",
+        "open": "Hochschul-Logo suchen",
+        "page": "Seite {page}",
+        "pagination": "Seiten der Hochschulsuche",
+        "placeholder": "Name der Hochschule (Englisch oder Chinesisch)",
+        "previous": "Zurück",
+        "results": "Suchergebnisse für Hochschul-Logos",
+        "retry": "Suche wiederholen",
+        "select": "Logo für {name} verwenden",
+        "source": "Quelle",
+        "sourceFor": "Logo-Quelle für {name} ansehen",
+        "title": "Hochschulen suchen"
+      },
+      "show": "Logo anzeigen",
+      "sizeLimit": "Bildgröße darf maximal 2 MB betragen",
+      "typeLimit": "Nur Bilddateien werden unterstützt",
+      "uploadError": "Bild-Upload fehlgeschlagen",
+      "uploadFile": "Bild hochladen",
+      "uploadTitle": "Bild-URL",
+      "urlPlaceholder": "Bild-URL eingeben"
+    },
+    "publicationsPanel": {
+      "add": "Publikation hinzufügen",
+      "addFirst": "Erste Publikation hinzufügen",
+      "authorsHint": "Autoren in Reihenfolge durch Semikolon, Komma oder Zeilenumbruch trennen. Gleichberechtigte Erstautoren mit * markieren.",
+      "clearHighlight": "Hervorhebung aufheben",
+      "collapse": "Publikation einklappen",
+      "delete": "Publikation löschen",
+      "emptyDescription": "Füge Fachartikel, Konferenzbeiträge oder Preprints mit Autoren, Journal und Link hinzu.",
+      "emptyTitle": "Forschungserfolge sichtbar machen",
+      "expand": "Publikation ausklappen",
+      "hide": "Publikation ausblenden",
+      "intro": "Hebe relevante Publikationen und Forschungsarbeiten hervor. Leere Felder erscheinen nicht im Lebenslauf.",
+      "invalidLink": "Gültige Webadresse oder DOI eingeben, z. B. https://arxiv.org/abs/… oder 10.1234/…",
+      "itemHint": "Titel und Veröffentlichungsdetails ergänzen",
+      "labels": {
+        "authors": "Autoren",
+        "date": "Veröffentlichungsdatum",
+        "description": "Zusätzliche Details (optional)",
+        "highlightedAuthor": "Hervorzuhebender Autor",
+        "link": "Link / DOI",
+        "status": "Status",
+        "title": "Titel der Publikation",
+        "venue": "Journal / Konferenz"
+      },
+      "moveDown": "Nach unten",
+      "moveUp": "Nach oben",
+      "placeholders": {
+        "authors": "z. B. Alex Lin*; Jamie Wang*; Max Mustermann",
+        "description": "z. B. * Geteilte Erstautorenschaft. Modellarchitektur und Evaluation geleitet.",
+        "highlightedAuthor": "z. B. Max Mustermann",
+        "link": "https://… oder 10.xxxx/…",
+        "title": "z. B. Multimodales Repräsentationslernen bei geringen Ressourcen",
+        "venue": "z. B. NeurIPS 2025 / IEEE TPAMI"
+      },
+      "reorder": "Zum Sortieren ziehen",
+      "selectSelf": "Mich auswählen",
+      "selectSelfHint": "Klicke unten auf deinen Namen, um ihn fett hervorzuheben",
+      "selfBadge": "Du",
+      "show": "Publikation anzeigen",
+      "statuses": {
+        "accepted": "Angenommen",
+        "none": "Nicht anzeigen",
+        "preprint": "Preprint",
+        "published": "Veröffentlicht",
+        "submitted": "Eingereicht"
+      },
+      "untitled": "Unbenannte Publikation"
+    },
+    "page": {
+      "outline": "Gliederung",
+      "editSection": "Abschnitt bearbeiten",
+      "clickToEditHint": "Klicke zum Bearbeiten auf einen Abschnitt",
+      "sectionsAndStyle": "Abschnitte & Stil",
+      "closePanel": "Bereich schließen"
+    },
+    "mobile": {
+      "basicInfo": "Basisdaten",
+      "editSection": "Abschnitt bearbeiten",
+      "tabs": {
+        "content": "Inhalt",
+        "style": "Stil",
+        "preview": "Vorschau"
+      }
+    },
+    "customPanel": {
+      "add": "Hinzufügen",
+      "untitled": "Unbenannter Eintrag",
+      "labels": {
+        "title": "Titel",
+        "subtitle": "Untertitel",
+        "dateRange": "Zeitraum",
+        "description": "Beschreibung"
+      },
+      "placeholders": {
+        "title": "Titel eingeben",
+        "subtitle": "Untertitel eingeben",
+        "dateRange": "z. B. 01/2023 - 01/2024",
+        "description": "Detaillierte Beschreibung eingeben..."
+      }
+    },
+    "editorHeader": {
+      "untitled": "Unbenannter Lebenslauf",
+      "titlePlaceholder": "Name des Lebenslaufs"
+    },
+    "editPanel": {
+      "focusHint": "Zum Bearbeiten auf den Text klicken"
+    },
+    "skillPanel": {
+      "placeholder": "Beschreibe deine Kenntnisse, Tools und Fähigkeiten…"
+    },
+    "selfEvaluationPanel": {
+      "placeholder": "Beschreibe dein Profil und deine Stärken…"
+    },
+    "multiTab": {
+      "syncedMessage": "Ein anderer Browser-Tab hat diesen Lebenslauf aktualisiert. Die neuesten Änderungen wurden synchronisiert.",
+      "mergedMessage": "Änderungen aus einem anderen Tab wurden erkannt, beibehalten und mit Ihren aktuellen Eingaben zusammengeführt.",
+      "conflictMessage": "Bearbeitungskonflikt zwischen Tabs: Ein anderer Tab hat neuere Änderungen gespeichert. Das Überschreiben wurde zum Schutz Ihrer Daten pausiert.",
+      "useLatest": "Version aus anderem Tab laden",
+      "keepMine": "Meine Änderungen behalten",
+      "dismiss": "Schließen"
+    }
+  },
+  "field": {
+    "selectDate": "Datum wählen",
+    "enterYear": "Jahr eingeben",
+    "toPresent": "heute"
+  },
+  "templates": {
+    "switchTemplate": "Vorlage wechseln"
+  },
+  "aiPolishDialog": {
+    "button": {
+      "apply": "Inhalt übernehmen",
+      "generating": "Wird erstellt...",
+      "regenerate": "Neu generieren",
+      "start": "Optimierung starten"
+    },
+    "content": {
+      "original": "Originalinhalt",
+      "polished": "Optimierter Inhalt"
+    },
+    "customInstructions": "Eigene Anweisungen",
+    "customInstructionsPlaceholder": "z. B. Fachbegriffe präzisieren, Kennzahlen betonen, sachlichen Ton wahren… (optional)",
+    "description": {
+      "finished": "Inhalt optimiert – prüfe das Ergebnis.",
+      "polishing": "Inhalt wird optimiert...",
+      "ready": "Optional Anweisungen ergänzen und auf „Optimierung starten“ klicken"
+    },
+    "error": {
+      "applied": "Optimierter Inhalt übernommen",
+      "configRequired": "Für KI-Funktionen ist eine verknüpfte EasyResume iOS-Pro-Mitgliedschaft erforderlich.",
+      "insufficientCredits": "Deine 20 enthaltenen Pro-KI-Credits sind aufgebraucht (alle anderen Pro-Funktionen bleiben dauerhaft aktiv).",
+      "invalidApiKey": "Cloud-KI-Authentifizierung fehlgeschlagen. Später erneut versuchen.",
+      "missingApiKey": "Für KI-Funktionen ist eine verknüpfte EasyResume iOS-Pro-Mitgliedschaft erforderlich.",
+      "polishFailed": "Optimierung fehlgeschlagen",
+      "proRequired": "KI-Optimierung und Übersetzung sind exklusiv für EasyResume iOS Pro. Schalte Pro in der iOS-App frei und melde dich mit Apple an.",
+      "rateLimited": "AI-Ratenlimit erreicht. Später erneut versuchen.",
+      "sessionExpired": "Deine Apple-Sitzung ist abgelaufen. Melde dich in den Einstellungen erneut an."
+    },
+    "proCreditsBadge": "Pro {remaining}/{total} frei",
+    "proCreditsExhaustedNotice": "Alle 20 enthaltenen Pro-KI-Credits wurden verwendet (Cloud-Sync und alle anderen Pro-Funktionen bleiben dauerhaft aktiv).",
+    "proSignInPrompt": "KI-Optimierung und Übersetzung sind exklusiv für EasyResume Pro. iOS Pro bereits freigeschaltet? Mit Apple anmelden, um 20 geteilte Cloud-KI-Credits zu nutzen.",
+    "signInWithApple": "Mit Apple anmelden",
+    "title": "KI-Optimierung",
+    "usingProCreditsMode": "Pro-Cloud-KI-Credits aktiv ({remaining}/{total} frei).",
+    "refreshStatus": "Status aktualisieren",
+    "modes": {
+      "light": "Sanft glätten (Eigener Stil)",
+      "star": "STAR-Wirkung ([X%]-Platzhalter)",
+      "pivot": "Quereinstieg-Übersetzer",
+      "pivotRolePlaceholder": "Zielposition oder Branche (z. B. IT-Support, Produktmanagement)"
+    },
+    "guidedQuestions": {
+      "scopePlaceholder": "Optionaler Fakt: Teamgröße / Nutzerzahl / Umfang?",
+      "outcomePlaceholder": "Optionaler Fakt: Messbares Ergebnis (%, €, Zeitersparnis)?"
+    },
+    "honestBadge": "Ohne Halluzinationen · Faktentreu",
+    "clicheWarning": "KI-Floskeln erkannt: {phrases}. Bitte durch konkrete Zahlen und Fakten ersetzen.",
+    "diffReviewTitle": "Zeilenweiser Rot/Grün-Diff",
+    "diffReviewHint": "Jeden Punkt einzeln annehmen, bearbeiten oder verwerfen",
+    "metricFollowUpPrompt": "Enthält Zahlen-Platzhalter — klicken Sie auf Bearbeiten, um echte Werte einzutragen.",
+    "diffAccept": "Übernehmen",
+    "diffEdit": "Bearbeiten",
+    "diffReject": "Original behalten"
+  },
+  "aiTranslateDialog": {
+    "cancel": "Abbrechen",
+    "cancelTranslating": "Stopp",
+    "confirm": "Englische Kopie erstellen",
+    "description": "Erstellt eine lokalisierte Kopie für deinen Zielmarkt (USA, Deutschland, Frankreich oder Japan); das Original bleibt unverändert.",
+    "error": {
+      "configRequired": "Für die KI-Übersetzung ist eine verknüpfte EasyResume iOS-Pro-Mitgliedschaft erforderlich.",
+      "configureButton": "Konfigurieren",
+      "emptyResume": "Der Lebenslauf ist leer. Füge vor dem Übersetzen Inhalte hinzu."
+    },
+    "instructionsLabel": "Zielposition oder Vorgaben (optional)",
+    "instructionsPlaceholder": "z. B. Senior Backend Engineer in Nordamerika; offizielle englische Firmennamen beibehalten…",
+    "title": "In US-englischen Lebenslauf übersetzen",
+    "toast": {
+      "success": "US-englische Lebenslauf-Kopie erstellt"
+    },
+    "translating": "Wird übersetzt & optimiert...",
+    "trigger": "KI-Übersetzung",
+    "usAtsDesc": "Blendet Foto, Geburtsdatum und Beschäftigungsstatus automatisch aus und stellt auf US Letter (8,5 × 11 Zoll) sowie MMM-YYYY-Daten um.",
+    "usAtsLabel": "US-ATS-Modus ohne Foto anwenden (empfohlen)",
+    "targetLabel": "Zielmarkt & Sprache",
+    "targets": {
+      "en-us": "USA — English (US ATS)",
+      "de-de": "Deutschland / DACH — Deutsch (Lebenslauf)",
+      "fr-fr": "Frankreich — Français (CV Moderne)",
+      "ja-jp": "Japan — 日本語 (JIS 履歴書)"
+    },
+    "targetComplianceDesc": {
+      "en-us": "Wendet US-ATS-Modus an (ohne Foto/Geburtsdatum, US Letter, Classic-Vorlage, MMM YYYY).",
+      "de-de": "Wendet DACH-DIN-Modus an (Lebenslauf, 3:4-Foto, A4, MM/JJJJ).",
+      "fr-fr": "Wendet französischen CV-Modus an (CV Moderne, 3:4-Foto, A4, MM/JJJJ).",
+      "ja-jp": "Wendet japanischen JIS-Modus an (JIS Rirekisho, 3:4-Foto, A4, YYYY/MM)."
+    },
+    "privacyNote": "Sendet Berufserfahrung, Ausbildung und Kenntnisse über Pro-Credits an unseren Cloud-KI-Dienst. Name, E-Mail, Telefon, Foto und persönliche Links werden vorher entfernt und lokal wieder eingesetzt."
+  },
+  "faqDialog": {
+    "description": "Häufige Tipps und Lösungen für den EasyResume-Arbeitsbereich.",
+    "items": {
+      "browser-compatibility": {
+        "answer": "Für optimale Darstellung und PDF-Exporte empfehlen wir die aktuelle Version von Chrome oder Edge.",
+        "question": "Welcher Browser wird empfohlen?"
+      },
+      "drag-and-drop": {
+        "answer": "Fahre im linken Bereich „Layout“ über das Zieh-Symbol neben einem Abschnitt und ziehe ihn an die gewünschte Position.",
+        "question": "Wie sortiere ich Abschnitte per Drag-and-Drop?"
+      },
+      "export-failure": {
+        "answer": "1. Verwende nach Möglichkeit Google Chrome.\n2. Teste im Inkognito-Modus, um Erweiterungskonflikte auszuschließen.\n3. Alternativ im Exportmenü „Drucken“ wählen und über den Druckdialog als PDF speichern.",
+        "question": "Was tun, wenn der Export fehlschlägt oder das Layout verrutscht?"
+      },
+      "export-methods": {
+        "answer": "• PDF: Präzises Vektor-Rendering für offizielle Bewerbungen, Druck und Archivierung.\n\n• PDF (Einzelseite): Einseitiges Bild-PDF für Online-Vorschau; nicht für ATS oder Druck empfohlen.\n\n• PNG (Einzelbild): Ein durchgehendes Bild für mobile Vorschau und Portfolios.\n\n• Drucken: Nutzt den Browser-Druckdialog zum manuellen Anpassen der Ränder.\n\n• JSON-Backup: Datensicherung für Wiederherstellung oder Gerätewechsel.\n\n• Markdown: Reintext-Export für andere Werkzeuge.",
+        "question": "Welches Exportformat soll ich wählen?"
+      }
+    },
+    "title": "Häufige Fragen (FAQ)"
+  },
+  "grammarCheck": {
+    "accept": "Übernehmen",
+    "applied_success": "Änderungen übernommen",
+    "apply_error": "Textstelle nicht gefunden, automatische Übernahme nicht möglich",
+    "description": "{count, plural, one {# Vorschlag gefunden} other {# Vorschläge gefunden}}",
+    "error_point": "Fehler",
+    "exit": "Beenden",
+    "found_issues": "{count, plural, one {# Problem gefunden} other {# Probleme gefunden}}",
+    "ignore": "Ignorieren",
+    "no_errors_desc": "Keine Grammatik- oder Zeichensetzungsfehler gefunden.",
+    "no_errors_title": "Perfekt!",
+    "original": "Originaltext",
+    "punctuation": "Zeichensetzung",
+    "reason": "Grund",
+    "spelling": "Rechtschreibung",
+    "suggestion": "Vorschlag",
+    "title": "KI-Grammatikprüfung",
+    "errors": {
+      "modelRequired": "Wähle zuerst ein Schreibmodell in den KI-Einstellungen.",
+      "invalidAuth": "API-Schlüssel oder Modell-ID ist ungültig",
+      "noErrors": "Keine Grammatikfehler gefunden",
+      "parseFailed": "KI-Antwort konnte nicht verarbeitet werden",
+      "requestFailed": "Grammatikprüfung fehlgeschlagen. Bitte Verbindung prüfen und erneut versuchen.",
+      "invalidPayload": "Die Grammatikprüfung hat ein ungültiges Antwortformat zurückgegeben."
+    }
+  },
+  "iconSelector": {
+    "all": "Alle",
+    "categories": {
+      "achievements": "Erfolge",
+      "education": "Ausbildung",
+      "experience": "Berufserfahrung",
+      "hobbies": "Hobbys",
+      "languages": "Sprachen",
+      "others": "Sonstiges",
+      "personal": "Persönliches",
+      "projects": "Projekte",
+      "skills": "Kenntnisse",
+      "social": "Soziale Medien"
+    },
+    "icons": {
+      "address": "Adresse",
+      "art": "Kunst",
+      "bookmark": "Lesezeichen",
+      "branch": "Zweig",
+      "communication": "Kommunikation",
+      "company": "Unternehmen",
+      "database": "Datenbank",
+      "dateRange": "Zeitraum",
+      "education": "Ausbildung",
+      "email": "E-Mail",
+      "facebook": "Facebook",
+      "filter": "Filter",
+      "flag": "Flagge",
+      "idea": "Idee",
+      "instagram": "Instagram",
+      "interest": "Interesse",
+      "language": "Sprache",
+      "library": "Bibliothek",
+      "link": "Link",
+      "linkedin": "LinkedIn",
+      "major": "Fachrichtung",
+      "medal": "Medaille",
+      "mobile": "Mobil",
+      "music": "Musik",
+      "office": "Büro",
+      "phone": "Telefon",
+      "photography": "Fotografie",
+      "profile": "Profil",
+      "programming": "Programmierung",
+      "project": "Projekt",
+      "release": "Release",
+      "review": "Bewertung",
+      "salary": "Gehalt",
+      "scholarship": "Stipendium",
+      "school": "Schule",
+      "search": "Suche",
+      "send": "Senden",
+      "settings": "Einstellungen",
+      "share": "Teilen",
+      "skill": "Kompetenz",
+      "speaking": "Sprechen",
+      "star": "Stern",
+      "system": "System",
+      "target": "Ziel",
+      "techStack": "Tech-Stack",
+      "terminal": "Terminal",
+      "thumbsUp": "Daumen hoch",
+      "trophy": "Trophäe",
+      "twitter": "Twitter",
+      "user": "Benutzer",
+      "website": "Website",
+      "work": "Beruf",
+      "workTime": "Arbeitszeit"
+    },
+    "noMatchingIcons": "Keine passenden Icons gefunden",
+    "searchPlaceholder": "Icons suchen...",
+    "selectOtherCategory": "Andere Kategorie wählen",
+    "tryOtherKeywords": "Andere Suchbegriffe versuchen"
+  },
+  "photoConfig": {
+    "actions": {
+      "cancel": "Abbrechen",
+      "close": "Schließen",
+      "removePhoto": "Foto entfernen",
+      "reset": "Zurücksetzen"
+    },
+    "config": {
+      "aspectRatio": "Seitenverhältnis",
+      "border-radius": "Eckenradius",
+      "borderRadius": {
+        "custom": "Benutzerdefiniert",
+        "customPlaceholder": "Radius eingeben",
+        "full": "Kreis",
+        "medium": "Mittel",
+        "none": "Keine"
+      },
+      "height": "Höhe",
+      "heightPlaceholder": "Höhe",
+      "ratios": {
+        "16:9": "16:9 Breitbild",
+        "1:1": "1:1 Quadrat",
+        "3:4": "3:4 Bewerbungsfoto",
+        "4:3": "4:3 Querformat",
+        "custom": "Benutzerdefiniert"
+      },
+      "size": "Größe",
+      "width": "Breite",
+      "widthPlaceholder": "Breite"
+    },
+    "description": "Bewerbungsfoto anpassen",
+    "title": "Foto-Einstellungen",
+    "upload": {
+      "dragHint": "Bild hierher ziehen oder klicken zum Hochladen",
+      "invalidUrl": "Ungültige oder nicht erreichbare Bild-URL. Anderen Link testen.",
+      "loadError": "Bild konnte nicht geladen werden",
+      "sizeLimit": "Bildgröße darf maximal 2 MB betragen",
+      "timeout": "Zeitüberschreitung beim Laden",
+      "title": "Online-Link",
+      "typeLimit": "Nur Bilddateien werden unterstützt",
+      "urlPlaceholder": "Bild-URL eingeben",
+      "error": "Bild-Upload fehlgeschlagen. Erneut versuchen."
+    },
+    "url": {
+      "invalidError": "Ungültige oder nicht erreichbare Bild-URL. Anderen Link versuchen."
+    },
+    "cropTool": {
+      "title": "Lokaler Foto-Zuschnitt & Hintergrund",
+      "zoom": "Zoom",
+      "panX": "Horizontal",
+      "panY": "Vertikal",
+      "background": "Hintergrund lokal ersetzen (DSGVO)",
+      "bgOriginal": "Original",
+      "bgWhite": "Weiß",
+      "bgBlue": "Hellblau",
+      "bgGray": "Hellgrau",
+      "applyButton": "Zuschnitt & Hintergrund lokal anwenden",
+      "applied": "Bewerbungsfoto lokal zugeschnitten"
+    }
+  },
+  "richEditor": {
+    "aiPolish": "KI-Optimierung",
+    "alignCenter": "Zentriert",
+    "alignJustify": "Blocksatz",
+    "alignLeft": "Linksbündig",
+    "alignRight": "Rechtsbündig",
+    "backgroundColor": "Hintergrundfarbe",
+    "bold": "Fett",
+    "bulletList": "Aufzählung",
+    "colors": {
+      "black": "Schwarz",
+      "blue": "Blau",
+      "cyan": "Cyan",
+      "darkGray": "Dunkelgrau",
+      "gray": "Grau",
+      "green": "Grün",
+      "lightBlue": "Hellblau",
+      "magenta": "Magenta",
+      "orange": "Orange",
+      "orangeYellow": "Orangegelb",
+      "pink": "Rosa",
+      "purple": "Lila",
+      "red": "Rot",
+      "yellow": "Gelb",
+      "yellowGreen": "Gelbgrün"
+    },
+    "continueNumbering": "Vorherige Nummerierung fortführen",
+    "fontSize": "Schriftgröße",
+    "fontSizeDefault": "Standard",
+    "fontSizeMixed": "Gemischt",
+    "fontSizeReset": "Auf Standard zurücksetzen",
+    "fontSizeSelectText": "Zuerst Text auswählen",
+    "heading1": "Überschrift 1",
+    "heading2": "Überschrift 2",
+    "heading3": "Überschrift 3",
+    "italic": "Kursiv",
+    "link": "Link",
+    "linkApply": "Übernehmen",
+    "linkInvalid": "Gültige URL eingeben",
+    "linkPlaceholder": "URL eingeben, z. B. https://example.com",
+    "linkRemove": "Entfernen",
+    "listNumbering": "Nummerierungsoptionen",
+    "orderedList": "Nummerierte Liste",
+    "paragraph": "Absatz",
+    "redo": "Wiederholen",
+    "restartNumbering": "Bei 1 neu beginnen",
+    "textColor": "Textfarbe",
+    "underline": "Unterstrichen",
+    "undo": "Rückgängig"
+  },
+  "themeModal": {
+    "delete": {
+      "cancelText": "Abbrechen",
+      "confirmText": "Löschen",
+      "description": "Möchtest du „{title}“ wirklich löschen?",
+      "title": "Löschen bestätigen"
+    }
+  },
+  "atsCheckDialog": {
+    "trigger": "ATS-Check",
+    "title": "US-ATS-Kompatibilität & JD-Keyword-Check",
+    "description": "Prüfe einspaltige ATS-Lesbarkeit, US-Letter-/Ohne-Foto-Vorgaben und Keyword-Abdeckung.",
+    "overallScore": "ATS-Gesamtscore",
+    "structuralScore": "Struktur & Compliance",
+    "keywordScore": "JD-Keyword-Match",
+    "checklistTitle": "ATS-Checkliste",
+    "jdLabel": "Stellenanzeige (JD) für Keyword-Abgleich einfügen",
+    "jdPlaceholder": "Stellenanzeige hier einfügen, um passende und fehlende Keywords zu erkennen...",
+    "missingKeywords": "Fehlende JD-Keywords ({count})",
+    "matchedKeywords": "Gefundene Keywords ({count})",
+    "fix": {
+      "switchToClassic": "Zu Classic wechseln",
+      "applyUsAts": "US-ATS anwenden"
+    },
+    "checks": {
+      "singleColumnTemplate": {
+        "title": "Einspaltige ATS-Vorlage",
+        "pass": "Aktuelles Layout ist einspaltig und gut ATS-lesbar.",
+        "warn": "Wechsle für optimale ATS-Ergebnisse auf eine einspaltige Vorlage.",
+        "fail": "Mehrspaltige Layouts können die Textreihenfolge in ATS-Systemen stören."
+      },
+      "paperSizeLetter": {
+        "title": "Papierformat US Letter",
+        "pass": "Papierformat ist auf US Letter (8,5 × 11 Zoll) eingestellt.",
+        "warn": "Für USA/Kanada wird US Letter statt A4 erwartet.",
+        "fail": "Papierformat ist nicht US Letter."
+      },
+      "paperSizeA4": {
+        "title": "Papierformat A4",
+        "pass": "Papierformat ist A4 (210 × 297 mm), Standard für UK, EU und Australien. Für USA/Kanada US-ATS wählen.",
+        "warn": "Für UK, Europa und Australien wird das Format A4 erwartet.",
+        "fail": "Papierformat ist nicht A4."
+      },
+      "noPhoto": {
+        "title": "Kein Bewerbungsfoto",
+        "pass": "Kein Foto eingebettet – konform mit US/CA/UK-ATS-Standards.",
+        "warn": "Für US-/UK-Bewerbungen Foto ausblenden.",
+        "fail": "Foto ist sichtbar; US-ATS-Lebensläufe verzichten auf Fotos."
+      },
+      "noSensitiveFields": {
+        "title": "Sensible Felder ausgeblendet",
+        "pass": "Geburtsdatum und Statusfelder sind ausgeblendet.",
+        "warn": "Geburtsdatum und Status für Nordamerika ausblenden.",
+        "fail": "Geburtsdatum oder Status ist sichtbar."
+      },
+      "contactComplete": {
+        "title": "Kontaktdaten vollständig",
+        "pass": "E-Mail, Telefon und Wohnort sind vorhanden.",
+        "warn": "E-Mail, Telefon und Wohnort ergänzen.",
+        "fail": "Wichtige Kontaktdaten fehlen."
+      },
+      "quantifiedImpact": {
+        "title": "Messbare Erfolge",
+        "pass": "Ausreichende Kennzahlen (%, €, Skalierung, Zeit) vorhanden.",
+        "warn": "Füge mehr Kennzahlen (%, Umsatz, Laufzeit) in deine Stichpunkte ein.",
+        "fail": "Keine quantifizierten Ergebnisse erkannt."
+      },
+      "actionVerbs": {
+        "title": "Starke Aktionsverben",
+        "pass": "Stichpunkte beginnen überwiegend mit starken Aktionsverben.",
+        "warn": "Beginne Stichpunkte mit aktiven Verben statt passiver Formulierungen.",
+        "fail": "Viele passive Satzanfänge gefunden."
+      }
+    },
+    "overAlignedTitle": "Warnung vor übermäßiger JD-Kopie",
+    "overAlignedDesc": "Fast 100 % identische Sätze aus der Stellenanzeige wirken auf Recruiter wie KI-Spam. Bleiben Sie natürlich.",
+    "headlineGapTitle": "Hinweis zur Profil-Überschrift",
+    "headlineGapDesc": "Ihre Überschrift enthält noch nicht „{targetTitle}“. Nutzen Sie ggf. eine ehrliche Schrägstrich-Angabe.",
+    "deAiCountLabel": "KI-Floskeln",
+    "tabs": {
+      "audit": "ATS & JD-Abgleich",
+      "recruiter": "10s-Recruiter & De-AI",
+      "rawText": "ATS-Rohtext"
+    },
+    "synonymAlertTitle": "Begriffsabweichungen ({count})",
+    "synonymAlertItem": "Stellenanzeige nennt „{jdTerm}“ – im Lebenslauf steht „{foundAlias}“. Exakten Begriff ergänzen.",
+    "recruiterScanTitle": "10-Sekunden-Recruiter-Check",
+    "deAiSectionTitle": "KI-Floskel-Prüfung (De-AI)",
+    "deAiClean": "Natürlich formuliert — keine typischen KI-Floskeln gefunden.",
+    "deAiSuggestionPrefix": "Besser ersetzen durch",
+    "rawTextHint": "Genau diese lineare Textreihenfolge extrahieren ATS-Systeme:",
+    "copyRawText": "Rohtext kopieren",
+    "rawTextCopied": "ATS-Rohtext kopiert",
+    "rawTextCopyFailed": "Kopieren fehlgeschlagen",
+    "rawTextEmpty": "Noch kein extrahierbarer Text vorhanden.",
+    "recruiterScan": {
+      "structurePass": {
+        "title": "Klarer Lesefluss von oben nach unten",
+        "detail": "Das einspaltige Layout ermöglicht es Personalern, Titel, Positionen und Kennzahlen in unter 10 Sekunden zu erfassen."
+      },
+      "structureWarn": {
+        "title": "Mehrspaltige visuelle Trennung",
+        "detail": "Zweispaltige Layouts können Daten und Jobtitel beim schnellen Überfliegen und beim ATS-Parsing auseinanderreißen."
+      },
+      "impactPass": {
+        "title": "Dichte messbarer Erfolge ({matched}/{total})",
+        "detail": "Hoher Anteil konkreter Kennzahlen (%, €, Umfang, Latenz), die im 10-Sekunden-Check sofort ins Auge fallen."
+      },
+      "impactWarn": {
+        "title": "Dichte messbarer Erfolge ({matched}/{total})",
+        "detail": "Ergänzen Sie reale Umfangs- oder Vorher-Nachher-Werte (%, Nutzer, Zeitersparnis) in den Top-3-Stationen – erfinden Sie niemals Zahlen."
+      },
+      "deAiPass": {
+        "title": "Natürliche Sprache (0 KI-Floskeln)",
+        "detail": "Keine abgedroschenen KI-Standardfloskeln erkannt, die bei Personalern Ermüdung auslösen."
+      },
+      "deAiWarn": {
+        "title": "{count} generische KI-Floskel(n) erkannt",
+        "detail": "Ersetzen Sie allgemeine Schlagwörter ({phrases}) durch konkrete Begriffe und messbare Ergebnisse."
+      },
+      "readabilityPass": {
+        "title": "Prägnante Stichpunktlänge",
+        "detail": "Die Stichpunkte bleiben mit 1–2 Zeilen kompakt und schnell erfassbar."
+      },
+      "readabilityWarn": {
+        "title": "{count} zu lange(r) Textblock-Stichpunkt(e)",
+        "detail": "Kürzen Sie Stichpunkte über 180 Zeichen auf prägnante 1–2-zeilige Erfolge."
+      }
+    },
+    "parserDiagnostics": {
+      "title": "ATS-Parser-Diagnose",
+      "tenureLabel": "Erkannte Berufserfahrung",
+      "tenureYears": "{years} J.",
+      "unparseableDatesLabel": "Nicht lesbare Daten",
+      "unparseableDatesWarn": "Format JJJJ-MM - JJJJ-MM empfohlen",
+      "emDashLabel": "Geviertstriche (—)",
+      "emDashWarn": "Standard-Bindestriche bevorzugen",
+      "iconBulletLabel": "Icon-Aufzählungszeichen",
+      "iconBulletWarn": "Einfache Aufzählungspunkte nutzen"
+    }
+  },
+  "footer": {
+    "siteInfoAria": "Seiteninformationen",
+    "languagesAria": "Sprachen",
+    "about": "Über EasyResume",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "contact": "Kontakt",
+    "templatesTitle": "Vorlagen",
+    "allTemplates": "Alle 17 Vorlagen",
+    "featuresTitle": "Funktionen",
+    "allFeatures": "Alle Funktionen",
+    "useCasesTitle": "Anwendungsfälle",
+    "guidesTitle": "Bewerbungsratgeber",
+    "allGuides": "Alle Ratgeber",
+    "security": "Sicherheit & Datenschutz",
+    "tokushoho": "Handelsangaben (JP)"
+  },
+  "legal": {
+    "contact": "Kontakt",
+    "operator": "Betreiber",
+    "privacy": {
+      "title": "Datenschutz",
+      "paragraphs": [
+        "Standardmäßig werden Ihre Lebenslauf-Entwürfe und Einstellungen lokal in diesem Browser gespeichert. Bearbeitung, regionale Formatierung (z. B. DIN 5008) sowie PDF- und Bewerbungsmappen-Exporte laufen vollständig lokal auf Ihrem Gerät. Sie können Entwürfe jederzeit im Dashboard löschen.",
+        "Wenn Sie sich optional mit Apple anmelden, um Ihren iOS-Pro-Status oder Cloud-Lebensläufe zu synchronisieren, werden Ihre Berechtigung und die synchronisierten Lebenslauf-Daten unter strenger Row-Level-Security (RLS) in Supabase gespeichert.",
+        "Optionale DeepSeek-KI-Funktionen (Formulierungsverbesserung und Übersetzung) senden nur den jeweils ausgewählten Textabschnitt über unsere API an DeepSeek – entweder mit Ihrem lokal gespeicherten eigenen Key oder Ihren Pro-Credits.",
+        "Beim Besuch der Website verarbeitet Cloudflare die Webanfragen. Wenn Sie uns per E-Mail kontaktieren, erhalten wir den Inhalt Ihrer Nachricht sowie Ihre Absenderadresse."
+      ]
+    },
+    "terms": {
+      "title": "Nutzungsbedingungen",
+      "paragraphs": [
+        "Nutzen Sie EasyResume ausschließlich zur Erstellung und Verwaltung von Bewerbungsunterlagen mit Daten, zu deren Verwendung Sie berechtigt sind. Vermeiden Sie die Eingabe unnötiger sensibler Daten bei optionalen KI-Funktionen.",
+        "Prüfen Sie Ihren Lebenslauf – einschließlich KI-Vorschlägen und regionaler Pflichtfelder – vor dem Versand sorgfältig auf Richtigkeit und bewahren Sie eigene JSON-Sicherungen sowie exportierte PDFs auf."
+      ]
+    }
+  },
+  "seoUi": {
+    "breadcrumbAria": "Navigationspfad",
+    "home": "Startseite",
+    "templates": "Vorlagen",
+    "features": "Funktionen",
+    "guides": "Ratgeber",
+    "faqTitle": "Häufige Fragen",
+    "useTemplateFree": "Vorlage kostenlos verwenden",
+    "importJson": "Web/iOS JSON importieren",
+    "bestFor": "Ideal geeignet für",
+    "aboutLayout": "Über dieses Layout",
+    "keyHighlights": "Wichtige Vorteile",
+    "writingTips": "Tipps zu Inhalt & Formatierung",
+    "previewCaption": "Live-A4-Vorschau · Schrift, Akzentfarbe & DACH-Norm frei anpassbar · PDF ohne Wasserzeichen",
+    "moreTemplates": "Weitere kostenlose Vorlagen",
+    "allTemplatesLink": "Alle 17 Vorlagen ansehen",
+    "whyWorkflow": "Warum Bewerber diesen Workflow nutzen",
+    "howItWorks": "In 4 einfachen Schritten zur fertigen Bewerbung",
+    "recommendedTemplates": "Passende Bewerbungsvorlagen",
+    "browseAllTemplates": "Alle 17 Vorlagen ansehen",
+    "readMinutes": "{minutes, plural, one {# Min. Lesezeit} other {# Min. Lesezeit}}",
+    "updatedAt": "Aktualisiert {date}",
+    "authorLabel": "Von EasyResume Redaktion",
+    "guideCtaTitle": "Direkt im Editor ausprobieren?",
+    "guideCtaDesc": "Öffne EasyResume ohne Anmeldung und exportiere deinen Lebenslauf oder deine Bewerbungsmappe kostenlos als PDF.",
+    "guideCtaButton": "Kostenlos starten",
+    "moreGuides": "Weitere Ratgeber"
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite wurde möglicherweise verschoben. Kehre zur Startseite zurück oder entdecke unsere Vorlagen.",
+    "home": "Zur Startseite",
+    "templates": "Vorlagen ansehen"
+  },
+  "importPage": {
+    "loading": "Lebenslauf-Entwurf wird importiert und geöffnet...",
+    "success": "Lebenslauf-Entwurf in den Editor importiert",
+    "errorTitle": "Entwurf konnte nicht importiert werden",
+    "missingDraft": "Kein Entwurfstoken (#draft=...) im Link gefunden.",
+    "invalidDraft": "Dieser Entwurfslink ist beschädigt oder ungültig.",
+    "backToResumes": "Zurück zu Lebensläufen",
+    "confirmTitle": "Lebenslauf-Entwurf importieren?",
+    "confirmDescription": "Prüfe die Entwurfsdetails unten, bevor du ihn deinem Arbeitsbereich hinzufügst.",
+    "nameLabel": "Name",
+    "templateLabel": "Vorlage",
+    "sectionsLabel": "Abschnitte",
+    "unnamedDraft": "Unbenannter Lebenslauf",
+    "confirmButton": "Importieren & Öffnen",
+    "cancelButton": "Abbrechen"
+  },
+  "dateRangeInput": {
+    "startDate": "Startdatum",
+    "endDate": "Enddatum",
+    "present": "heute"
+  },
+  "resumeStore": {
+    "untitledItem": "Unbenannter Eintrag",
+    "copySuffix": "Kopie",
+    "newResumeTitle": "Neuer Lebenslauf"
+  },
+  "githubWidget": {
+    "starOnGitHub": "Auf GitHub markieren",
+    "contributions": "{count, plural, one {# Beitrag} other {# Beiträge}}",
+    "loadError": "GitHub-Beiträge konnten nicht geladen werden"
+  },
+  "aboutUi": {
+    "home": "Startseite",
+    "brandLabel": "Marke",
+    "openLabel": "Öffnen"
+  },
+  "iosApp": {
+    "navLabel": "iOS-App",
+    "footerLabel": "EasyResume iOS-App laden",
+    "downloadCta": "Im App Store laden",
+    "exportBannerTitle": "Unterwegs bearbeiten · EasyResume iOS-App",
+    "exportBannerDesc": "JSON-Austausch und Apple-Cloud-Sync: Lebenslauf, Zeugnis-Scan und PDF-Export jederzeit auf iPhone & iPad.",
+    "proGateCta": "iOS-App für Pro laden",
+    "pricingCta": "EasyResume im App Store laden"
+  },
+  "jpTools": {
+    "editor": {
+      "heading": "Japanischer Lebenslauf (Rirekisho & Shokumukeirekisho · MHLW-Standard)",
+      "switchRirekisho": "Rirekisho anzeigen",
+      "switchShokumu": "Shokumukeirekisho anzeigen (Synchronisiert)",
+      "calendarLabel": "Kalenderformat (einheitlich im Dokument)",
+      "calendarSeireki": "Westlich (2026)",
+      "calendarWareki": "Japanische Ära (Reiwa 8)",
+      "presetLabel": "Rirekisho-Formatvariante",
+      "presets": {
+        "mhlw": "Offizieller MHLW-Standard (Empfohlen)",
+        "tenshoku": "Berufserfahrene (Erweiterte Berufshistorie)",
+        "shinsotsu": "Berufseinsteiger (Seminar- / Forschungsbereich)",
+        "arbeit": "Teilzeit / Arbeit (Kompaktes A4 + Schichtzeiten)",
+        "no-photo": "Ohne Foto (Internationale / Tech-Unternehmen)",
+        "foreigner": "Ausländische Bewerber in Japan (Visum & JLPT)",
+        "jis-legacy": "Älteres JIS-Format (nur auf ausdrücklichen Arbeitgeberwunsch)"
+      },
+      "shokumuFormatLabel": "Shokumukeirekisho-Layout (3 Formate)",
+      "shokumuFormats": {
+        "reverse-chronological": "Antichronologisch (Aktuellstes zuerst · Empfohlen)",
+        "chronological": "Chronologisch (Ältestes zuerst)",
+        "career": "Funktional / Karriere (Nach Rolle & Kompetenzen)"
+      },
+      "postalLabel": "Japanische Adresse & Furigana per Postleitzahl ausfüllen (100 % lokal)",
+      "postalPlaceholder": "z. B. 150-0041",
+      "postalAction": "Ausfüllen",
+      "postalInvalid": "Bitte 3- oder 7-stellige japanische Postleitzahl eingeben (z. B. 150-0041)",
+      "postalFilled": "Adresse und Furigana ausgefüllt ({address})",
+      "furiganaLabel": "Namens-Furigana (Hiragana)",
+      "furiganaPlaceholder": "z. B. さとう けんた",
+      "submissionDateLabel": "Einreichungsdatum (Leer = Automatisch)",
+      "today": "Heute",
+      "genderLabel": "Geschlecht (Optional laut MHLW-Standard)",
+      "genderUnset": "Keine Angabe (Empfohlen)",
+      "genderMale": "Männlich",
+      "genderFemale": "Weiblich",
+      "genderOther": "Benutzerdefiniert",
+      "genderCustomLabel": "Benutzerdefinierte Angabe",
+      "genderCustomPlaceholder": "Optionale eigene Formulierung",
+      "addressFuriganaLabel": "Adresse Furigana (Hiragana)",
+      "addressFuriganaPlaceholder": "z. B. とうきょうとしぶやくじんなん",
+      "targetCompanyLabel": "Zielunternehmen (Copy-Paste-Schutz & Deckblatt)",
+      "targetCompanyPlaceholder": "z. B. Acme Japan K.K.",
+      "altContactSameLabel": "Alternativer Kontakt: Wie aktuelle Adresse (同上)",
+      "altContactFuriganaPlaceholder": "Furigana der alternativen Adresse",
+      "altContactLocationPlaceholder": "Alternative Adresse",
+      "altContactPhonePlaceholder": "Alternative Telefonnummer",
+      "altContactEmailPlaceholder": "Alternative E-Mail",
+      "motivationLabel": "Motivation & Stärken (Rirekisho-spezifisch)",
+      "motivationPlaceholder": "Nutzt das Kurzprofil als Fallback, wenn leer.",
+      "personalRequestsLabel": "Persönliche Wünsche (本人希望記入欄)",
+      "personalRequestsDefault": "貴社規定に従います。",
+      "shokumuSelfPrLabel": "Eigenpräsentation / Self-PR (Abschluss des Shokumukeirekisho)",
+      "shokumuSelfPrPlaceholder": "Wiederholbare Stärken und messbare Erfolge hervorheben.",
+      "seminarLabel": "Seminar / Abschlussarbeit / Hochschulaktivitäten (Berufseinsteiger)",
+      "seminarPlaceholder": "z. B. Forschung zur Latenzoptimierung verteilter Systeme im Labor.",
+      "shiftLabel": "Wunschtage, Zeiten & Starttermin (Teilzeit)",
+      "shiftPlaceholder": "z. B. 3–4 Tage/Woche, 10:00–18:00, ab sofort",
+      "foreignerHeading": "Felder für ausländische Bewerber (Visum & Japanischkenntnisse)",
+      "nationalityPlaceholder": "Staatsangehörigkeit",
+      "commonNamePlaceholder": "Japanischer Rufname / Alias (Optional)",
+      "visaStatusPlaceholder": "Aufenthaltsstatus (z. B. Engineer / Humanities / PR)",
+      "visaExpiryPlaceholder": "Gültigkeitsdauer (z. B. Okt. 2028)",
+      "japaneseLevelPlaceholder": "Japanischniveau (z. B. JLPT N1 / Verhandlungssicher)",
+      "visaSponsorPlaceholder": "Arbeitserlaubnis / Visum-Sponsoring",
+      "legacyJisNotice": "Ältere JIS-Felder (nur ausfüllen, wenn vom Arbeitgeber verlangt)",
+      "nearestStationPlaceholder": "Nächster Bahnhof",
+      "commuteTimePlaceholder": "Pendelzeit",
+      "dependentsPlaceholder": "Unterhaltsberechtigte (ohne Ehepartner)",
+      "spousePlaceholder": "Ehepartner (Ja / Nein)",
+      "companyMismatchTitle": "Abweichender Firmenname erkannt",
+      "companyMismatchDesc": "Im Motivationsschreiben steht noch „{found}“ statt des aktuellen Zielunternehmens „{target}“.",
+      "companyMismatchReplaceAction": "Durch {target} ersetzen",
+      "companyMismatchFixed": "Alle Vorkommen durch „{target}“ ersetzt"
+    },
+    "gakureki": {
+      "title": "Japanische Bildungsjahre automatisch aus Geburtsdatum berechnen",
+      "open": "Rechner öffnen",
+      "close": "Schließen",
+      "birthDateLabel": "Geburtsdatum (erkennt 1. Jan.–1. Apr. Hayaumare automatisch)",
+      "finalLevelLabel": "Höchster Bildungsabschluss",
+      "levels": {
+        "highschool": "Oberschule",
+        "vocational2": "Berufsfachschule (2 Jahre)",
+        "juniorCollege2": "Junior College (2 Jahre)",
+        "university4": "Universität (4 Jahre)",
+        "master2": "Masterstudium / Graduate School (2 Jahre)"
+      },
+      "roninLabel": "Wartejahre / Ronin-Jahre (0–5)",
+      "repeatLabel": "Wiederholungs- / Urlaubsjahre (0–5)",
+      "applyButton": "Bildungsverlauf übernehmen",
+      "invalidBirthDate": "Bitte geben Sie ein gültiges Geburtsdatum ein",
+      "applied": "{count} Ausbildungseinträge berechnet und eingefügt (Schulnamen anpassen)",
+      "overwriteConfirmMessage": "Dadurch werden Ihre bestehenden {count} Ausbildungseinträge ersetzt. Fortfahren?",
+      "overwriteConfirmAction": "Einträge ersetzen"
+    },
+    "educationLabels": {
+      "entryLabel": "Eintrittsbezeichnung (入学 / 編入)",
+      "entryPlaceholder": "入学 / 編入",
+      "exitLabel": "Abschlussbezeichnung (卒業 / 卒業見込み)",
+      "exitPlaceholder": "卒業 / 卒業見込み / 修了 / 在学中"
+    },
+    "experienceLabels": {
+      "heading": "Details für Rirekisho & Shokumukeirekisho",
+      "entryLabel": "Eintrittsbezeichnung (入社 / 入職)",
+      "entryPlaceholder": "入社 / 入職 / 採用",
+      "exitLabel": "Austrittsbezeichnung (退社 / 退職)",
+      "exitPlaceholder": "退社 / 退職 / 一身上の都合により退職",
+      "employmentType": "Beschäftigungsart",
+      "employmentTypePlaceholder": "Festanstellung / Vertrag / Freelance",
+      "employees": "Mitarbeiterzahl",
+      "employeesPlaceholder": "z. B. 180 Mitarbeitende",
+      "business": "Geschäftsfeld",
+      "businessPlaceholder": "z. B. B2B-SaaS-Plattform",
+      "capital": "Stammkapital / Börsennotierung (Optional)",
+      "capitalPlaceholder": "z. B. 100 Mio. JPY / TSE Prime",
+      "techStack": "Tools & Tech-Stack",
+      "techStackPlaceholder": "z. B. TypeScript / React / AWS / PostgreSQL"
+    },
+    "photoCrop": {
+      "title": "3:4-Bewerbungsfoto-Zuschnitt (40×30 mm · 100 % lokal)",
+      "subtitle": "Wird ausschließlich lokal im Browser verarbeitet; keine Uploads.",
+      "selectPhoto": "Foto auswählen",
+      "emptyHint": "Foto auswählen und Gesicht an der Hilfslinie ausrichten",
+      "zoom": "Zoom",
+      "offsetX": "Horizontal",
+      "offsetY": "Vertikal",
+      "brightness": "Helligkeit",
+      "bg": {
+        "original": "Original",
+        "white": "Weiß",
+        "lightblue": "Hellblau",
+        "gray": "Grau"
+      },
+      "showGuide": "Hilfslinie einblenden",
+      "hideGuide": "Hilfslinie ausblenden",
+      "reset": "Zurücksetzen",
+      "applyToResume": "3:4-Foto in Lebenslauf übernehmen",
+      "downloadSingle": "40×30 mm speichern",
+      "downloadLSize": "6er-Fotobogen (L-Format)",
+      "noPhotoError": "Bitte wählen Sie zuerst ein Foto aus",
+      "loadError": "Foto konnte nicht zum Bearbeiten geladen werden. Bitte wählen Sie eine lokale Bilddatei.",
+      "exportError": "Bildexport wegen Browser-Sicherheitsbeschränkungen nicht möglich. Bitte laden Sie eine lokale Datei hoch.",
+      "appliedToast": "3:4-Bewerbungsfoto (40×30 mm) übernommen",
+      "downloadedSingleToast": "40×30-mm-Bewerbungsfoto gespeichert",
+      "downloadedSheetToast": "L-Format 6er-Druckbogen gespeichert"
+    },
+    "aiMask": {
+      "label": "Name, Kontaktdaten und Firmennamen vor dem Senden an KI automatisch maskieren"
+    },
+    "selfCheck": {
+      "title": "Japanische Vorab-Prüfung vor dem Versand",
+      "checks": {
+        "jpRequiredBasics": {
+          "title": "Pflichtangaben zur Person",
+          "pass": "Name, Geburtsdatum, Telefon und E-Mail sind vollständig.",
+          "warn": "Einige persönliche Pflichtangaben fehlen.",
+          "fail": "Erforderliche Angaben fehlen (Name, Geburtsdatum, Telefon oder E-Mail)."
+        },
+        "jpCalendarConsistency": {
+          "title": "Einheitliches Datumsformat (Seireki vs. Wareki)",
+          "pass": "Alle Datumsangaben sind im Dokument einheitlich.",
+          "warn": "Bitte Datumsformat in allen Abschnitten prüfen.",
+          "fail": "Gemischte westliche (西暦) und japanische (和暦) Jahresangaben erkannt."
+        },
+        "jpNoAbbreviatedCompany": {
+          "title": "Vollständige Firmennamen (ohne (株)-Abkürzung)",
+          "pass": "Keine abgekürzten Firmenbezeichnungen gefunden.",
+          "warn": "Bitte formelle Schreibweise der Firmennamen prüfen.",
+          "fail": "Abgekürzte Schreibweise wie (株) erkannt – bitte 株式会社 ausschreiben."
+        },
+        "jpTargetCompanyMismatch": {
+          "title": "Prüfung auf verwechselte Zielunternehmen",
+          "pass": "Kein widersprüchlicher Firmenname in der Motivation gefunden.",
+          "warn": "Bitte den Namen des Zielunternehmens doppelt prüfen.",
+          "fail": "In Ihrer Motivation erscheint ein anderer Firmenname."
+        },
+        "jpMhlwCompliance": {
+          "title": "MHLW-Standard & faire Einstellungsrichtlinien",
+          "pass": "Entspricht dem aktuellen MHLW-Format ohne unzulässige Angaben.",
+          "warn": "Älteres JIS-Format aktiv (sofern nicht verlangt, MHLW nutzen).",
+          "fail": "Enthält ein nach MHLW-Richtlinien unerwünschtes Feld (z. B. Geburtsort)."
+        },
+        "jpMotivationFilled": {
+          "title": "Länge von Motivation / Self-PR",
+          "pass": "Motivation und Self-PR sind ausreichend ausführlich.",
+          "warn": "Motivation ist kurz – konkrete Beispiele und Zahlen ergänzen.",
+          "fail": "Motivation / Self-PR ist leer."
+        },
+        "jpNaturalWording": {
+          "title": "Prüfung auf Standardfloskeln / KI-Ton",
+          "pass": "Formulierungen wirken konkret und natürlich.",
+          "warn": "Mehrere allgemeine Floskeln enthalten – mit eigenen Zahlen personalisieren.",
+          "fail": "Hoher Anteil an Standardfloskeln erkannt."
+        }
+      }
+    },
+    "export": {
+      "a3SpreadTitle": "A3/B4-Doppelseiten-PDF (Convenience-Store-Druck)",
+      "a3SpreadDesc": "Ordnet 2 Seiten nebeneinander im Querformat für japanische Konbini-Kopierer an.",
+      "konbiniTitle": "In japanischen Convenience Stores für ¥10–20/Blatt drucken",
+      "konbiniStep1": "Laden Sie zuerst das kostenlose PDF auf Smartphone oder PC herunter.",
+      "konbiniStep2": "Laden Sie das PDF bei 7-Eleven Kantan Netprint (ohne Anmeldung) oder FamilyMart/Lawson Network Print hoch.",
+      "konbiniStep3": "Einseitig in Schwarz-Weiß auf Normalpapier für ¥10–20/Seite drucken (Farbe ¥50–80).",
+      "sofujoButton": "Anschreiben / Deckblatt drucken (送付状)",
+      "copyEmailButton": "Bewerbungs-E-Mail kopieren",
+      "emailCopied": "Betreff und Text der japanischen Bewerbungs-E-Mail kopiert",
+      "companyMismatchBlockedToast": "Der Text enthält noch „{found}“ statt „{target}“. Bitte prüfen oder zum Fortfahren erneut klicken."
+    },
+    "clearLocal": {
+      "title": "Alle Browser-Daten löschen (Geteilter PC / Internetcafé)",
+      "description": "Löscht unwiderruflich alle in diesem Browser gespeicherten Lebenslauf-Entwürfe, Tracker-Daten und Einstellungen.",
+      "button": "Alle lokalen Daten löschen",
+      "confirmButton": "Endgültig alles löschen",
+      "clearedToast": "Alle lokalen Lebenslauf-Daten in diesem Browser wurden gelöscht",
+      "errorToast": "Lokale Daten konnten nicht gelöscht werden"
+    }
+  },
+  "tailorTrack": {
+    "triggerButton": "Anpassen & Log",
+    "title": "Master-Lebenslauf & Lokales Bewerbungs-Log",
+    "description": "Einzelne Punkte pro Stelle ein-/ausblenden, nach Tags filtern, Stellenanzeigen lokal sichern und als CSV exportieren.",
+    "tabs": {
+      "tailor": "Master-Auswahl",
+      "tracker": "Bewerbungen & JD-Log"
+    },
+    "filterByTag": "Stationen & Projekte nach Tag filtern",
+    "allTags": "Alle zeigen",
+    "tagFiltered": "Sichtbare Einträge für Tag „{tag}“ gefiltert",
+    "tagFilterCleared": "Alle Stationen & Projekte wieder sichtbar",
+    "jdLabel": "Stellenanzeige einfügen (100 % lokal)",
+    "jdPlaceholder": "Stellenanzeige einfügen, um fehlende Begriffe live beim Auswählen zu sehen...",
+    "jdMatchSummary": "{matched}/{total} JD-Begriffe abgedeckt · Fehlend:",
+    "experienceBank": "Berufserfahrung-Bausteine",
+    "projectBank": "Projekt-Bausteine",
+    "untitledCompany": "Unbenannte Station",
+    "untitledRole": "Zielposition",
+    "shown": "Sichtbar",
+    "hidden": "Verborgen",
+    "saveSnapshotTitle": "Version & Stellenanzeige lokal sichern",
+    "companyPlaceholder": "Unternehmen",
+    "rolePlaceholder": "Position",
+    "urlPlaceholder": "Stellen-URL (optional)",
+    "saveSnapshotButton": "Lokal speichern",
+    "missingCompanyOrRole": "Bitte Unternehmen oder Position eingeben",
+    "applicationSaved": "Im lokalen Bewerbungs-Log gespeichert",
+    "trackerLocalHint": "100 % lokal im Browser gespeichert — auch nach Ablauf der Stellenanzeige abrufbar.",
+    "exportUnemploymentCsv": "Nachweis-Log exportieren (.csv)",
+    "noRecordsToExport": "Noch keine Bewerbungen erfasst",
+    "csvExported": "Bewerbungs-Log als CSV exportiert",
+    "emptyTracker": "Noch keine Einträge. Speichern Sie Bewerbungen hier oder beim PDF/DOCX-Export.",
+    "viewJd": "JD anzeigen",
+    "hideJd": "JD ausblenden",
+    "deleteRecord": "Eintrag löschen",
+    "status": {
+      "saved": "Gemerkt",
+      "applied": "Beworben",
+      "interview": "Gespräch",
+      "offer": "Angebot",
+      "rejected": "Abgesagt"
+    }
+  }
+}

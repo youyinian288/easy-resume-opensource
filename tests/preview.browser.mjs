@@ -428,7 +428,7 @@ test("list layout, page indicators and exported PDF agree", { timeout: 120_000 }
   });
 
   const templates = await page.evaluate(async () => {
-    const { DEFAULT_TEMPLATES } = await import("/src/features/resume-renderer/catalog.ts");
+    const { DEFAULT_TEMPLATES } = await import("/src/components/templates/registry.ts");
     return DEFAULT_TEMPLATES.map(t => t.id);
   });
   for (const template of templates) {

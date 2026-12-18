@@ -357,6 +357,19 @@ export function toAIConnection(profile: AIConnection): AIConnection {
   };
 }
 
+export function buildDeepSeekConnection(apiKey: string): AIConnection | null {
+  const trimmedKey = apiKey.trim();
+  if (!trimmedKey) return null;
+  const def = AI_PROVIDER_DEFINITIONS.deepseek;
+  return {
+    provider: "deepseek",
+    protocol: def.protocol,
+    apiKey: trimmedKey,
+    model: "deepseek-chat",
+    baseUrl: def.baseUrl.replace(/\/+$/, ""),
+  };
+}
+
 export const modelDisplayName = (model: AIModelProfile) =>
   model.name.trim() ||
   model.model ||

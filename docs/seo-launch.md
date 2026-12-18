@@ -1,11 +1,15 @@
 # Public SEO pages: launch and search-console submission
 
 The public site (`/{zh,en}`, `/templates`, `/features`, `/features/*`, `/guides/*`,
-`/student-resume`, `/developer-resume`, `/examples`, plus English-only
-`/en/resume-builder` and `/en/cv-maker`) is a set of 52 prerendered documents. They are static HTML at build
-time; no request-specific rendering happens on the Worker. This note covers what
-is generated, how the domain is configured, and the one-time steps needed to get
-the pages into Google, Bing and Baidu.
+`/student-resume`, `/developer-resume`, `/examples`, `/examples/*`, English-only
+`/en/resume-builder` and `/en/cv-maker`, plus high-ROI regional pages under `/zh-hant`, `/ja/*`,
+`/de/*`, and `/fr/*`) is a set of 101 prerendered documents across 15 templates (9
+general ATS + 6 Japan JIS / Germany DIN / France CV templates) and 10 bilingual role-specific resume example pages. They are static
+HTML at build time; no request-specific rendering happens on the Worker. Retired
+feature URLs (`/zh|en/features/markdown-to-resume`, `/zh|en/features/pdf-resume-import`)
+301-redirect to the updated feature pages via `_redirects` and `server.mjs`. This note
+covers what is generated, how the domain is configured, and the one-time steps needed
+to get the pages into Google, Bing and Baidu.
 
 ## What is generated
 
@@ -14,14 +18,15 @@ set. `vite.config.ts` expands it into the prerender list; `scripts/generate-seo-
 expands the same file into sitemap, robots, redirects, the web manifest and
 `llms.txt`. Adding a template, feature or guide means editing that JSON plus
 `src/config/seo-catalog.ts`; adding a scenario landing page means editing the JSON
-plus `src/config/seo-solutions.ts`. `enSolutions` are English-only keyword pages:
+plus `src/config/seo-solutions.ts`; adding a role-specific example page means editing the JSON
+plus `src/config/seo-examples.ts`. `enSolutions` are English-only keyword pages:
 they are prerendered for `/en` alone, declare `locales: ["en"]` in the entry, and
 get `hreflang`, sitemap alternates and `_redirects` entries without a `zh` twin.
 Never edit the generated files by hand.
 
 | Output | Source | Committed |
 | --- | --- | --- |
-| 52 prerendered pages (`dist/client/**/*.html`) | `vite build` prerender | no (build only) |
+| 101 prerendered pages (`dist/client/**/*.html`) | `vite build` prerender | no (build only) |
 | `public/sitemap.xml` | `scripts/generate-seo-files.mjs` | yes |
 | `public/robots.txt` | same | yes |
 | `public/_redirects` (Cloudflare) | same | yes |
@@ -47,7 +52,7 @@ pnpm test:seo
 
 Canonical URLs, `hreflang`, OG images, sitemap entries and share links all derive
 from `BRAND.siteUrl` in `src/config/brand.ts`, which defaults to
-`https://resume.zijingling.cn`. Override it at build time only for preview
+`https://cv.oncebench.com`. Override it at build time only for preview
 deployments:
 
 ```sh
@@ -101,10 +106,10 @@ slash, `301` from `.html` back to the pretty URL. The Node/Docker server
 Before submitting to any search engine, confirm from the public origin:
 
 ```sh
-curl -sI https://resume.zijingling.cn/sitemap.xml   # 200
-curl -sI https://resume.zijingling.cn/robots.txt    # 200
-curl -sI https://resume.zijingling.cn/llms.txt      # 200, text/plain
-curl -sI https://resume.zijingling.cn/zh            # 200, HTML
+curl -sI https://cv.oncebench.com/sitemap.xml   # 200
+curl -sI https://cv.oncebench.com/robots.txt    # 200
+curl -sI https://cv.oncebench.com/llms.txt      # 200, text/plain
+curl -sI https://cv.oncebench.com/zh            # 200, HTML
 ```
 
 Also confirm Cloudflare is not challenging crawlers: Bot Fight Mode and custom
@@ -114,10 +119,10 @@ WAF rules can block search-engine bots. Baidu's spider is the most affected.
 
 ### Google Search Console
 
-1. Add a **Domain** property for `zijingling.cn` (a domain property covers
-   `resume.zijingling.cn` and every other subdomain, both schemes).
+1. Add a **Domain** property for `oncebench.com` (a domain property covers
+   `cv.oncebench.com` and every other subdomain, both schemes).
 2. Add the TXT record it shows in Cloudflare DNS, then verify.
-3. Submit `https://resume.zijingling.cn/sitemap.xml`.
+3. Submit `https://cv.oncebench.com/sitemap.xml`.
 4. Do **not** use URL Inspection → Request indexing on `/`. That URL is a
    `302` that picks `/zh` or `/en` from `Accept-Language`/the `NEXT_LOCALE`
    cookie, so Google only records a redirect. Request indexing for `/zh` and
@@ -133,7 +138,7 @@ WAF rules can block search-engine bots. Baidu's spider is the most affected.
 
 ### Baidu Search Resource Platform
 
-1. Add the **subsite** `https://resume.zijingling.cn` (not the root domain).
+1. Add the **subsite** `https://cv.oncebench.com` (not the root domain).
 2. Verify via DNS or HTML file.
 3. Submit `sitemap.xml`.
 4. Run 抓取诊断 (crawl diagnostics) on the homepage.

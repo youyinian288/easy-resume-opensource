@@ -13,9 +13,17 @@ test("first online visit enables offline launch, editing, refresh and reopening"
   const page = await context.newPage();
   const pageErrors = [];
   page.on("pageerror", (error) => pageErrors.push(error.message));
+  const unnecessaryDownloads = [];
+  context.on("request", (request) => {
+    const { pathname } = new URL(request.url());
+    if (/^\/assets\/(?:pdf(?:\.worker\.min)?|seo-growth-pages)-.+\.m?js$/.test(pathname)) {
+      unnecessaryDownloads.push(pathname);
+    }
+  });
   await page.goto(`${origin}/zh`);
   await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated", undefined, { timeout: 60_000 });
 
+  assert.deepEqual(unnecessaryDownloads, []);
   await context.setOffline(true);
   const start = await page.goto(`${origin}/`);
   assert.ok(start?.fromServiceWorker());
@@ -50,4 +58,79 @@ test("first online visit enables offline launch, editing, refresh and reopening"
   await reopened.locator(experienceSelector).first().filter({ hasText: edit }).waitFor();
   assert.equal(await reopened.evaluate(() => fetch("/api/school-logos?q=test").then(() => true, () => false)), false);
   assert.deepEqual(pageErrors, []);
+});
+
+test("offline locale changes preserve the current language and stale preferences can still boot", { timeout: 90_000 }, async (t) => {
+  const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH });
+  t.after(() => browser.close());
+  const context = await browser.newContext({ locale: "zh-CN" });
+  context.setDefaultTimeout(12_000);
+  const page = await context.newPage();
+  const pageErrors = [];
+  page.on("pageerror", (error) => pageErrors.push(error.message));
+  const language = (locale) => page.locator(`input[name="language"][value="${locale}"]`);
+  const localeCookie = async () => (await context.cookies(origin))
+    .find(({ name }) => name === "NEXT_LOCALE")?.value;
+
+  await page.goto(`${origin}/zh`);
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated", undefined, { timeout: 60_000 });
+  await context.setOffline(true);
+  await page.goto(`${origin}/app/dashboard/settings`);
+  await page.locator("label").filter({ has: language("fr") }).click();
+  await page.getByText("语言包加载失败。请检查网络，刷新后重试。").waitFor();
+  assert.equal(await localeCookie(), "zh");
+
+  await page.reload();
+  await language("zh").and(page.locator(":checked")).waitFor({ state: "attached" });
+
+  // A previous version could persist this preference without caching the bundle.
+  await context.addCookies([{ name: "NEXT_LOCALE", value: "fr", url: origin }]);
+  await page.reload();
+  await language("en").and(page.locator(":checked")).waitFor({ state: "attached" });
+  assert.equal(await localeCookie(), "fr");
+
+  await context.setOffline(false);
+  await page.reload();
+  await language("fr").and(page.locator(":checked")).waitFor({ state: "attached" });
+  await page.waitForFunction(async () => {
+    const keys = await caches.keys();
+    for (const name of keys.filter((key) => key.endsWith("-assets"))) {
+      const cache = await caches.open(name);
+      if ((await cache.keys()).some(({ url }) => /\/assets\/fr-[\w-]+\.js$/.test(url))) {
+        return true;
+      }
+    }
+    return false;
+  });
+  await page.locator("label").filter({ has: language("zh") }).click();
+  await language("zh").and(page.locator(":checked")).waitFor({ state: "attached" });
+  await page.locator("label").filter({ has: language("fr") }).click();
+  await language("fr").and(page.locator(":checked")).waitFor({ state: "attached" });
+  assert.equal(await localeCookie(), "fr");
+  await context.setOffline(true);
+  await page.reload();
+  await language("fr").and(page.locator(":checked")).waitFor({ state: "attached" });
+  assert.deepEqual(pageErrors, []);
+});
+
+test("ATS preview loads the PDF parser only after file selection", async (t) => {
+  const browser = await chromium.launch({ executablePath: process.env.CHROME_PATH });
+  t.after(() => browser.close());
+  const page = await browser.newPage({ locale: "en-US" });
+  page.setDefaultTimeout(12_000);
+  const errors = [];
+  const parserRequests = [];
+  page.on("pageerror", (error) => errors.push(error.message));
+  page.on("request", (request) => {
+    const { pathname } = new URL(request.url());
+    if (/^\/assets\/pdf-.+\.js$/.test(pathname)) parserRequests.push(pathname);
+  });
+  await page.goto(`${origin}/en/ats-parser-preview`);
+  await page.waitForFunction(() => navigator.serviceWorker.controller?.state === "activated",
+    undefined, { timeout: 60_000 });
+  assert.deepEqual(parserRequests, []);
+  await page.locator('input[type="file"]').setInputFiles("public/examples/sample-resume.pdf");
+  await page.locator(".seo-tool-stat-grid").waitFor();
+  assert.equal(parserRequests.length, 1);
+  assert.deepEqual(errors, []);
 });

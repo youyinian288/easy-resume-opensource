@@ -6,39 +6,75 @@ import {
   buildSeoHead,
   resolveSeoLocale,
 } from "@/config/seo";
-import { getTemplateSeo } from "@/config/seo-catalog";
-import { TemplateDetailView } from "@/features/landing/SeoPages";
+import {
+  getPublishedLocalesForSuffix,
+  isSuffixPublishedInLocale,
+  resolvePublicLink,
+} from "@/config/seo-route-map";
+import {
+  ensureSeoCatalog,
+  getCachedSeoCatalog,
+} from "@/config/seo-loaders";
+import { TemplateDetailView } from "@/components/home/SeoPages";
+import type { PublicLocale } from "@/i18n/config";
+
+const HOME_LABEL: Record<PublicLocale, string> = {
+  zh: "首页",
+  "zh-hant": "首頁",
+  en: "Home",
+  ja: "ホーム",
+  de: "Startseite",
+  fr: "Accueil",
+};
+
+const TEMPLATES_LABEL: Record<PublicLocale, string> = {
+  zh: "简历模板",
+  "zh-hant": "履歷範本",
+  en: "Resume Templates",
+  ja: "テンプレート",
+  de: "Vorlagen",
+  fr: "Modèles",
+};
 
 export const Route = createFileRoute("/$locale/templates/$slug")({
-  loader: ({ params }) => {
-    if (!getTemplateSeo(params.slug)) {
+  loader: async ({ params }) => {
+    const { getTemplateSeo } = await ensureSeoCatalog();
+    const entry = getTemplateSeo(params.slug);
+    const suffix = `/templates/${params.slug}`;
+    if (
+      !entry ||
+      !isSuffixPublishedInLocale(suffix, params.locale) ||
+      !entry.locales[params.locale as PublicLocale]
+    ) {
       throw notFound();
     }
   },
   notFoundComponent: RootNotFound,
   head: ({ params }) => {
     const locale = resolveSeoLocale(params.locale);
-    const entry = getTemplateSeo(params.slug);
-    if (!entry) return { meta: [] };
+    const entry = getCachedSeoCatalog()?.getTemplateSeo(params.slug);
+    const data = entry?.locales[locale];
+    if (!entry || !data) return { meta: [] };
 
-    const data = entry.locales[locale];
-    const isEn = locale === "en";
+    const suffix = `/templates/${entry.id}`;
+    const snapshotLocale = locale === "zh" || locale === "zh-hant" ? "zh" : "en";
 
     return buildSeoHead({
       locale,
-      pathSuffix: `/templates/${entry.id}`,
+      pathSuffix: suffix,
+      alternateLocales: getPublishedLocalesForSuffix(suffix),
       title: data.seoTitle,
       description: data.seoDescription,
       keywords: data.keywords,
-      imagePath: `/landing/${locale}-${entry.id}.webp`,
+      imagePath: `/landing/${snapshotLocale}-${entry.id}.webp`,
       jsonLd: [
         buildBreadcrumbJsonLd([
-          { name: isEn ? "Home" : "首页", path: `/${locale}` },
+          { name: HOME_LABEL[locale], path: `/${locale}` },
           {
-            name: isEn ? "Resume Templates" : "简历模板",
-            path: `/${locale}/templates`,
+            name: TEMPLATES_LABEL[locale],
+            path: resolvePublicLink(locale, "/templates"),
           },
-          { name: data.name, path: `/${locale}/templates/${entry.id}` },
+          { name: data.name, path: `/${locale}${suffix}` },
         ]),
         buildFaqJsonLd(data.faq),
       ],
@@ -49,9 +85,10 @@ export const Route = createFileRoute("/$locale/templates/$slug")({
 
 function TemplateDetailRoute() {
   const { locale, slug } = Route.useParams();
-  const entry = getTemplateSeo(slug);
-  if (!entry) {
+  const resolvedLocale = resolveSeoLocale(locale);
+  const entry = getCachedSeoCatalog()?.getTemplateSeo(slug);
+  if (!entry || !entry.locales[resolvedLocale]) {
     return <RootNotFound />;
   }
-  return <TemplateDetailView locale={resolveSeoLocale(locale)} entry={entry} />;
+  return <TemplateDetailView locale={resolvedLocale} entry={entry} />;
 }

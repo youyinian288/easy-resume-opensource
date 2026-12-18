@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "easy-resume": {
+      "type": "http",
+      "url": "https://cv.oncebench.com/mcp"
+    }
+  }
+}

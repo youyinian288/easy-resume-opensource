@@ -2,7 +2,7 @@ import assert from "node:assert/strict";
 import test from "node:test";
 import { getPublicationAuthors, getPublicationLink, hasPublicationContent } from "../src/lib/publication";
 import { validateResume } from "../src/lib/resume-import-schema";
-import { createResumeFromAIResult } from "../src/domain/resume/importBuilder";
+import { createResumeFromAIResult } from "../src/app/app/dashboard/resumes/utils";
 import { generateResumeMarkdown } from "../src/utils/markdown";
 import { initialResumeStateEn } from "../src/config/initialResumeData";
 import type { Publication, ResumeData } from "../src/types/resume";

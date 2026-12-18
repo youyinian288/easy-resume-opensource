@@ -1,0 +1,2694 @@
+{
+  "common": {
+    "title": "EasyResume - 履歴書作成",
+    "subtitle": "登録不要・営業電話なしの無料履歴書・職務経歴書作成ツール",
+    "description": "登録不要・完全無料の履歴書・職務経歴書作成ツール。厚生労働省様式例・外資系ATS対応。個人情報はブラウザ内のみに保存され、営業電話や自動課金は一切ありません。",
+    "dashboard": "ダッシュボード",
+    "edit": "編集",
+    "delete": "削除",
+    "newResume": "新規作成",
+    "copy": "複製",
+    "cancel": "キャンセル",
+    "confirm": "確定",
+    "deleteSuccess": "削除しました",
+    "deleteModuleConfirm": "このセクションを削除してもよろしいですか？元に戻すことはできません。",
+    "configured": "設定済み",
+    "notConfigured": "未設定",
+    "toggleSidebar": "サイドバーを切り替え"
+  },
+  "home": {
+    "seo": {
+      "title": "EasyResume - 登録不要・営業電話なし無料履歴書＆職務経歴書PDF作成",
+      "description": "登録不要・完全無料の履歴書・職務経歴書作成ツール。厚生労働省様式例・外資系ATSを含む全17種に対応。個人情報はブラウザ内のみに保存され、営業電話や自動課金は一切ありません。"
+    },
+    "paperStudio": {
+      "title": "登録不要・営業電話なし。\nスマホでもPCでも、そのまま履歴書PDFに。",
+      "intro": "EasyResume は登録不要・完全無料で使える履歴書・職務経歴書作成ツールです。厚生労働省履歴書様式例（性別任意・和暦・西暦の自動統一）や外資系ATSを含む全17種に対応。個人情報はブラウザ内のみに保存され、営業電話や自動課金は一切ありません。",
+      "sampleLabel": "インタラクティブ履歴書サンプル",
+      "import": "履歴書 JSON を読み込む",
+      "create": "新しく作成",
+      "name": "佐藤 健太",
+      "role": "iOS エンジニア · 東京",
+      "experience": "職務経歴",
+      "position": "シニア iOS エンジニア / 株式会社ミライテック",
+      "sample": "SwiftUI と StoreKit 2 を用いた決済フローを刷新し、課金完了率を 14% 向上させました。",
+      "edit": "サンプル経歴を編集",
+      "skills": "スキル・資格",
+      "skillList": "Swift · SwiftUI · TypeScript · React",
+      "trustBar": "登録不要 · 営業電話なし · サーバー保存なし · 自動更新なし",
+      "mockupAlt": "EasyResume 履歴書作成ツール画面プレビュー",
+      "tryHint": "下の文章をクリックして、そのまま編集を試せます"
+    },
+    "features": {
+      "title": "EasyResume が選ばれる理由",
+      "subtitle": "厚生労働省様式例の履歴書から職務経歴書・英文ATSまで。個人情報をサーバーに送らず、スマホでもPCでもそのままPDF出力できます。",
+      "ai": {
+        "badge": "厚生労働省様式例 & AI添削",
+        "title": "最新ルール準拠の履歴書と、個人情報マスク対応 AI 添削",
+        "description": "入力した職務経歴や自己PRを、AIが自然なビジネス日本語・定量表現へ添削（氏名や社名は送信前に自動マスク可能）。厚生労働省様式例・職務経歴書3大形式・外資系ATSもワンクリックで切替できます。",
+        "item1": "プライバシー保護AI添削",
+        "item1_description": "氏名や企業名を送信前に自動マスク。差分を見ながら採用する提案だけを選べます",
+        "item2": "厚生労働省様式例・多国規格対応",
+        "item2_description": "性別任意・40×30mm証明写真・和暦西暦一括統一・学歴自動計算・旧JIS互換切替まで網羅",
+        "eyebrow": "執筆"
+      },
+      "storage": {
+        "badge": "プライバシーと連携",
+        "title": "サーバー保存なし・営業電話なし。必要なときだけ同期",
+        "description": "個人情報はサーバーに送信せず、お使いの端末（ブラウザ内）だけに自動保存。複数端末で使いたい場合のみ、JSON連携や暗号化クラウド同期（任意）を利用できます。",
+        "item1": "完全ローカル保存・営業電話ゼロ",
+        "item1_description": "エージェント連携やスカウト強制登録は一切なし。共有PCでもワンクリックで全データ削除可能",
+        "item2": "Web応募・コンビニ印刷に即対応",
+        "item2_description": "A4単票2枚・A3見開き1枚・Word(.docx)・送付状・JSON出力に対応（コンビニで1枚20円〜印刷可）",
+        "eyebrow": "保存"
+      },
+      "preview": {
+        "badge": "リアルタイムプレビュー",
+        "description": "編集しながらリアルタイムで仕上がりを確認できます。多彩なプロ仕様テンプレートで美しく整った履歴書を作成し、すぐに PDF 出力できます。",
+        "item1": "編集結果を即座にプレビュー表示",
+        "item2": "多彩なエクスポート形式に対応",
+        "title": "見たまま編集できる快適体験"
+      }
+    },
+    "cta": {
+      "title": "納得できる履歴書で、次のキャリアへ",
+      "description": "会員登録なし・営業電話なしで今すぐ開始。厚生労働省様式例の履歴書や職務経歴書をそのままPDFにまとめましょう。",
+      "button": "無料で履歴書をつくる（登録不要）"
+    },
+    "pricing": {
+      "title": "料金プラン：作成・PDF保存はずっと¥0。有料機能も安心の「買い切り」",
+      "subtitle": "履歴書・職務経歴書の作成、17種類のテンプレート、A4/A3 PDF・Word(.docx)・送付状出力は登録不要でずっと無料。有料プランも自動更新・サブスクリプション一切なしの買い切りです。",
+      "plans": [
+        {
+          "name": "無料版（登録不要）",
+          "price": "¥0",
+          "priceNote": "ずっと無料",
+          "description": "厚生労働省様式例の履歴書・職務経歴書作成からPDF/Word出力・コンビニ印刷まで完全無料。",
+          "features": [
+            "厚生労働省様式例・職務経歴書3大形式・外資系ATSを含む全17種",
+            "A4単票・A3見開きPDF・Word(.docx)・送付状・JSON出力（回数無制限）",
+            "学歴自動計算・和暦西暦統一・郵便番号補完・3:4証明写真トリミング",
+            "完全ローカル保存・営業電話なし・登録不要"
+          ],
+          "note": "会員登録なし"
+        },
+        {
+          "name": "Pro 買い切りプラン（自動更新なし）",
+          "price": "買い切り",
+          "priceNote": "自動更新・サブスク一切なし",
+          "description": "一度の買い切りでずっと有効。海外サイトのような高額自動課金や解約トラブルはありません。",
+          "features": [
+            "Web・iOS間の暗号化クラウド履歴書同期（任意利用）",
+            "氏名・社名自動マスク対応のAI添削・日英翻訳クレジット 20 回分付き",
+            "iOSアプリの音声入力・証明書スキャン・応募管理を利用可能",
+            "1回払いの買い切り（自動更新なし・20回使用後も同期機能は継続利用可能）"
+          ],
+          "note": "Sign in with Apple 連携"
+        }
+      ],
+      "cta": "無料で履歴書をつくる（登録不要）",
+      "footnote": "基本的な履歴書・職務経歴書の作成とPDF/Word保存はずっと無料です。自動更新されるサブスクリプション課金は一切ありません。"
+    },
+    "faq": {
+      "title": "よくある質問",
+      "items": [
+        {
+          "question": "本当に登録不要・無料で使えて、営業電話はかかってきませんか？",
+          "answer": "はい。個人情報はブラウザ内（localStorage）だけに保存され、サーバーへ送信されません。人材紹介会社への情報提供やスカウト自動登録は一切ないため、営業電話がかかってくることはありません。"
+        },
+        {
+          "question": "海外サイトのように後から高額な自動課金（サブスク）が請求されませんか？",
+          "answer": "一切ありません。履歴書・職務経歴書の作成からA4/A3 PDF・Word(.docx)出力まですべて無料です。任意のProプランも「自動更新なし」の買い切り型のみで、クレジットカード登録を強制することはありません。"
+        },
+        {
+          "question": "最新の厚生労働省履歴書様式例に対応していますか？（旧JIS規格との違い）",
+          "answer": "はい。2020年7月のJIS規格様式例廃止を受け、2021年4月公表の「厚生労働省履歴書様式例」（性別欄任意記載・通勤時間や扶養家族欄の削除）を標準採用しています。企業から指定がある場合のみ旧JIS互換や新卒・バイト・在日外国人向けへ切り替えられます。"
+        },
+        {
+          "question": "スマホで作った履歴書をコンビニで安く印刷できますか？",
+          "answer": "はい。無料のPDF（A4単票2枚またはA3見開き1枚）を保存し、セブン-イレブンの「かんたんnetprint」やファミマ・ローソンの「ネットワークプリント」を使えば、1枚10〜20円（カラー50〜80円）で印刷できます。"
+        },
+        {
+          "question": "AI添削を使うと個人情報や現職の社名が外部に漏れませんか？",
+          "answer": "AI添削ダイアログでは「送信前自動マスク」が標準でオンになっており、氏名・連絡先・企業名を伏せ字に置き換えてから文章表現のみを添削します。採用前の履歴書データ全体が送信されることはありません。"
+        }
+      ]
+    },
+    "redesign": {
+      "start": "無料で履歴書をつくる",
+      "nav": {
+        "features": "機能",
+        "templates": "テンプレート",
+        "pricing": "料金",
+        "label": "メインナビゲーション",
+        "home": "EasyResume ホーム",
+        "language": "言語切替",
+        "theme": "テーマ切替",
+        "menu": "メニューを開く",
+        "close": "メニューを閉じる",
+        "skip": "本文へ移動",
+        "contact": "お問い合わせ",
+        "xiaohongshuAlt": "連絡先 QR コード",
+        "guides": "ガイド",
+        "jpRirekisho": "厚労省 履歴書",
+        "jpShokumukeirekisho": "職務経歴書",
+        "jpGuide": "書き方ガイド",
+        "deLebenslauf": "Lebenslauf",
+        "deAnschreiben": "Anschreiben",
+        "dePacket": "応募書類一式",
+        "frCv": "フランス語 CV",
+        "frLettre": "送付状",
+        "frPacket": "一式 PDF"
+      },
+      "hero": {
+        "editorAlt": "EasyResume 履歴書エディタとリアルタイム A4 プレビュー画面",
+        "free": "登録不要・営業電話なし",
+        "ai": "個人情報マスク対応 AI 添削",
+        "local": "サーバー保存なし（ローカル完結）"
+      },
+      "templates": {
+        "title": "目的に合わせた、確かなレイアウト",
+        "description": "厚生労働省様式例の履歴書・職務経歴書（逆編年体/編年体/キャリア式）から、在日外国人向け・外資系ATSまでワンクリックで切り替えられます。",
+        "browse": "テンプレート一覧",
+        "all": "全17テンプレートを見る",
+        "samplePdf": "サンプル PDF を見る",
+        "choose": "テンプレートを選択",
+        "classic": "クラシック",
+        "minimalist": "ミニマル",
+        "editorial": "エディトリアル",
+        "swiss": "スイス",
+        "jp-rirekisho": "履歴書（厚労省様式例）",
+        "jp-shokumukeirekisho": "職務経歴書",
+        "de-lebenslauf": "ドイツ Lebenslauf",
+        "de-anschreiben": "ドイツ Anschreiben",
+        "fr-cv": "フランス CV",
+        "fr-lettre-motivation": "志望動機書",
+        "preview": "{name} テンプレートを拡大表示",
+        "alt": "{name} テンプレートのサンプル",
+        "previewDescription": "テンプレートのプレビューです。エディタでそのまま編集を開始できます。",
+        "use": "このテンプレートを使う",
+        "details": "詳細を見る"
+      },
+      "footer": {
+        "note": "登録不要・営業電話なし・サーバー保存なしの履歴書・職務経歴書作成ツール。",
+        "source": "ソースコード"
+      },
+      "illustrations": {
+        "experience": "職務経歴",
+        "draft": "下書き",
+        "before": "iOS アプリの開発と課金画面の改善を担当しました。",
+        "polished": "より伝わる表現へ",
+        "after": "SwiftUI と StoreKit 2 を用いた決済導線を刷新し、課金完了率を 14% 改善。",
+        "clear": "要点を明確に",
+        "concise": "簡潔な表現",
+        "yourVoice": "自分の言葉のまま",
+        "review": "採用する提案は自分で選択",
+        "complianceHeading": "地域規格と一括 PDF 出力",
+        "complianceTag": "ワンクリック切替",
+        "complianceLine1": "厚労省様式例 · 性別任意・40×30mm写真・和暦西暦統一",
+        "complianceLine2": "US-ATS · 写真・生年月日を非表示に自動調整",
+        "complianceLine3": "Web応募＆コンビニ印刷 · A4単票・A3見開き・Word(.docx)対応",
+        "complianceBadge": "17種テンプレート · 世界基準対応",
+        "yourResume": "あなたの履歴書",
+        "apply": "応募書類向け",
+        "backup": "Web / iOS 連携",
+        "share": "画像共有",
+        "alsoMarkdown": "Markdown・印刷にも対応",
+        "yourDevice": "お使いの端末に安全保存",
+        "localTitle": "ローカル保存 · Apple 同期対応",
+        "localCaption": "いつでも編集・バックアップ可能"
+      }
+    },
+    "changelog": "更新履歴",
+    "footer": {
+      "copyright": "© 2025 EasyResume. 無断複写・転載を禁じます。"
+    },
+    "header": {
+      "about": "概要",
+      "dashboard": "ワークスペース",
+      "features": "機能",
+      "login": "ログイン",
+      "pricing": "料金",
+      "register": "登録",
+      "startButton": "今すぐ始める",
+      "title": "EasyResume - 履歴書作成"
+    },
+    "hero": {
+      "badge": "スマート履歴書作成",
+      "cta": "今すぐ始める",
+      "secondary": "テンプレートを見る",
+      "splashTagline": "新しい一歩に、確かな幸運を",
+      "splashTitle": "EasyResume - 履歴書作成",
+      "subtitle": "登録不要・営業電話なし。厚生労働省履歴書様式例・職務経歴書・外資系ATS対応の履歴書をブラウザだけで安全に作成できます。",
+      "title": "履歴書作成をもっとシンプルに、スマートに"
+    },
+    "news": {
+      "content": "厚生労働省履歴書様式例（性別任意・和暦西暦切替・学歴自動計算）＆A3見開きコンビニ印刷対応を公開",
+      "label": "新着"
+    },
+    "craft": {
+      "pillars": {
+        "titlePrefix": "EasyResume は単なる雛形ではなく、",
+        "titleEmphasis": "あなたの",
+        "titleSuffix": "応募ワークスペース。",
+        "items": [
+          {
+            "label": "17種テンプレート"
+          },
+          {
+            "label": "ATS 解析確認"
+          },
+          {
+            "label": "マスク対応 AI"
+          },
+          {
+            "label": "多国規格対応"
+          },
+          {
+            "label": "透かしなし PDF"
+          }
+        ]
+      },
+      "write": {
+        "cta": "無料で作成を始める",
+        "subfeatures": [
+          "17種の専門レイアウト",
+          "ATS キーワード照合",
+          "マスク対応 AI 添削",
+          "一式 PDF 出力"
+        ]
+      },
+      "imagine": {
+        "cta": "ローカル保存と連携を見る",
+        "formatsTitle": "端末内で多彩に出力",
+        "formats": [
+          "ベクター PDF",
+          "Word (.docx)",
+          "応募書類一式",
+          "長尺 PNG",
+          "JSON 連携",
+          "Markdown"
+        ],
+        "devicesTitle": "Web + iOS シームレス連携",
+        "devicesSubtitle": "登録不要の JSON 交換、または Apple ID で暗号化同期"
+      },
+      "plan": {
+        "eyebrow": "DIAGNOSTICS",
+        "title": "応募前のチェックを、ひとつの画面で迷いなく",
+        "description": "ATS の読み取り順確認、求人票キーワードの一致度、差分比較、企業別の派生バージョン管理をすべてブラウザ内で完結できます。",
+        "cta": "ワークベンチを開く",
+        "cards": [
+          {
+            "title": "ATS 読み取り解析",
+            "tag": "テキスト順",
+            "line1": "1 · 基本情報・志望動機",
+            "line2": "2 · 職務経歴（逆編年）"
+          },
+          {
+            "title": "求人キーワード照合",
+            "tag": "ローカル解析",
+            "line1": "一致: Swift · TypeScript",
+            "line2": "追記候補: 定量的な改善率"
+          },
+          {
+            "title": "バージョン差分比較",
+            "tag": "差分確認",
+            "line1": "− アプリの決済画面を改善",
+            "line2": "+ 決済導線を刷新し完了率 +14%"
+          },
+          {
+            "title": "応募先別バリエーション",
+            "tag": "複数管理",
+            "line1": "iOS リード · 東京テック",
+            "line2": "外資系 · 英文 ATS 版"
+          }
+        ]
+      },
+      "organize": {
+        "eyebrow": "STRUCTURE",
+        "title": "応募先の地域規格に自動で合わせる構造",
+        "subtitle": "ひとつの経歴データから、日本の厚労省様式例・外資系 ATS・欧州フォーマットへ瞬時に切り替えられます。",
+        "cards": [
+          {
+            "title": "外資系 & 米国 ATS",
+            "description": "単一カラムの読み取り順で写真・生年月日を自動で非表示",
+            "badge1": "Classic 単一カラム",
+            "badge2": "Jake's LaTeX スタイル",
+            "badge3": "テキスト欠損ゼロ出力"
+          },
+          {
+            "title": "日本 JIS / 独 / 仏規格",
+            "description": "厚労省様式例の履歴書・職務経歴書や DIN/CV にネイティブ対応",
+            "badge1": "厚労省 履歴書 & 職務経歴書",
+            "badge2": "A4 単票 / A3 見開き印刷",
+            "badge3": "送付状＋履歴書一式 PDF"
+          },
+          {
+            "title": "ローカル完結 & 同期",
+            "description": "ブラウザ内に安全保存し、フォルダ控えや iOS 連携に対応",
+            "badge1": "登録不要・営業電話ゼロ",
+            "badge2": "ローカルフォルダ自動保存",
+            "badge3": "Web / iOS JSON 相互読込"
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "name": "健太",
+          "initials": "健",
+          "role": "iOS エンジニア · 東京",
+          "text": "「登録画面も営業電話もなく、開いてすぐ履歴書を整えて透かしなしの A4/A3 PDF で保存できました。」"
+        },
+        {
+          "name": "Maya",
+          "initials": "M",
+          "role": "プロダクトマネージャー · 大阪",
+          "text": "「日系の履歴書・職務経歴書と外資向けの英文 ATS を同じデータから切り替えられるので、転職活動の準備が格段に速くなりました。」"
+        }
+      ],
+      "customization": {
+        "eyebrow": "TEMPLATES"
+      },
+      "pricing": {
+        "eyebrow": "PRICING",
+        "proBadge": "PRO",
+        "freeCta": "無料で作成を始める",
+        "proCta": "Pro ツールを見る"
+      },
+      "cta": {
+        "webButton": "Web 版で今すぐ始める",
+        "iosButton": "App Store でダウンロード"
+      }
+    }
+  },
+  "dashboard": {
+    "sidebar": {
+      "appName": "EasyResume - 履歴書",
+      "resumes": "マイ履歴書",
+      "settings": "設定",
+      "templates": "テンプレート",
+      "pro": "Pro ツール",
+      "ai": "AI 設定",
+      "proSynced": "Pro 同期済み",
+      "freeAccount": "無料アカウント",
+      "appleSyncCta": "Apple でサインイン",
+      "creditsRemaining": "AI 添削残り {remaining}/{total} 回",
+      "appleSyncHint": "iOS Pro・AI回数・クラウド履歴書を同期"
+    },
+    "resumes": {
+      "created": "作成日時",
+      "synced": "同期済みファイル",
+      "view": "表示",
+      "myResume": "マイ履歴書",
+      "create": "履歴書を作成",
+      "newResume": "新しい履歴書",
+      "newResumeDescription": "新しい履歴書・職務経歴書を作成して編集を始めましょう。",
+      "import": "インポート",
+      "untitled": "無題の履歴書",
+      "importSuccess": "履歴書をインポートしました",
+      "importError": "インポートに失敗しました。ファイル形式をご確認ください",
+      "importErrors": {
+        "invalidJson": "有効な JSON ファイルではありません。確認してやり直してください。",
+        "unrecognizedResume": "認識できない履歴書 JSON 形式です（Web 版と iOS アプリの JSON に対応しています）。",
+        "emptyResume": "この JSON にはインポート可能なデータがありません。"
+      },
+      "importDialog": {
+        "title": "履歴書をインポート",
+        "jsonTitle": "JSON をインポート",
+        "jsonDescription": "エクスポート済みの履歴書設定ファイル (.json) を読み込みます",
+        "jsonDialogDescription": "Web 版または EasyResume iOS アプリから書き出した JSON を読み込んで編集を続けられます。",
+        "iosCompatHint": "クロスプラットフォーム対応：Web JSON と iOS ネイティブ JSON の両方に対応しています。",
+        "markdownTitle": "Markdown（.md）をインポート",
+        "markdownDescription": "構造化されたMarkdown経歴書を直接編集可能にします。",
+        "pdfTitle": "PDF履歴書をインポート（Canva / 既存PDF）",
+        "pdfDescription": "ローカルでテキスト抽出し、項目確認ウィザード後にクリーンなATS形式へ再構築します。",
+        "confirmImport": "確認して履歴書を作成",
+        "cancelImport": "キャンセル",
+        "additionalInformation": "補足情報",
+        "aiSectionTitle": "AI 抽出",
+        "backToMarkdown": "ドキュメントに戻る",
+        "cancelParsing": "解析をキャンセル",
+        "configRequired": "AI 設定で PDF 対応モデルを追加し、PDF インポートに割り当ててください。",
+        "configure": "モデルを設定",
+        "description": "インポート方法を選択してください。作成前に AI が抽出した内容を確認できます。",
+        "education": "学歴",
+        "errors": {
+          "authenticationFailed": "API キーがこのエンドポイントに拒否されました。中継サービスの場合は互換 URL を確認してください。",
+          "configRequired": "先にインポート用の AI モデルを設定して選択してください。",
+          "emptyMarkdown": "先にファイルをアップロードするか Markdown テキストを貼り付けてください。",
+          "emptyOutput": "有効な履歴書情報を抽出できませんでした。ファイルを確認するか別のモデルをお試しください。",
+          "fileTooLarge": "PDF が 20 MB を超えています。圧縮して再度お試しください。",
+          "invalidEndpoint": "Base URL にはクエリや認証情報を含まない HTTP(S) URL を指定してください。",
+          "invalidImages": "ページ画像が無効です。PDF を再度選択してください。",
+          "invalidMarkdown": "Markdown を読み込めません。UTF-8 の .md / .markdown ファイルを選択してください。",
+          "invalidOutput": "モデルが無効な履歴書構造を返しました。再試行するか別のモデルをお試しください。",
+          "invalidPdf": "PDF を読み込めません。破損または暗号化されていないか確認してください。",
+          "invalidProvider": "プロバイダと API プロトコルが一致しません。モデル設定を確認してください。",
+          "invalidRequest": "無効なインポートリクエストです。ページを更新して再試行してください。",
+          "markdownTooLarge": "Markdown が 128 KB または 30,000 文字を超えています。短くして再度お試しください。",
+          "modelAccessDenied": "API キーは有効ですが、このプロジェクトでは選択したモデルにアクセスできません。",
+          "modelOrEndpointError": "モデルまたはエンドポイントがリクエストを拒否しました。モデル ID・Base URL・プロトコル・画像入力対応を確認してください。",
+          "networkError": "モデルサービスに接続できません。ネットワーク・プロキシ・Base URL を確認してください。",
+          "rateLimited": "プロバイダのレート制限または利用上限に達しました。しばらくしてから再試行してください。",
+          "refused": "モデルがこの内容の処理を拒否しました。ファイルを確認するか別のモデルをお試しください。",
+          "requestTooLarge": "ページ画像がリクエストサイズ上限を超えています。PDF を分割して再度お試しください。",
+          "timeout": "抽出がタイムアウトしました。文章を短くするか高速なモデルをお試しください。",
+          "tooManyPages": "PDF が 10 ページを超えています。分割してからインポートしてください（ページは取り込まれていません）。",
+          "truncatedOutput": "モデルの出力が途中で途切れました。文書を短くして再試行してください（履歴書は作成されていません）。",
+          "upstreamError": "モデルサービスが一時的に利用できません。後ほどお試しください。",
+          "visionTestFailed": "テスト画像を正しく読み取れませんでした。モデルとエンドポイントの画像入力対応を確認してください。"
+        },
+        "experience": "職歴",
+        "importFailed": "ファイルの読み込みに失敗しました。形式を確認してもう一度お試しください。",
+        "scannedPdfError": "この PDF は画像スキャンまたはテキスト層がほとんど含まれていないため自動解析できません。OCR でテキスト化するか、テキスト版 PDF・Markdown・JSON でインポートしてください。",
+        "importing": "インポートしています…",
+        "markdownDefaultTitle": "Markdown から取り込んだ履歴書",
+        "markdownImageNote": "テキストのみ対象です。文書内の画像はダウンロード・認識されません。",
+        "markdownInstructions": "文書全体をアップロードまたは貼り付けると、AI が各項目に割り当てます。新規作成前に内容を確認できます。",
+        "markdownLimit": "UTF-8 の .md / .markdown ファイル（最大 128 KB / 30,000 文字）。",
+        "markdownParse": "インポート",
+        "markdownParsing": "AI が履歴書を読み取っています。完了後に結果を確認できます…",
+        "markdownPlaceholder": "# 氏名\n\n## 職務経歴\n企業名、役職、期間、実績…\n\nまたは既存の Markdown 履歴書をここに貼り付けてください。",
+        "markdownPreviewDescription": "以下の抽出内容を確認してください。確定するとデフォルトテンプレートで新規履歴書が作成されます。画像や元の Markdown 書式は保持されません。",
+        "markdownSuccess": "Markdown 履歴書を取り込みました",
+        "markdownTextLabel": "Markdown ドキュメント",
+        "markdownUpload": "Markdown ファイルを選択",
+        "missingName": "氏名が認識されませんでした。作成後にエディタで確認してください。",
+        "modelLabel": "使用モデル: {model}",
+        "modelNotConfigured": "モデル未設定",
+        "pdfError": "PDF インポートに失敗しました。ファイルと PDF モデル設定を確認してください。",
+        "pdfSuccess": "PDF を取り込みました",
+        "previewDescription": "デフォルトテンプレートで作成されます。作成後にエディタで詳細を編集できます。元のレイアウトや写真は保持されません。",
+        "previewTitle": "抽出された履歴書の確認",
+        "projects": "プロジェクト",
+        "publications": "論文・発表",
+        "selfEvaluation": "自己PR",
+        "skills": "スキル",
+        "multiFormatDesc": "既存のPDF（Canva含む）、Word（.docx）、Markdown、JSON、ZIPバックアップをブラウザ内で安全にローカル読込できます。",
+        "docxTitle": "Wordファイル（.docx）をインポート",
+        "docxDescription": ".docxの段落をローカル解析して安全に取り込みます。",
+        "zipTitle": "ZIPバックアップ復元",
+        "zipShortDesc": "全書類を一括復元",
+        "zipEmptyError": "ZIP内に有効な履歴書JSONが見つかりませんでした。",
+        "zipRestoreSuccess": "ZIPバックアップから {count} 件復元しました",
+        "calibrateTitle": "インポート項目の確認・調整",
+        "calibrateDesc": "抽出された連絡先とテンプレートを確認してからエディタを開きます。",
+        "targetTemplate": "適用テンプレート",
+        "statExperience": "職歴",
+        "statProjects": "プロジェクト",
+        "statEducation": "学歴",
+        "parseWarningsHint": "元PDFに {count} 件の解析リスクが見つかりました。単一カラム再構築で自動解消します。",
+        "backButton": "戻る",
+        "zipDuplicateTitle": "重複する履歴書が見つかりました",
+        "zipDuplicateDesc": "バックアップには {total} 件の履歴書が含まれ、そのうち {duplicates} 件が既存の履歴書と重複しています。処理方法を選択してください：",
+        "zipDuplicateListLabel": "重複する履歴書：",
+        "zipSkipDuplicates": "重複をスキップ（新規 {count} 件のみ復元）",
+        "zipOverwriteDuplicates": "既存の重複履歴書を上書き更新",
+        "zipImportAsCopies": "すべて新規コピーとして復元",
+        "zipAllDuplicatesSkipped": "重複する {count} 件をスキップしました"
+      },
+      "notice": {
+        "title": "ご注意",
+        "description": "ブラウザのキャッシュ消去によるデータ損失を防ぐため、設定でバックアップフォルダを指定することをおすすめします。",
+        "goToSettings": "設定へ移動"
+      },
+      "deleteConfirmTitle": "履歴書を削除しますか？",
+      "deleteConfirmDescription": "この操作は取り消せません。端末からこの履歴書データが完全に削除されます。",
+      "createDialog": {
+        "title": "新しい履歴書を作成",
+        "description": "テンプレートまたは空白ページから開始",
+        "cancel": "キャンセル",
+        "create": "作成",
+        "blankTitle": "空白の履歴書",
+        "startFromBlank": "白紙から始める",
+        "startFromTemplate": "テンプレートから選ぶ",
+        "blankCardDescription": "標準レイアウトを使ってゼロから作成します。",
+        "blankThumbnailDescription": "白紙の状態から自由にセクションを構成します。",
+        "createNow": "今すぐ作成",
+        "backToGrid": "テンプレート一覧に戻る",
+        "blankPreviewDescription": "プリセットなしでゼロから自由に作成します。",
+        "useThisTemplate": "このテンプレートを使用",
+        "namePlaceholder": "氏名",
+        "sample": {
+          "company": "Google",
+          "position": "シニアソフトウェアエンジニア",
+          "present": "現在",
+          "workDescription": "フロントエンドチームを率い、ページ表示速度を 40% 改善。"
+        },
+        "switchTemplate": "テンプレートを変更",
+        "tabs": {
+          "fromTemplate": "テンプレートから",
+          "uploadFile": "ファイルから"
+        },
+        "gradWizardTitle": "新卒・第二新卒 ガイド作成モード",
+        "gradWizardDesc": "4つの質問に答えるだけで、研究・ゼミ・アルバイト経験を整理された履歴書に変換します。",
+        "gradWizardCta": "ガイド開始",
+        "gradSchool": "学校名",
+        "gradMajor": "学部・専攻・卒業年",
+        "gradProject": "卒業研究・開発プロジェクト",
+        "gradActivity": "サークル・アルバイト経験",
+        "gradSkills": "スキル・資格（カンマ区切り）",
+        "gradBuildAction": "新卒レジュメを作成",
+        "gradTitle": "新卒履歴書",
+        "gradNamePlaceholder": "佐藤 健太",
+        "gradRolePlaceholder": "ソフトウェアエンジニア（新卒・インターン）",
+        "gradSchoolPlaceholder": "〇〇大学",
+        "gradMajorPlaceholder": "情報工学科（2026年卒予定）",
+        "gradProjectPlaceholder": "卒業研究・開発プロジェクト",
+        "gradProjectImpactPlaceholder": "X技術を用いてYを構築し、Zを[N%]改善...",
+        "gradActivityPlaceholder": "TA / サークル代表 / アルバイト",
+        "gradActivityImpactPlaceholder": "メンバーN名の調整・N名規模のイベント運営を担当...",
+        "gradSkillsPlaceholder": "Python, TypeScript, React, SQL, Git",
+        "gradDefaultDegree": "学士",
+        "gradDefaultProjectRole": "ゼミ・卒業研究",
+        "gradDefaultActivityCompany": "学内活動・アルバイト"
+      },
+      "lastEdited": "最終編集",
+      "continueEditing": "編集を続ける",
+      "compareDiff": "差分（Diff）比較",
+      "zipBackup": "一括ZIPバックアップ",
+      "zipBackupSuccess": "{count} 件の書類をZIPバックアップとして書き出しました",
+      "branchVariant": "応募先別バリエーション作成",
+      "branchShort": "派生作成",
+      "branchCreated": "マスター履歴書から応募先別バージョンを作成しました",
+      "variantBadge": "派生版",
+      "diffDialog": {
+        "title": "マスター履歴書・バージョン差分比較",
+        "description": "2つの履歴書バージョンの差分を赤・緑ハイライトで瞬時に確認できます。",
+        "baseLabel": "基準（マスター）",
+        "targetLabel": "比較対象",
+        "addedLabel": "件追加",
+        "removedLabel": "件削除",
+        "identical": "選択した2つのバージョンはテキスト内容が同一です。"
+      }
+    },
+    "settings": {
+      "title": "設定",
+      "description": "ワークスペースの外観、言語、ローカルバックアップを管理します。",
+      "appearance": {
+        "title": "外観",
+        "description": "ワークスペースのライト／ダーク表示を選択します。",
+        "light": "ライト",
+        "dark": "ダーク",
+        "system": "システムに従う"
+      },
+      "language": {
+        "title": "言語",
+        "description": "表示言語を選択すると、該当地域の標準履歴書フォーマットが自動で優先されます。",
+        "zh": "简体中文",
+        "zhDesc": "中国語 (簡体字)",
+        "zhHant": "繁體中文",
+        "zhHantDesc": "中国語 (繁体字・台湾/香港)",
+        "en": "English",
+        "enDesc": "英語 (米国 ATS)",
+        "ja": "日本語",
+        "jaDesc": "日本語（厚生労働省様式例・職務経歴書）",
+        "de": "Deutsch",
+        "deDesc": "ドイツ語 (DIN / DACH)",
+        "fr": "Français",
+        "frDesc": "フランス語 (CV / Alternance)",
+        "loadError": "言語データを読み込めませんでした。接続を確認し、ページを再読み込みしてから再試行してください。"
+      },
+      "syncDirectory": {
+        "title": "ローカルバックアップ先",
+        "description": "履歴書をローカルフォルダと同期・バックアップします。",
+        "currentSyncFolder": "現在のバックアップフォルダ",
+        "noFolderConfigured": "バックアップフォルダが未設定です",
+        "changeFolder": "フォルダを変更",
+        "selectFolder": "フォルダを選択",
+        "statusConfigured": "設定済み",
+        "statusNotConfigured": "未設定",
+        "removeFolder": "バックアップフォルダを解除",
+        "syncNow": "今すぐ同期",
+        "browserSupported": "フォルダ自動同期に対応",
+        "browserUnsupported": "フォルダ API 非対応（JSON の入出力をご利用ください）",
+        "guideTitle": "Web・iOS クロスプラットフォーム同期ガイド",
+        "macGuideStep1": "iOS アプリで「設定 → iCloud 同期フォルダ」を開き、iCloud Drive 内のフォルダ（例：iCloud Drive/EasyResume）を選択します。",
+        "macGuideStep2": "Mac の Chrome または Edge で上の「フォルダを選択」をクリックし、同じ iCloud Drive フォルダを指定します。",
+        "macGuideStep3": "どちらの端末での編集も標準 JSON ファイル経由で同期されます。このタブに戻るか「今すぐ同期」で最新化できます。",
+        "macGuideTitle": "Mac (Chrome / Edge) · iCloud Drive 自動同期",
+        "nonMacGuideStep1": "Windows、Linux、Safari、Firefox ではフォルダ紐付けは不要です（Windows 版 iCloud も利用可能）。",
+        "nonMacGuideStep2": "スマホ → Web：iOS で「履歴書 JSON → Web JSON を書き出す」を選び、Web の「履歴書一覧 → インポート」から読み込みます。",
+        "nonMacGuideStep3": "Web → スマホ：Web から JSON を書き出して AirDrop やファイル経由で iPhone に送り、iOS で「履歴書 JSON → JSON を読み込む」をタップします。",
+        "nonMacGuideTitle": "Windows・Linux / Safari・Firefox · JSON 連携",
+        "syncDone": "同期完了：取得 {pulled} 件、書き込み {pushed} 件。",
+        "syncFailed": "フォルダ同期に失敗しました。アクセス権を確認して再試行してください。",
+        "unsupportedBrowser": "お使いのブラウザはフォルダ選択に対応していません。デスクトップ版 Chrome/Edge を利用するか、下の JSON 手動入出力をご使用ください。",
+        "statusNeedsPermission": "再許可が必要",
+        "reauthorize": "再許可する",
+        "reauthorized": "ローカルフォルダの書き込み権限を復元しました",
+        "reauthorizeFailed": "書き込み権限を取得できませんでした。再試行するか別のフォルダを選択してください。",
+        "folderRemoved": "ローカルバックアップフォルダの連携を解除しました",
+        "needsPermissionHint": "ページを更新またはブラウザを再起動すると権限がリセットされます。「再許可する」をクリックすると自動保存を再開できます。",
+        "needsPermissionBanner": "自動保存を再開するには、ローカルフォルダ「{folder}」の再許可が必要です。",
+        "saveModeLabel": "ローカル保存する内容",
+        "saveModeJsonTitle": "履歴書データのみ (JSON)",
+        "saveModeJsonDesc": "編集内容を自動的にJSONファイルとして保存します。バックアップや端末間の同期に最適です。",
+        "saveModeJsonAndPdfTitle": "履歴書データ (JSON) + 出力PDF",
+        "saveModeJsonAndPdfDesc": "JSONの自動保存に加え、PDF出力時にフォルダ内の pdf/ サブフォルダにもコピーを保存します。",
+        "modeBadgeJson": "JSONのみ",
+        "modeBadgeJsonAndPdf": "JSON + PDF",
+        "dialogTitle": "ローカルフォルダ自動保存",
+        "dialogDesc": "ローカルフォルダを選択すると、履歴書の変更を自動でJSON保存し、出力したPDFもまとめて保管できます。データは端末内のみに保存されます。",
+        "dialogPrivacyNote": "ファイルはサーバーを経由せず、選択したローカルフォルダへ直接保存されます。",
+        "openSettings": "詳細設定を開く",
+        "pdfSavedToast": "PDFを出力し、ローカルフォルダにも保存しました：{path}",
+        "pdfPermissionHintToast": "PDFはダウンロードされましたが、フォルダ「{folder}」への同時保存には再許可が必要です。",
+        "pdfSaveFailedToast": "PDFはダウンロードされましたが、ローカルフォルダへの書き込みに失敗しました。",
+        "exportBarUnconfiguredTitle": "ローカルフォルダへ同時保存",
+        "exportBarUnconfiguredDesc": "保存先フォルダを選ぶと、履歴書JSONと出力PDFを自動でローカル保存できます。",
+        "exportBarReadyDesc": "PDF出力時に「{folder}/pdf」にもコピーを保存",
+        "exportBarToggleLabel": "PDFもローカルフォルダに保存",
+        "exportBarNeedsAuthDesc": "PDFを自動保存するには「{folder}」の再許可が必要です"
+      },
+      "sync": {
+        "title": "ローカルバックアップ先",
+        "description": "履歴書をローカルフォルダと同期・バックアップします。",
+        "select": "フォルダを選択"
+      },
+      "cloudAccount": {
+        "title": "Apple アカウント & Pro クラウド同期",
+        "description": "iOS アプリで買い切り Pro を購入後、同じ Apple アカウントでサインインするとクラウド同期と AI 回数が利用できます。",
+        "badgePro": "Pro 買い切り版",
+        "badgeFree": "無料",
+        "badgeSignedOut": "未サインイン",
+        "signInWithApple": "Apple でサインイン",
+        "refreshEntitlement": "ステータス更新",
+        "syncNow": "今すぐ同期",
+        "signOut": "サインアウト",
+        "accountLabel": "Apple アカウント",
+        "backToSettings": "設定に戻る",
+        "callbackMissingCode": "Apple サインインの認可コードが見つかりません。",
+        "cloudSyncDone": "クラウド同期完了：取得 {pulled} 件、送信 {pushed} 件",
+        "cloudSyncLabel": "クラウド履歴書同期",
+        "completingSignIn": "Apple サインインを完了して Pro 状態を同期中...",
+        "creditsExhaustedHint": "付属の AI 添削クレジット（20回分）を使い切りました（クラウド同期などその他の Pro 機能は引き続き無期限で利用可能です）。",
+        "creditsHint": "iOS・Web間で共有され、個人情報自動マスク対応のAI添削をAPIキーなしで利用できます",
+        "creditsLabel": "クラウド AI 添削クレジット",
+        "entitlementFree": "このアカウントにはまだ Pro 特典がありません",
+        "entitlementProSynced": "Pro 同期済み：残り AI クレジット {remaining} / {total}",
+        "freeDetail": "Pro 購入がまだ紐付いていません。iOS アプリで Pro を購入または復元してから更新してください。",
+        "neverSynced": "未同期",
+        "notConfiguredHint": "この環境ではクラウド同期が無効です（ローカル保存・フォルダ同期は利用できます）。",
+        "proUnlockedDetail": "買い切り版 Pro が有効です（クラウド同期と Web Pro ツール利用可能）",
+        "signInFailed": "Apple サインインを完了できませんでした。設定から再度お試しください。",
+        "signInFailedTitle": "Apple サインインに失敗",
+        "signInSuccess": "Apple でサインインしアカウントを同期しました",
+        "signedOut": "Apple アカウントからサインアウトしました",
+        "syncFailed": "同期に失敗しました。後ほどもう一度お試しください。",
+        "syncStates": {
+          "error": "同期エラー",
+          "conflict": "競合あり",
+          "idle": "待機中",
+          "synced": "同期済み",
+          "syncing": "同期中..."
+        },
+        "conflictTitle": "同期の競合を検出しました（{count} 件）",
+        "conflictDescription": "「{title}」はこのブラウザと {platform} の両方で編集されています。残すバージョンを選択してください。",
+        "remoteDeletedDescription": "「{title}」は {platform} で削除されましたが、このブラウザに未同期の編集があります。",
+        "useCloudVersion": "クラウド版を使用",
+        "keepLocalVersion": "ローカル版を保持",
+        "keepBothVersions": "両方保持",
+        "deleteLocalCopy": "ローカルコピーを削除",
+        "keepAsNewResume": "新しい履歴書として保持",
+        "conflictResolved": "同期の競合を解決しました",
+        "guestDraftsTitle": "{count} 件のゲスト下書きが見つかりました",
+        "guestDraftsDescription": "サインイン前にローカルで作成・編集された履歴書です。このアカウントにインポートして同期しますか？",
+        "importGuestDrafts": "クラウドにインポート",
+        "discardGuestDrafts": "下書きを破棄",
+        "guestDraftsImported": "ゲスト下書きをインポートして同期しました",
+        "guestDraftsDismissed": "ローカルのゲスト下書きを破棄しました"
+      },
+      "ai": {
+        "title": "AI 設定",
+        "currentModel": "現在のモデル",
+        "selectModel": "モデルを選択",
+        "getApiKey": "API キーを取得",
+        "deepseek": {
+          "apiKey": "DeepSeek API キー",
+          "description": "DeepSeek プラットフォームで API キーを取得",
+          "title": "DeepSeek"
+        },
+        "doubao": {
+          "apiKey": "Doubao API キー",
+          "description": "Volcengine で API キーを取得",
+          "modelId": "モデル ID",
+          "title": "Doubao"
+        },
+        "gemini": {
+          "apiKey": "Gemini API キー",
+          "description": "文章推敲・文法チェック・PDF 画像取り込みに対応。推奨モデル：gemini-flash-latest",
+          "modelId": "Gemini モデル ID",
+          "title": "Gemini"
+        },
+        "openai": {
+          "apiEndpoint": "API エンドポイント（例: https://openai.example.org/v1）",
+          "apiKey": "OpenAI API キー",
+          "description": "OpenAI または OpenAI 形式互換プラットフォームで API キーを取得",
+          "modelId": "モデル ID",
+          "title": "OpenAI"
+        },
+        "workspace": {
+          "active": "使用中",
+          "add": "追加",
+          "addModel": "モデルを追加",
+          "advanced": "接続・詳細設定",
+          "apiEndpoint": "API エンドポイント",
+          "apiKey": "API キー",
+          "assignmentSaved": "モデルの割り当てを更新しました",
+          "assignments": "モデルの割り当て",
+          "autoSaved": "変更は自動保存されました",
+          "availableModels": "利用可能なモデル",
+          "builtinModels": "組み込みモデル",
+          "builtinModelsHint": "モデル ID の手入力は不要",
+          "cancel": "キャンセル",
+          "catalogDescription": "プロバイダごとに API キーを1つ設定し、組み込みモデルまたはプロバイダから取得したモデルを文章作成（推敲・文法・Markdown取込）と PDF 解析に割り当てます。",
+          "compatibleService": "OpenAI 互換サービスを使用",
+          "compatibleServiceHint": "公式 OpenAI キーではデフォルト URL を維持してください。中継・互換サービスの場合は API Base URL を入力します。",
+          "configured": "設定済み",
+          "configuredProviders": "{count} / {total} プロバイダ設定済み",
+          "connectionErrors": {
+            "authenticationFailed": "API キー認証に失敗しました。キーとエンドポイントを確認してください。",
+            "configRequired": "API キー・モデル ID・Base URL を入力してください。",
+            "emptyOutput": "モデルが空の応答を返しました。モデルとエンドポイント設定を確認してください。",
+            "invalidEndpoint": "Base URL はクエリや認証情報を含まない有効な HTTP(S) URL である必要があります。",
+            "invalidOutput": "モデルが想定したテスト応答を返しませんでした。モデルとエンドポイント設定を確認してください。",
+            "invalidProvider": "プロバイダとプロトコルが一致しません。モデル設定を確認してください。",
+            "invalidRequest": "接続テストリクエストが無効です。更新して再試行してください。",
+            "modelAccessDenied": "この API キーには選択したモデルへのアクセス権がありません。",
+            "modelOrEndpointError": "モデルまたはエンドポイントがこのリクエストに対応していません。モデル ID・Base URL・プロトコルを確認してください。",
+            "networkError": "モデルサービスに接続できません。ネットワーク・プロキシ・Base URL を確認してください。",
+            "rateLimited": "レート制限または利用上限に達しました。上限を確認して後ほどお試しください。",
+            "refused": "モデルが接続テストを拒否しました。モデル設定を確認してください。",
+            "requestTooLarge": "接続設定がリクエストサイズ上限を超えています。",
+            "timeout": "接続テストがタイムアウトしました。後ほど再試行するかサービスを確認してください。",
+            "truncatedOutput": "テスト応答が不完全でした。もう一度お試しください。",
+            "upstreamError": "モデルサービスが一時的に利用できません。後ほどお試しください。"
+          },
+          "connectionFailed": "接続に失敗しました。設定を確認してください。",
+          "connectionSuccess": "接続に成功しました",
+          "customEndpointActive": "カスタム互換エンドポイントを使用中",
+          "delete": "モデルを削除",
+          "deleteDescription": "ローカルのモデル設定を削除します。使用中の機能では別のモデルを選択する必要があります。既存の履歴書には影響しません。",
+          "deleteModel": "モデル {model} を削除",
+          "deleteTitle": "「{name}」を削除しますか？",
+          "description": "すべてのモデルを一元管理し、文章作成・Markdown 取込・PDF 認識に最適なモデルを選べます。",
+          "detectConnection": "接続テスト",
+          "detecting": "接続テスト中…",
+          "discard": "変更を破棄",
+          "editModel": "モデル設定",
+          "emptyDescription": "API キーとモデル ID を入力すると履歴書の AI 推敲が利用できます。画像対応モデルでは PDF 取込も可能です。",
+          "emptyTitle": "最初のモデルを接続",
+          "endpointHint": "公式エンドポイントが事前入力されています。プロキシや互換サービス・別リージョン利用時に変更してください。",
+          "endpointInvalid": "クエリや認証情報を含まない HTTP(S) の Base URL を入力してください。",
+          "eyebrow": "ワークスペース / 設定",
+          "fetchModels": {
+            "add": "追加",
+            "addModel": "モデル {model} を追加",
+            "added": "追加済み",
+            "button": "モデル一覧を取得",
+            "customModel": "プロバイダのモデル一覧から追加",
+            "empty": "プロバイダからモデルが返されませんでした",
+            "errors": {
+              "authenticationFailed": "API キーが無効です。キーを確認してください。",
+              "configRequired": "API キーを確認してください",
+              "invalidEndpoint": "API エンドポイントを確認してください",
+              "invalidProvider": "プロバイダ設定が無効です",
+              "invalidRequest": "無効なリクエストです。再試行してください。",
+              "modelAccessDenied": "この API キーではモデル一覧を取得できません",
+              "modelOrEndpointError": "プロバイダがリクエストを拒否しました。API エンドポイントを確認してください。",
+              "networkError": "プロバイダに接続できません。ネットワークと API エンドポイントを確認してください。",
+              "rateLimited": "リクエスト回数制限に達しました。後ほど再試行してください。",
+              "requestTooLarge": "リクエストが大きすぎます",
+              "timeout": "モデル一覧の取得がタイムアウトしました。後ほどお試しください。",
+              "upstreamError": "プロバイダが一時的に利用できません。後ほどお試しください。"
+            },
+            "failed": "モデル一覧の取得に失敗しました",
+            "listTitle": "プロバイダのモデル一覧",
+            "loading": "モデルを取得中…",
+            "noKey": "先に API キーを入力してください",
+            "retry": "再取得",
+            "success": "モデル一覧を取得しました"
+          },
+          "formHint": "設定はこのブラウザに自動保存されます",
+          "getKey": "API キーを取得",
+          "hideKey": "API キーを隠す",
+          "incomplete": "未完了",
+          "keepEditing": "編集を続ける",
+          "keyPlaceholder": "プロバイダの API キーを入力",
+          "keyRequired": "API キーを入力してください。",
+          "keySharedHint": "このプロバイダの全モデルでキーを共有し、このブラウザ内に保存されます。",
+          "library": "マイモデル",
+          "libraryEmpty": "最初のモデルを追加するとここで管理できます。",
+          "localStorage": "設定はこのブラウザ内に保存され、リクエストは選択したプロバイダに直接送信されます。",
+          "modelCount": "{count} モデル",
+          "modelDescriptions": {
+            "balancedQualityCost": "品質とコストのバランスに優れたモデル",
+            "balancedQualitySpeed": "品質と速度のバランスに優れたモデル",
+            "balancedQualitySpeedCost": "品質・速度・コストのバランス型",
+            "complexUnderstanding": "複雑なタスクと高精度な理解",
+            "experimentalVision": "実験的な画像理解モデル",
+            "fastBatchParsing": "高速で低コストな一括解析",
+            "fastEveryday": "日常用途向けの高速・低コストモデル",
+            "fastText": "高速で低コストなテキスト処理",
+            "flagshipVision": "フラッグシップの画像認識と構造化抽出",
+            "highThroughput": "高スループットで低コストな解析",
+            "multimodal": "高品質なマルチモーダル処理",
+            "reasoningAndExtraction": "高度な推論と高精度抽出",
+            "textAndReasoning": "高度な文章生成と推論",
+            "visionAndResume": "画像理解と履歴書解析",
+            "writingAndParsing": "高度な文章作成と高精度解析",
+            "writingAndReasoning": "高度な文章作成と深い推論"
+          },
+          "modelHint": "プロバイダの正確なモデル ID を入力してください（Doubao は推論エンドポイント ID も可）。",
+          "modelId": "モデル ID",
+          "modelPlaceholder": "プロバイダのモデル ID を入力",
+          "modelRequired": "モデル ID を入力してください。",
+          "name": "表示名",
+          "namePlaceholder": "例：普段の推敲用、履歴書リーダー",
+          "newModel": "モデル接続を追加",
+          "noConfiguredProviders": "設定済みプロバイダなし",
+          "noModels": "先にモデルを追加してください",
+          "noPdfModels": "PDF 対応モデルがありません",
+          "optional": "任意",
+          "pdfBadge": "PDF 取込",
+          "pdfChange": "PDF モデルを選択",
+          "pdfDescription": "PDF 取込 · ページ読取と項目抽出",
+          "pdfHint": "画像入力に対応したモデルのみ有効にしてください。有効にすると上の PDF 取込セレクタに表示されます。",
+          "pdfSimpleHint": "画像対応モデルで有効にすると PDF 解析に使用できます。",
+          "pdfTestSuccess": "画像認識と JSON 応答を確認しました。",
+          "pdfTitle": "PDF 解析",
+          "protocol": "API プロトコル",
+          "protocols": {
+            "anthropic": "Anthropic Messages",
+            "chat-completions": "Chat Completions",
+            "gemini": "Gemini API",
+            "responses": "Responses"
+          },
+          "provider": "プロバイダ",
+          "providerConfig": "モデル設定",
+          "providerConfigHint": "プロバイダを選んで接続情報を入力してください",
+          "providerKeyPlaceholder": "このプロバイダの API キーを入力",
+          "providerModelsHint": "下のモデルを使うには API キーを入力してください",
+          "providers": {
+            "anthropic": "Claude",
+            "deepseek": "DeepSeek",
+            "doubao": "Doubao",
+            "gemini": "Gemini",
+            "openai": "OpenAI / 互換",
+            "qwen": "Qwen"
+          },
+          "providersHint": "プロバイダを選んで一度だけ設定します",
+          "providersTitle": "モデルプロバイダ",
+          "recommended": "推奨",
+          "save": "モデルを保存",
+          "saveAndContinue": "保存して切り替え",
+          "saveHint": "保存するとこのモデルを使う全機能に反映されます。",
+          "saveSuccess": "モデルを保存しました",
+          "saved": "設定を保存済み · テスト可能",
+          "showKey": "API キーを表示",
+          "supportsPdf": "PDF 画像認識に対応",
+          "testHint": "テストではサンプル内容と少量の API クォータを使用します。変更内容は保存されません。",
+          "testPdf": "PDF 認識をテスト",
+          "testText": "テキスト接続をテスト",
+          "textBadge": "文章作成",
+          "textChange": "文章モデルを選択",
+          "textDescription": "推敲 · 文法チェック · Markdown 取込",
+          "textTag": "テキスト",
+          "textTestSuccess": "テキスト接続を確認しました。",
+          "textTitle": "文章アシスタント",
+          "title": "AI モデル",
+          "unassigned": "モデルを選択",
+          "unsaved": "未保存の変更",
+          "unsavedDescription": "未保存の変更があります。切り替える前に保存または破棄してください。",
+          "unsavedTitle": "変更を保持しますか？",
+          "usedByPdf": "PDF 解析に使用",
+          "usedByText": "文章作成に使用"
+        }
+      }
+    },
+    "templates": {
+      "title": "テンプレート",
+      "useTemplate": "このテンプレートを使う",
+      "preview": "プレビュー",
+      "switchTemplate": "テンプレート切替",
+      "classic": {
+        "name": "クラシック",
+        "description": "高い ATS 適性を持つ伝統的な 1 カラムレイアウト"
+      },
+      "modern": {
+        "name": "2 カラムモダン",
+        "description": "左サイドバーに基本情報を配置した視認性の高い 2 カラム構成"
+      },
+      "leftRight": {
+        "name": "見出し強調",
+        "description": "見出しのアクセントカラーでセクションを明瞭に区切るデザイン"
+      },
+      "timeline": {
+        "name": "タイムライン",
+        "description": "キャリアの時系列の流れを強調するレイアウト"
+      },
+      "minimalist": {
+        "name": "ミニマル",
+        "description": "余白を活かした洗練されたシンプルデザイン"
+      },
+      "elegant": {
+        "name": "エレガント",
+        "description": "中央揃えタイトルと繊細な罫線による上品な構成"
+      },
+      "creative": {
+        "name": "クリエイティブ",
+        "description": "視覚的なメリハリを効かせた個性的なデザイン"
+      },
+      "editorial": {
+        "name": "エディトリアル",
+        "description": "セリフ体とサンセリフ体を組み合わせた雑誌風タイポグラフィ"
+      },
+      "swiss": {
+        "name": "スイススタイル",
+        "description": "バウハウス調の力強いタイポグラフィと幾何学的レイアウト"
+      },
+      "jpRirekisho": {
+        "name": "JIS 履歴書",
+        "description": "厚生労働省履歴書様式例に準拠（性別任意・40×30mm写真・和暦西暦統一・旧JIS互換切替可）"
+      },
+      "jpShokumukeirekisho": {
+        "name": "職務経歴書",
+        "description": "職務要約・企業別職務経歴・技術スキルを体系的にまとめる日本式職務経歴書"
+      },
+      "deLebenslauf": {
+        "name": "ドイツ式履歴書（Lebenslauf）",
+        "description": "DACH 圏向けの表形式 Lebenslauf（3:4 写真・出生地・国籍・署名欄付き）"
+      },
+      "deAnschreiben": {
+        "name": "ドイツ語送付状（DIN 5008 Anschreiben）",
+        "description": "履歴書の経歴データに基づく DIN 5008 準拠のドイツ語カバーレター"
+      },
+      "frCv": {
+        "name": "フランス式モダン CV",
+        "description": "3:4 写真・運転免許 (Permis)・Alternance リズムを備えたフランス語 2 カラム CV"
+      },
+      "frLettreMotivation": {
+        "name": "フランス語志望動機書（Lettre de motivation）",
+        "description": "Objet / Madame, Monsieur 形式に準拠したフランス語カバーレター"
+      },
+      "regions": {
+        "all": "すべて",
+        "general": "汎用 / US ATS",
+        "jp": "日本（JIS）",
+        "de": "ドイツ語圏（DACH）",
+        "fr": "フランス語圏"
+      },
+      "showFeatured": "おすすめテンプレートのみ表示",
+      "viewAll": "すべてのテンプレートを見る",
+      "previewContent": "プレビュー内容",
+      "sampleResume": "サンプル履歴書",
+      "createCopyWithTemplate": "このテンプレートでコピーを作成",
+      "jakesLatex": {
+        "name": "Jake's エンジニア（ノーコード LaTeX）",
+        "description": "LaTeX不要で海外IT定番の単一カラム英文レジュメをベクターPDF出力。"
+      },
+      "careerHybrid": {
+        "name": "キャリアチェンジ・スキル重視型",
+        "description": "スキルと実績を先頭に配置するATS対応ハイブリッド形式。異業種転職やブランク対応に最適。"
+      },
+      "defaultColor": "テンプレート標準",
+      "defaultColorShort": "標準"
+    },
+    "pro": {
+      "activeBadge": "Pro 買い切り版 有効",
+      "activeSummary": "{email} としてサインイン中 · すべての Pro 機能が永久に利用可能",
+      "cards": {
+        "aiDiagnosis": {
+          "description": "応募職種に合わせた履歴書全体の構造診断・スコア評価・不足点の指摘（Web Pro 予定機能）。",
+          "title": "AI 履歴書詳細診断",
+          "action": "ワークベンチで診断"
+        },
+        "cloudPolish": {
+          "action": "履歴書を開く",
+          "description": "Pro 会員向けのホスト型 AI による AI 添削を利用できます（残り {remaining} / {total} 回）。",
+          "title": "ホスト型 AI 添削（キー不要）"
+        },
+        "cloudSync": {
+          "action": "今すぐ同期",
+          "description": "Windows、Linux、Safari、Chrome を横断して EasyResume iOS アプリと双方向 JSON 同期。",
+          "title": "クロスプラットフォーム・クラウド同期"
+        },
+        "jdMatch": {
+          "description": "求人票を貼り付けて ATS キーワード一致率を算出し、職種向けの表現改善案を生成（Web Pro 予定機能）。",
+          "title": "求人マッチ分析",
+          "action": "ワークベンチでJD照合"
+        },
+        "proTemplates": {
+          "action": "テンプレート一覧",
+          "description": "いつでもレイアウトを切り替えられ、iOS アプリと同品質の透かしなしベクター PDF を書き出せます。",
+          "title": "Pro テンプレート & ベクター PDF"
+        }
+      },
+      "creditsLabel": "共有 AI 添削クレジット",
+      "gateBadgeFree": "iOS Pro 買い切り版が必要",
+      "gateBadgeSignedOut": "Apple サインインが必要",
+      "gateDescriptionFree": "EasyResume iOS アプリで「設定 → Apple アカウント同期」を開き、同じ Apple アカウントでサインインして App Store の購入を紐付けた後、下で更新してください。",
+      "gateDescriptionSignedOut": "EasyResume iOS アプリで Pro 買い切り版を購入し Apple でサインイン済みの場合は、同じ Apple アカウントでここにもサインインすると Web Pro が有効になります。",
+      "gateTitleFree": "この Apple アカウントに Pro 購入が紐付いていません",
+      "gateTitleSignedOut": "Apple でサインインして Pro と AI 添削 20回分を同期",
+      "openSettings": "設定を開く",
+      "refreshStatus": "Pro 状態を確認",
+      "signInWithApple": "Apple でサインイン",
+      "statusComingSoon": "近日公開",
+      "statusLocked": "ロック中",
+      "statusUnlocked": "利用可能",
+      "subtitle": "Apple でサインインして iOS 買い切り版 Pro を同期すると、ホスト型 AI 添削・クラウド履歴書同期・今後の Web Pro 機能が利用できるようになります。",
+      "syncFailed": "同期に失敗しました。通信環境をご確認ください。",
+      "syncNow": "今すぐクラウド同期",
+      "syncSuccess": "クラウド同期完了：取得 {pulled} 件、送信 {pushed} 件",
+      "title": "Pro ツール",
+      "webCheckoutCta": "Webで買い切りProを購入（自動更新なし）"
+    }
+  },
+  "pdfExport": {
+    "modal": {
+      "title": "履歴書をエクスポート",
+      "subtitle": "出力フォーマットを選択してください",
+      "pageSizeLabel": "用紙サイズ",
+      "pdfDesc": "選択した用紙サイズ（A4 / B5 / US Letter）でテキスト選択・リンク保持の PDF を生成します。",
+      "packetDescDe": "DIN 5008 Anschreiben → Lebenslauf → 証明書画像を 1 つの Bewerbungsmappe PDF に結合します。",
+      "packetDescFr": "Lettre de motivation → CV Français → 証明書画像を Dossier de candidature PDF に結合します。",
+      "packetDescDefault": "現在の履歴書と登録済みの証明書画像を 1 つの A4 PDF に結合します。",
+      "longPagePdfDesc": "全体を 1 枚の長い PDF 画像として保存します（オンライン共有向け）。",
+      "longPageImageDesc": "全体を 1 枚の PNG 画像として保存します（モバイル閲覧向け）。",
+      "printDesc": "ブラウザの印刷ダイアログを開きます。",
+      "jsonDesc": "バックアップや他端末・iOS アプリへの移行用に JSON ファイルを保存します。",
+      "markdownDesc": "他のツールや AI へ共有しやすい Markdown テキストに変換します。",
+      "privacyNotice": "EasyResume は履歴書データを外部収集・保存せず、すべてお使いの端末内で安全に処理します。",
+      "moreFormats": "その他の形式（画像PDF、PNG、JSON、Markdown）",
+      "docxDesc": "外資系エージェントや企業からWord提出を求められた際に使えるATS対応.docxをローカル生成します。",
+      "targetCompanyPlaceholder": "任意：応募先企業名（ファイル名に自動反映）",
+      "targetRolePlaceholder": "任意：応募職種（例：バックエンドエンジニア）",
+      "redactContactsLabel": "メール・電話番号を非表示（エージェント共有向け）",
+      "logApplicationLabel": "書き出し時にローカル応募履歴へ記録",
+      "packetDescJp": "1回の入力データからJIS履歴書と職務経歴書をまとめて軽量PDF1本に出力します。",
+      "anonymizedPdfDesc": "氏名・連絡先・写真・社名・学校名を自動で伏字にし、知恵袋やSNSでの添削相談に安全に使えます。",
+      "sizeCheckBadge": "出力サイズ：{size} — 2MB制限チェック済み",
+      "deckblattTitle": "ドイツ形式 Deckblatt（表紙）を含める",
+      "deckblattDesc": "ドイツ応募書類パック（Bewerbungsmappe）の先頭に表紙を追加します。",
+      "jpConveniencePrintTitle": "コンビニ印刷対応（セブン・ローソン・ファミマ）",
+      "jpConveniencePrintDesc": "写真付きでも2MB以下の軽量A4 PDFで出力。ネットワークプリントやかんたんnetprintでA4印刷またはA3見開き印刷が可能です。",
+      "sizeCheckOverLimit": "前回の出力サイズ: {size} — 2 MB のアップロード上限を超えています",
+      "emptyResumeTitle": "履歴書の内容が空です",
+      "emptyResumeDesc": "まだ基本情報や経歴が入力されていないため、このまま書き出すと白紙の PDF になります。内容を入力してから書き出してください。"
+    },
+    "button": {
+      "export": "エクスポート",
+      "exportPdf": "標準 PDF",
+      "exportPacket": "応募書類一式 PDF",
+      "exportLongPagePdf": "縦長 PDF（1ページ）",
+      "exportLongPageImage": "PNG（縦長画像）",
+      "exportJson": "JSON ファイル",
+      "exportMarkdown": "Markdown",
+      "exporting": "書き出し中...",
+      "exportingJson": "書き出し中...",
+      "exportingMarkdown": "書き出し中...",
+      "print": "印刷 / PDF",
+      "exportDocx": "編集可能な Word（.docx）書き出し",
+      "exportPacketJp": "履歴書＋職務経歴書を一括PDF出力",
+      "exportAnonymizedPdf": "匿名化PDF出力（添削相談用）"
+    },
+    "toast": {
+      "success": "PDF をエクスポートしました",
+      "packetSuccess": "応募書類一式 PDF をエクスポートしました",
+      "error": "PDF のエクスポートに失敗しました",
+      "imageSuccess": "PNG 画像をエクスポートしました",
+      "imageError": "PNG 画像のエクスポートに失敗しました",
+      "jsonSuccess": "JSON をエクスポートしました",
+      "jsonError": "JSON のエクスポートに失敗しました",
+      "markdownSuccess": "Markdown をエクスポートしました",
+      "markdownError": "Markdown のエクスポートに失敗しました",
+      "docxSuccess": "Word（.docx）を書き出しました",
+      "docxError": "DOCX の書き出しに失敗しました",
+      "anonymizedSuccess": "匿名化PDFを書き出しました",
+      "emptyResumeWarning": "履歴書の内容が空です。内容を入力してから PDF を書き出してください。"
+    }
+  },
+  "previewDock": {
+    "switchTemplate": "テンプレート変更",
+    "translateResume": "志望地域の書式へ AI 翻訳",
+    "pageBreak": "{page} ページ目の区切り",
+    "grammarCheck": {
+      "idle": "AI 文法チェック",
+      "checking": "チェック中...",
+      "configurePrompt": "AI モデルを設定してください",
+      "configureButton": "設定する",
+      "errorToast": "文法チェックに失敗しました"
+    },
+    "sidePanel": {
+      "expand": "設定パネルを開く",
+      "collapse": "設定パネルを閉じる"
+    },
+    "editPanel": {
+      "expand": "編集パネルを開く",
+      "collapse": "編集パネルを閉じる"
+    },
+    "previewPanel": {
+      "expand": "プレビューを開く",
+      "collapse": "プレビューを閉じる"
+    },
+    "github": "GitHub",
+    "contact": "お問い合わせ",
+    "backToDashboard": "一覧へ戻る",
+    "copyResume": {
+      "tooltip": "履歴書を複製",
+      "success": "複製しました",
+      "error": "複製に失敗しました"
+    },
+    "export": {
+      "tooltip": "エクスポート",
+      "pdf": "PDF 出力",
+      "json": "JSON 出力",
+      "markdown": "Markdown 出力",
+      "print": "印刷"
+    },
+    "autoOnePage": {
+      "tooltip": "1 ページに自動調整",
+      "enabled": "1 ページ自動調整をオンにしました",
+      "disabled": "1 ページ自動調整をオフにしました",
+      "cannotFit": "最小 90% まで縮小しても 1 ページを超えています。文章量や余白を調整してください。",
+      "enabledTwoPage": "2ページ自動調整をオンにしました",
+      "tooltipOff": "ページ自動調整（1P / 2P）",
+      "tooltipOnePage": "1ページ自動調整中（クリックで2ページへ）",
+      "tooltipTwoPage": "2ページ自動調整中（クリックで解除）",
+      "disabledTwoPage": "2ページ自動調整をオフにしました",
+      "cannotFitOnePage": "最小 {minScale}% まで縮小しても 1 ページを超えています。文章量や文字サイズ・余白を調整してください。",
+      "cannotFitTwoPage": "最小 {minScale}% まで縮小しても 2 ページを超えています。文章量や文字サイズ・余白を調整してください。"
+    },
+    "backup": {
+      "configured": "バックアップ済み",
+      "notConfigured": "未バックアップ",
+      "clickToConfigure": "クリックして設定",
+      "needsPermission": "再許可が必要",
+      "clickToReauthorize": "クリックしてローカルフォルダの自動保存権限を復元",
+      "clickToManage": "クリックしてローカル保存先とPDF同期設定を管理"
+    },
+    "pageMeter": {
+      "fitsOnePage": "{pages} ページ · 1枚に収まっています",
+      "slightOverflow": "{pages} ページ · 約 {lines} 行超過",
+      "multiPage": "{pages} ページ",
+      "safeFitButton": "安全に1枚へ収める (≥10pt)",
+      "safeFitApplied": "10pt以上の可読性を保ちつつ1ページへ調整しました"
+    }
+  },
+  "workbench": {
+    "sidePanel": {
+      "layout": {
+        "title": "レイアウト",
+        "addCustomSection": "項目を追加",
+        "addCustomSectionOption": "カスタムセクションを追加",
+        "standardSections": {
+          "skills": "スキル・技術",
+          "experience": "職務経歴",
+          "projects": "プロジェクト",
+          "education": "学歴",
+          "selfEvaluation": "職務要約・自己PR",
+          "publications": "論文・発表",
+          "certificates": "免許・資格 / 証明書"
+        },
+        "pageMarginIncrease": "増やす",
+        "pageMarginDecrease": "減らす",
+        "structurePresets": {
+          "title": "構成プリセット",
+          "freshGrad": "新卒向け",
+          "careerChange": "異業種転職",
+          "experienced": "経験者向け"
+        }
+      },
+      "theme": {
+        "title": "テーマカラー",
+        "custom": "カスタム"
+      },
+      "typography": {
+        "title": "タイポグラフィ",
+        "font": {
+          "title": "フォント",
+          "notosanssc": "Noto Sans (ゴシック)",
+          "sourcehanserifsc": "源ノ明朝 (セリフ)",
+          "note": "Noto Sans と源ノ明朝は SIL Open Font License に基づき使用しています。"
+        },
+        "lineHeight": {
+          "title": "行間",
+          "normal": "標準",
+          "relaxed": "やや広い",
+          "loose": "広い"
+        },
+        "baseFontSize": {
+          "title": "基本文字サイズ"
+        },
+        "headerSize": {
+          "title": "セクション見出しサイズ"
+        },
+        "subheaderSize": {
+          "title": "サブ見出しサイズ"
+        }
+      },
+      "spacing": {
+        "title": "余白設定",
+        "pagePadding": {
+          "title": "ページ余白"
+        },
+        "sectionSpacing": {
+          "title": "セクション間隔"
+        },
+        "paragraphSpacing": {
+          "title": "段落間隔"
+        },
+        "densityPresets": {
+          "title": "密度プリセット（10pt以上保証）",
+          "compact": "コンパクト",
+          "balanced": "標準",
+          "spacious": "ゆったり"
+        }
+      },
+      "mode": {
+        "title": "モード・書式",
+        "pageSize": {
+          "title": "用紙サイズ",
+          "a4": "A4 (210 × 297 mm · 日本/欧州)",
+          "letter": "US Letter (8.5 × 11 in · 北米)"
+        },
+        "usAtsMode": {
+          "title": "北米 ATS モード（写真なし）",
+          "description": "米国の雇用機会均等基準に合わせて写真・生年月日・在職状況を隠し、US Letter に切り替えます。"
+        },
+        "complianceMode": {
+          "title": "地域別応募規格",
+          "options": {
+            "standard": "標準（A4）",
+            "us-ats": "米国 ATS（写真なし / Letter）",
+            "jp-jis": "日本 JIS（履歴書・3:4 写真 / A4）",
+            "de-din": "ドイツ・DACH（DIN / 3:4 写真）",
+            "fr-cv": "フランス（CV・Alternance / 3:4 写真）",
+            "uk-cv": "英国 CV（写真なし / A4）",
+            "au-resume": "オーストラリア（写真なし / A4）",
+            "sg-resume": "シンガポール（写真任意 / A4）",
+            "ca-resume": "カナダ（写真なし / Letter）"
+          },
+          "descriptions": {
+            "standard": "すべての基本項目を表示し、標準の A4 サイズを使用します。",
+            "us-ats": "米国の雇用機会均等基準に合わせて写真・生年月日・在職状況を隠し、US Letter に切り替えます。",
+            "jp-jis": "厚生労働省履歴書様式例に合わせて A4・40×30mm写真枠・性別任意・和暦西暦統一・学歴自動計算を有効化します（旧JIS互換も切替可）。",
+            "de-din": "DACH 圏の A4・MM/YYYY・3:4 写真規格に切り替え、出生地・国籍・Anschreiben 結合に対応します。",
+            "fr-cv": "フランスの A4・MM/YYYY・3:4 写真規格に切り替え、Permis・Alternance 欄と志望動機書結合に対応します。",
+            "uk-cv": "A4サイズ・写真非表示・英国2ページCV規格に最適化します。",
+            "au-resume": "A4サイズ・写真非表示・オーストラリア企業向けに最適化します。",
+            "sg-resume": "A4サイズ・写真非表示・シンガポール就労ビザ（PR/EP/S Pass）を明記できます。",
+            "ca-resume": "US Letter・写真および機微項目を非表示にしカナダATS規格に準拠します。"
+          }
+        },
+        "useIconMode": {
+          "title": "アイコン表示"
+        },
+        "centerSubtitle": {
+          "title": "サブタイトル中央揃え"
+        },
+        "flexibleHeaderLayout": {
+          "title": "長い見出しレイアウト"
+        },
+        "dateFormat": {
+          "title": "日付表示形式",
+          "shortMonth": "Jun 2024 / 2024年6月"
+        },
+        "zeroAiMode": {
+          "title": "完全手動モード（AI 非表示）",
+          "description": "エディタ内のすべての AI 推敲・翻訳ボタンを非表示にします"
+        }
+      }
+    },
+    "basicPanel": {
+      "emailUnderline": "下線を表示",
+      "title": "基本情報",
+      "avatar": "証明写真",
+      "usAtsMode": {
+        "title": "北米 ATS モード（写真なし）",
+        "description": "米国レジュメでは写真・生年月日・在職状況を記載しません。データを保持したまま非表示にし、US Letter に切り替えます。"
+      },
+      "complianceMode": {
+        "title": "地域別応募規格",
+        "options": {
+          "standard": "標準（A4）",
+          "us-ats": "米国 ATS（写真なし / Letter）",
+          "jp-jis": "日本 JIS（履歴書・3:4 写真 / A4）",
+          "de-din": "ドイツ・DACH（DIN / 3:4 写真）",
+          "fr-cv": "フランス（CV・Alternance / 3:4 写真）",
+          "uk-cv": "英国 CV（写真なし / A4）",
+          "au-resume": "オーストラリア（写真なし / A4）",
+          "sg-resume": "シンガポール（写真任意 / A4）",
+          "ca-resume": "カナダ（写真なし / Letter）"
+        },
+        "descriptions": {
+          "standard": "すべての基本項目を表示し、標準の A4 サイズを使用します。",
+          "us-ats": "米国の雇用機会均等基準に合わせて写真・生年月日・在職状況を隠し、US Letter に切り替えます。",
+          "jp-jis": "厚生労働省履歴書様式例に合わせて A4・40×30mm写真枠・性別任意・和暦西暦統一・学歴自動計算を有効化します（旧JIS互換も切替可）。",
+          "de-din": "DACH 圏の A4・MM/YYYY・3:4 写真規格に切り替え、出生地・国籍・Anschreiben 結合に対応します。",
+          "fr-cv": "フランスの A4・MM/YYYY・3:4 写真規格に切り替え、Permis・Alternance 欄と志望動機書結合に対応します。",
+          "uk-cv": "A4サイズ・写真非表示・英国2ページCV規格に最適化します。",
+          "au-resume": "A4サイズ・写真非表示・オーストラリア企業向けに最適化します。",
+          "sg-resume": "A4サイズ・写真非表示・シンガポール就労ビザ（PR/EP/S Pass）を明記できます。",
+          "ca-resume": "US Letter・写真および機微項目を非表示にしカナダATS規格に準拠します。"
+        }
+      },
+      "regionalFields": {
+        "title": "地域別専用フィールド",
+        "fields": {
+          "furigana": {
+            "label": "ふりがな",
+            "placeholder": "例：サトウ ケンタ"
+          },
+          "nearestStation": {
+            "label": "最寄り駅",
+            "placeholder": "例：渋谷駅（JR山手線）"
+          },
+          "commuteTime": {
+            "label": "通勤時間",
+            "placeholder": "例：約35分"
+          },
+          "dependentsCount": {
+            "label": "扶養家族数（配偶者を除く）",
+            "placeholder": "例：0人"
+          },
+          "hasSpouse": {
+            "label": "配偶者",
+            "placeholder": "例：無 / 有"
+          },
+          "birthPlace": {
+            "label": "出生地 (Geburtsort)",
+            "placeholder": "例：Augsburg"
+          },
+          "nationality": {
+            "label": "国籍 (Staatsangehörigkeit)",
+            "placeholder": "例：Deutsch"
+          },
+          "drivingLicense": {
+            "label": "運転免許 (Permis / Mobilité)",
+            "placeholder": "例：Permis B"
+          },
+          "alternanceRhythm": {
+            "label": "Alternance リズム",
+            "placeholder": "例：Alternance : 3 sem. / 1 sem."
+          },
+          "targetCompany": {
+            "label": "応募先企業名（カバーレター用）",
+            "placeholder": "例：株式会社ミライテック / Mistral Mobile"
+          },
+          "salaryExpectation": {
+            "label": "希望年収 (Gehaltsvorstellung)",
+            "placeholder": "例：72.000 € brutto/Jahr"
+          },
+          "earliestStartDate": {
+            "label": "入社可能時期・退職予告期間",
+            "placeholder": "例：即日可能 / ab sofort / 3か月前通知"
+          },
+          "workAuthorization": {
+            "label": "就労ビザ・在留資格",
+            "placeholder": "例：US Citizen / Green Card / H-1B / OPT"
+          }
+        }
+      },
+      "basicField": "基本項目",
+      "customField": "カスタム項目",
+      "layout": "配置",
+      "customFields": {
+        "placeholders": {
+          "label": "項目名",
+          "value": "内容"
+        },
+        "displayLabel": "項目名を表示",
+        "addButton": "カスタム項目を追加"
+      },
+      "basicFields": {
+        "name": "氏名",
+        "title": "希望職種・肩書",
+        "email": "メールアドレス",
+        "phone": "電話番号",
+        "website": "Webサイト",
+        "location": "現住所",
+        "birthDate": "生年月日",
+        "employementStatus": "在職状況",
+        "workAuthorization": "就労資格",
+        "languagesLabel": "語学スキル"
+      },
+      "fieldVisibility": {
+        "show": "表示",
+        "hide": "非表示"
+      },
+      "githubContributions": "GitHub コントリビューション",
+      "layoutCenter": "中央",
+      "layoutLeft": "左寄せ",
+      "layoutRight": "右寄せ",
+      "placeholders": {
+        "field": "{field}を入力",
+        "githubToken": "GitHub アクセストークンを入力",
+        "githubUsername": "GitHub ユーザー名を入力"
+      },
+      "align": {
+        "left": "左揃え",
+        "center": "中央揃え",
+        "right": "右揃え"
+      },
+      "atsGuardrail": {
+        "title": "現在のレイアウトは米国 ATS 解析に影響する可能性があります",
+        "description": "2カラムや地域特化レイアウトでは採用管理システム（ATS）の読み取り順が崩れる場合があります。単一カラムの ATS 対応テンプレートを推奨します。",
+        "switchClassic": "ATS クラシックに切替",
+        "openAudit": "ATS・JD チェックを開く"
+      },
+      "signature": {
+        "title": "手書き署名 (Unterschrift)",
+        "description": "署名を手書きまたはアップロードし、ドイツ版 Lebenslauf / Anschreiben の末尾に自動配置します。",
+        "save": "署名を保存",
+        "clear": "クリア",
+        "upload": "画像をアップロード",
+        "remove": "削除"
+      },
+      "coverLetter": {
+        "titleDe": "ドイツ語カバーレター本文 (DIN 5008)",
+        "titleFr": "フランス語志望動機書本文 (Lettre)",
+        "description": "空欄時は履歴書データから自動生成します。自由編集や JD に合わせた AI 生成も可能です。",
+        "subjectLabel": "件名",
+        "subjectPlaceholderDe": "空欄で Betreff を自動設定",
+        "subjectPlaceholderFr": "空欄で Objet を自動設定",
+        "salutationLabel": "頭語・挨拶",
+        "salutationPlaceholderDe": "Sehr geehrte Damen und Herren,",
+        "salutationPlaceholderFr": "Madame, Monsieur,",
+        "bodyLabel": "本文（空行で段落区切り）",
+        "bodyPlaceholder": "本文を入力するか、「デフォルト下書きを挿入」/「AI で JD から生成」を選択...",
+        "insertDraft": "デフォルト下書きを挿入",
+        "resetAuto": "自動生成に戻す",
+        "draftInserted": "デフォルト下書きを挿入しました",
+        "resetDone": "自動生成モードに戻しました",
+        "aiButton": "AI で JD から生成",
+        "aiDialogTitle": "AI カバーレター生成",
+        "aiDialogDesc": "履歴書の事実と求人票（JD）に基づき、自然な送付状本文を作成します。",
+        "jdLabel": "求人票 JD（任意）",
+        "jdPlaceholder": "求人票の職務内容・必須要件を貼り付け...",
+        "previewLabel": "生成された本文（編集可能）",
+        "generating": "生成中...",
+        "generateAction": "下書きを生成",
+        "applyAction": "カバーレターに反映",
+        "aiApplied": "カバーレター本文を反映しました",
+        "emptyResume": "履歴書が空です。先に職歴や自己PRを入力してください。",
+        "titleEn": "英文カバーレター（履歴書連動）",
+        "titleJp": "志望動機・添え状（履歴書データ連動）",
+        "subjectPlaceholderJp": "空欄の場合は「応募書類の送付について」を自動使用",
+        "subjectPlaceholderEn": "応募職種に関する件名（例：Application for Software Engineer）",
+        "salutationPlaceholderJp": "採用ご担当者様",
+        "salutationPlaceholderEn": "Dear Hiring Manager,"
+      },
+      "languages": {
+        "title": "語学スキル (CEFR)",
+        "description": "CEFR レベル（A1〜C2 / ネイティブ / バイリンガル）で語学力を管理し、欧州・グローバルテンプレートに反映します。",
+        "sectionLabel": "語学",
+        "addButton": "言語を追加",
+        "namePlaceholder": "例：ドイツ語 / 英語 / フランス語",
+        "notePlaceholder": "資格・補足（任意：TOEIC 920 / Goethe C1 など）"
+      },
+      "jpEduCalc": {
+        "title": "学歴（入学・卒業年月）自動計算",
+        "action": "一括入力",
+        "desc": "生年月日（早生まれ対応）から高校・大学の標準的な入学・卒業年月を自動計算します。",
+        "needBirthDate": "先に生年月日を入力してください。",
+        "highSchoolPlaceholder": "○○高等学校",
+        "universityPlaceholder": "○○大学",
+        "success": "標準学歴タイムラインを追加しました"
+      },
+      "github": {
+        "accessToken": "アクセストークン",
+        "username": "ユーザー名"
+      }
+    },
+    "experiencePanel": {
+      "title": "職務経歴",
+      "addButton": "職歴を追加",
+      "defaultProject": {
+        "company": "テック株式会社",
+        "date": "2020 - 現在",
+        "details": "コアプロダクト開発を担当...",
+        "position": "シニアフロントエンドエンジニア"
+      },
+      "placeholders": {
+        "company": "企業名",
+        "date": "在職期間",
+        "details": "職務内容・実績",
+        "position": "役職・職種"
+      },
+      "addCareerBreakButton": "ブランク期間を追加",
+      "careerBreakDefaults": {
+        "title": "キャリアブレイク（資格取得・移住・家族ケア）",
+        "subtitle": "計画的休養・学習期間",
+        "date": "2024-01 - 2024-12",
+        "details": "<ul><li><p>期間中に専門資格の取得や関連スキルの習得を継続しました。</p></li></ul>"
+      }
+    },
+    "experienceItem": {
+      "labels": {
+        "company": "企業名",
+        "position": "職種・役職",
+        "date": "在籍期間",
+        "details": "業務内容・実績",
+        "tags": "マスター履歴書タグ"
+      },
+      "placeholders": {
+        "company": "企業名を入力",
+        "position": "例：iOS エンジニア",
+        "date": "例：2021-04 - 現在",
+        "details": "担当業務や成果を箇条書きで記入",
+        "tags": "例：Backend, Leadership, Cloud（カンマ区切り）"
+      },
+      "buttons": {
+        "edit": "編集",
+        "save": "保存",
+        "cancel": "キャンセル",
+        "delete": "削除"
+      },
+      "visibility": {
+        "show": "表示",
+        "hide": "非表示"
+      },
+      "untitled": "未入力の企業"
+    },
+    "projectPanel": {
+      "title": "プロジェクト実績",
+      "addButton": "プロジェクトを追加",
+      "defaultProject": {
+        "date": "2023.01 - 2023.06",
+        "description": "プロジェクト概要",
+        "name": "個人プロジェクト",
+        "role": "担当役割",
+        "technologies": "技術スタック"
+      },
+      "placeholders": {
+        "date": "プロジェクト期間",
+        "description": "背景と目的を簡潔に記述",
+        "link": "プロジェクトリンク",
+        "name": "プロジェクト名",
+        "role": "担当役割と業務内容",
+        "technologies": "使用した技術とツール"
+      }
+    },
+    "projectItem": {
+      "labels": {
+        "name": "プロジェクト名",
+        "role": "役割",
+        "date": "期間",
+        "description": "概要・成果",
+        "link": "リンク",
+        "linkLabel": "表示テキスト",
+        "technologies": "技術スタック"
+      },
+      "buttons": {
+        "edit": "編集",
+        "save": "保存",
+        "cancel": "キャンセル",
+        "delete": "削除"
+      },
+      "visibility": {
+        "show": "表示",
+        "hide": "非表示"
+      },
+      "hints": {
+        "linkLabel": "表示テキストが空の場合、ドメインまたは完全な URL が自動表示されます。http:// と https:// のみ対応しています。"
+      },
+      "placeholders": {
+        "date": "プロジェクト期間",
+        "description": "背景と目的を簡潔に記述",
+        "link": "プロジェクトリンク",
+        "linkLabel": "表示テキスト",
+        "name": "プロジェクト名を入力",
+        "role": "担当役割",
+        "technologies": "使用した技術とツール"
+      },
+      "untitled": "無題のプロジェクト"
+    },
+    "educationPanel": {
+      "title": "学歴",
+      "addButton": "学歴を追加",
+      "defaultProject": {
+        "date": "2020.09 - 2024.06",
+        "degree": "学位",
+        "major": "専攻",
+        "school": "学校名"
+      },
+      "placeholders": {
+        "date": "在籍期間を入力",
+        "degree": "学位を選択",
+        "major": "専攻を入力",
+        "school": "学校名を入力"
+      }
+    },
+    "educationItem": {
+      "labels": {
+        "school": "学校名",
+        "degree": "学位",
+        "major": "学部・専攻",
+        "date": "在学期間",
+        "description": "詳細",
+        "gpa": "GPA",
+        "startDate": "入学年月",
+        "endDate": "卒業年月",
+        "location": "所在地"
+      },
+      "buttons": {
+        "edit": "編集",
+        "save": "保存",
+        "cancel": "キャンセル",
+        "delete": "削除"
+      },
+      "visibility": {
+        "show": "表示",
+        "hide": "非表示"
+      },
+      "placeholders": {
+        "date": "在籍期間を入力",
+        "degree": "学位を選択",
+        "description": "専攻内容や実績を入力",
+        "gpa": "GPA を入力",
+        "location": "所在地を入力",
+        "major": "専攻を入力",
+        "school": "学校名を入力"
+      },
+      "untitled": "未入力の学校"
+    },
+    "certificatesPanel": {
+      "title": "証明書・添付書類",
+      "addButton": "証明書画像を追加",
+      "tips": "資格証明書や卒業証明書の画像をアップロードまたは貼り付け (Cmd/Ctrl+V) できます。",
+      "width": "幅 (%)",
+      "delete": "削除",
+      "empty": "画像がありません。証明書画像をアップロードまたは貼り付けてください。",
+      "formatError": "対応していないファイル形式です",
+      "uploadError": "アップロードに失敗しました"
+    },
+    "logoUploader": {
+      "applyUrl": "画像 URL を適用",
+      "close": "閉じる",
+      "config": {
+        "aspectRatio": "縦横比",
+        "borderRadius": "角丸",
+        "borderRadiusOptions": {
+          "custom": "カスタム",
+          "customPlaceholder": "角丸を入力",
+          "full": "円形",
+          "medium": "中",
+          "none": "なし"
+        },
+        "heightPlaceholder": "高さ",
+        "ratios": {
+          "custom": "カスタム"
+        },
+        "size": "サイズ",
+        "widthPlaceholder": "幅"
+      },
+      "dragHint": "画像をここにドラッグ＆ドロップしてアップロード",
+      "drawerTitle": "ロゴ設定",
+      "hide": "ロゴを隠す",
+      "invalidUrl": "画像 URL が無効またはアクセスできません",
+      "label": "ロゴ",
+      "loading": "画像を読み込み中…",
+      "remove": "ロゴを削除",
+      "schoolSearch": {
+        "empty": "一致する学校が見つかりません。正式名称を試すか画像をアップロードしてください。",
+        "enterName": "2文字以上入力して検索してください。",
+        "error": "学校ロゴ検索が利用できません。再試行するか画像をアップロードしてください。",
+        "hint": "University Logos のロゴを使用できます。候補を選ぶか独自の画像をアップロードしてください。",
+        "loading": "学校を検索中…",
+        "next": "次へ",
+        "open": "学校ロゴを検索",
+        "page": "{page} ページ",
+        "pagination": "学校検索ページ",
+        "placeholder": "学校名（英語または中国語）",
+        "previous": "前へ",
+        "results": "学校ロゴ検索結果",
+        "retry": "再検索",
+        "select": "{name} のロゴを使用",
+        "source": "出典",
+        "sourceFor": "{name} のロゴ出典を見る",
+        "title": "学校を検索"
+      },
+      "show": "ロゴを表示",
+      "sizeLimit": "画像サイズは 2MB 以下にしてください",
+      "typeLimit": "画像ファイルのみ対応しています",
+      "uploadError": "画像のアップロードに失敗しました",
+      "uploadFile": "画像をアップロード",
+      "uploadTitle": "画像 URL",
+      "urlPlaceholder": "画像 URL を入力"
+    },
+    "publicationsPanel": {
+      "add": "論文を追加",
+      "addFirst": "最初の論文を追加",
+      "authorsHint": "著者名を順にカンマ・セミコロン・改行で区切って入力。共同筆頭著者には * を付けてください。",
+      "clearHighlight": "強調を解除",
+      "collapse": "折りたたむ",
+      "delete": "論文を削除",
+      "emptyDescription": "学術論文・学会発表・プレプリントの著者名、掲載誌情報、リンクを追加できます。",
+      "emptyTitle": "研究成果をまとめましょう",
+      "expand": "展開する",
+      "hide": "非表示にする",
+      "intro": "応募職種に関連する論文や研究実績を記載します。空欄の項目は履歴書に表示されません。",
+      "invalidLink": "有効な URL または DOI を入力してください（例: https://arxiv.org/abs/… や 10.1234/…）",
+      "itemHint": "論文タイトルと掲載情報を追加",
+      "labels": {
+        "authors": "著者",
+        "date": "発表日",
+        "description": "補足（任意）",
+        "highlightedAuthor": "太字にする著者名",
+        "link": "論文リンク / DOI",
+        "status": "公開ステータス",
+        "title": "論文タイトル",
+        "venue": "学会・ジャーナル名"
+      },
+      "moveDown": "下へ移動",
+      "moveUp": "上へ移動",
+      "placeholders": {
+        "authors": "例: Alex Lin*; Jamie Wang*; 佐藤 葵",
+        "description": "例: * 共同筆頭著者。モデル設計と評価実験を主導。",
+        "highlightedAuthor": "例: 佐藤 葵",
+        "link": "https://… または 10.xxxx/…",
+        "title": "例: 低リソース環境におけるマルチモーダル表現学習",
+        "venue": "例: NeurIPS 2025 / IEEE TPAMI"
+      },
+      "reorder": "ドラッグして並べ替え",
+      "selectSelf": "自分を選択",
+      "selectSelfHint": "下の著者名をクリックすると履歴書上で太字表示されます",
+      "selfBadge": "本人",
+      "show": "表示する",
+      "statuses": {
+        "accepted": "採択済み",
+        "none": "表示しない",
+        "preprint": "プレプリント",
+        "published": "発表済み",
+        "submitted": "投稿中"
+      },
+      "untitled": "無題の論文"
+    },
+    "page": {
+      "outline": "セクション一覧",
+      "editSection": "セクションを編集",
+      "clickToEditHint": "プレビュー上の項目をクリックして編集できます",
+      "sectionsAndStyle": "セクションとスタイル",
+      "closePanel": "パネルを閉じる"
+    },
+    "mobile": {
+      "basicInfo": "基本情報",
+      "editSection": "セクションを編集",
+      "tabs": {
+        "content": "内容",
+        "style": "スタイル",
+        "preview": "プレビュー"
+      }
+    },
+    "customPanel": {
+      "add": "追加",
+      "untitled": "無題の項目",
+      "labels": {
+        "title": "タイトル",
+        "subtitle": "サブタイトル",
+        "dateRange": "期間",
+        "description": "詳細説明"
+      },
+      "placeholders": {
+        "title": "タイトルを入力",
+        "subtitle": "サブタイトルを入力",
+        "dateRange": "例：2023.01 - 2024.01",
+        "description": "詳細を入力してください..."
+      }
+    },
+    "editorHeader": {
+      "untitled": "無題の履歴書",
+      "titlePlaceholder": "履歴書名"
+    },
+    "editPanel": {
+      "focusHint": "テキスト部分をクリックして編集できます"
+    },
+    "skillPanel": {
+      "placeholder": "スキルや専門分野などを記入..."
+    },
+    "selfEvaluationPanel": {
+      "placeholder": "自己PRや強みを記入..."
+    },
+    "multiTab": {
+      "syncedMessage": "別のタブでこの履歴書が更新されました。最新の保存内容を同期しました。",
+      "mergedMessage": "別のタブでの更新を検出しました。別タブの保存内容を保持したまま現在の編集を統合しました。",
+      "conflictMessage": "複数タブの編集競合：別タブに新しい保存内容があります。データ消失を防ぐため上書きを停止しました。",
+      "useLatest": "別タブの最新版を使う",
+      "keepMine": "このタブの内容で上書き",
+      "dismiss": "閉じる"
+    }
+  },
+  "field": {
+    "selectDate": "日付を選択",
+    "enterYear": "年を入力",
+    "toPresent": "現在"
+  },
+  "templates": {
+    "switchTemplate": "テンプレート切替"
+  },
+  "aiPolishDialog": {
+    "button": {
+      "apply": "内容を適用",
+      "generating": "生成中...",
+      "regenerate": "再生成",
+      "start": "添削を開始"
+    },
+    "content": {
+      "original": "元の内容",
+      "polished": "添削後の内容"
+    },
+    "customInstructions": "カスタム指示",
+    "customInstructionsPlaceholder": "例：技術用語を適切に使い、定量的な成果を強調、丁寧な表現で…（任意）",
+    "description": {
+      "finished": "添削が完了しました。結果をご確認ください。",
+      "polishing": "内容を添削しています...",
+      "ready": "必要に応じて指示を入力し、「添削を開始」をクリックしてください"
+    },
+    "error": {
+      "applied": "添削内容を適用しました",
+      "configRequired": "AI 機能の利用には同期済みの EasyResume iOS Pro メンバーシップが必要です。",
+      "insufficientCredits": "付属の Pro AI クレジット（20回分）を使い切りました（その他の Pro 機能は引き続き利用可能です）。",
+      "invalidApiKey": "クラウド AI 認証に失敗しました。しばらくしてから再試行してください。",
+      "missingApiKey": "AI 機能の利用には同期済みの EasyResume iOS Pro メンバーシップが必要です。",
+      "polishFailed": "添削に失敗しました",
+      "proRequired": "AI 添削・翻訳は iOS Pro 買い切り会員限定です。iOS アプリで Pro を購入後、Apple でサインインしてください。",
+      "rateLimited": "AI のレート制限または利用上限に達しました。しばらくしてからお試しください。",
+      "sessionExpired": "Apple セッションの有効期限が切れました。設定から再度サインインしてください。"
+    },
+    "proCreditsBadge": "Pro 残り {remaining}/{total}",
+    "proCreditsExhaustedNotice": "付属の Pro AI クレジット（20回分）はすべて使用済みです（クラウド同期などその他の Pro 機能は引き続き無期限で利用可能です）。",
+    "proSignInPrompt": "AI 添削・翻訳は EasyResume Pro 限定機能です。iOS 版 Pro を購入済みの場合、Apple でサインインすると 20 回分の共有クラウド AI クレジットを利用できます。",
+    "signInWithApple": "Apple でサインイン",
+    "title": "AI 添削",
+    "usingProCreditsMode": "Pro クラウド AI クレジットを使用中（残り {remaining}/{total}）。",
+    "refreshStatus": "ステータス更新",
+    "modes": {
+      "light": "元の文体を保つ軽推敲",
+      "star": "STAR 形式（未記入は [X%]）",
+      "pivot": "異業種トランスレーター",
+      "pivotRolePlaceholder": "目指す職種・業界（例：IT サポート、PM）"
+    },
+    "guidedQuestions": {
+      "scopePlaceholder": "補足事実：チーム人数・ユーザー規模は？",
+      "outcomePlaceholder": "補足事実：実際の改善率・削減時間・売上は？"
+    },
+    "honestBadge": "ハルシネーション防止・事実厳守",
+    "clicheWarning": "AI定型表現が検出されました：{phrases}。具体的な業務内容や実数へ置き換えてください。",
+    "diffReviewTitle": "行ごとの赤・緑 Diff レビュー",
+    "diffReviewHint": "各項目ごとに採用・手動編集・原文維持を選択できます",
+    "metricFollowUpPrompt": "数値プレースホルダーが含まれます。「編集」からご自身の正確な実績値を入力してください。",
+    "diffAccept": "採用",
+    "diffEdit": "編集",
+    "diffReject": "原文維持"
+  },
+  "aiTranslateDialog": {
+    "cancel": "キャンセル",
+    "cancelTranslating": "停止",
+    "confirm": "英語履歴書のコピーを作成",
+    "description": "現在の履歴書をもとに、志望地域（米国・ドイツ・フランス・日本）の書式・言語に合わせたコピーを作成します（元データは保持）。",
+    "error": {
+      "configRequired": "AI 履歴書翻訳には同期済みの EasyResume iOS Pro メンバーシップが必要です。",
+      "configureButton": "設定へ",
+      "emptyResume": "履歴書が空です。翻訳する前に内容を入力してください。"
+    },
+    "instructionsLabel": "応募職種・希望条件（任意）",
+    "instructionsPlaceholder": "例：北米のシニアバックエンドエンジニア向け、企業名は公式英語表記を維持…",
+    "title": "米国式英語履歴書に翻訳",
+    "toast": {
+      "success": "米国式英語の履歴書コピーを作成しました"
+    },
+    "translating": "翻訳・推敲中...",
+    "trigger": "AI 多言語翻訳",
+    "usAtsDesc": "顔写真・生年月日・就業状況を自動で非表示にし、US Letter（8.5 × 11 インチ）および MMM YYYY 日付形式に切り替えます。",
+    "usAtsLabel": "米国 ATS モードを適用（写真なし・推奨）",
+    "targetLabel": "対象市場と言語",
+    "targets": {
+      "en-us": "アメリカ — English (US ATS)",
+      "de-de": "ドイツ / DACH — Deutsch (DIN Lebenslauf)",
+      "fr-fr": "フランス — Français (CV Moderne)",
+      "ja-jp": "日本 — 日本語 (JIS 履歴書)"
+    },
+    "targetComplianceDesc": {
+      "en-us": "米国 ATS 準拠を適用（写真・生年月日非表示、US Letter、クラシック単一カラム、MMM YYYY）。",
+      "de-de": "ドイツ DIN 準拠を適用（Lebenslauf、3:4 写真、A4、MM/YYYY）。",
+      "fr-fr": "フランス CV 準拠を適用（CV Moderne、3:4 写真、A4、MM/YYYY）。",
+      "ja-jp": "日本 JIS 準拠を適用（JIS 履歴書、3:4 写真、A4、YYYY/MM）。"
+    },
+    "privacyNote": "職歴・学歴・スキルをProクレジットでクラウドAIに送信します。氏名・メール・電話番号・写真・個人リンクは送信前に除外し、端末側で復元します。"
+  },
+  "faqDialog": {
+    "description": "EasyResume エディタのよくある質問と解決方法。",
+    "items": {
+      "browser-compatibility": {
+        "answer": "最適なレイアウトと PDF 書き出し体験のため、最新版の Chrome または Edge のご利用を推奨します。古いブラウザでは表示が崩れる場合があります。",
+        "question": "推奨ブラウザはどれですか？"
+      },
+      "drag-and-drop": {
+        "answer": "左側の編集パネルにある「レイアウト」設定で、セクションカードの左端にあるドラッグハンドル（6点アイコン）にカーソルを合わせ、ドラッグして履歴書セクションの順番を並べ替えられます。",
+        "question": "ドラッグ＆ドロップでセクションを並べ替えるには？"
+      },
+      "export-failure": {
+        "answer": "1. 互換性の高い Google Chrome の最新版をご利用ください。\n2. 失敗する場合は、シークレットモードで拡張機能の影響を除外してお試しください。\n3. または書き出しメニューの「印刷 / PDF」から印刷ダイアログで「PDF として保存」を選択してください。",
+        "question": "書き出しが失敗したりレイアウトが崩れる場合は？"
+      },
+      "export-methods": {
+        "answer": "• 標準 PDF：高精度レンダリングサービスを使用します。正式な応募書類や印刷・保管に最適です。\n\n• 縦長 PDF（1ページ）：履歴書を 1 枚の長い画像 PDF として出力します。オンライン閲覧や共有向けで、印刷やテキスト選択・ATS 解析には非推奨です。\n\n• PNG（縦長画像）：履歴書を 1 枚の画像として保存します。スマホ確認やポートフォリオ掲載向けです。\n\n• 印刷 / PDF：ブラウザの印刷機能を使って PDF 保存します。通常出力が使えない場合や余白を手動調整したい場合に便利です。\n\n• JSON ファイル：復元や他端末への移行用のバックアップデータを書き出します。\n\n• Markdown：他ツールでも再利用しやすいプレーンテキスト形式で出力します。",
+        "question": "どの書き出し形式を選ぶべきですか？"
+      }
+    },
+    "title": "よくある質問（FAQ）"
+  },
+  "grammarCheck": {
+    "accept": "適用",
+    "applied_success": "修正を適用しました",
+    "apply_error": "対象テキストが見つからず自動適用できませんでした",
+    "description": "{count} 件の修正提案が見つかりました",
+    "error_point": "指摘箇所",
+    "exit": "終了",
+    "found_issues": "{count} 件の指摘",
+    "ignore": "無視",
+    "no_errors_desc": "文法や表記の誤りは見つかりませんでした。",
+    "no_errors_title": "問題ありません！",
+    "original": "元の文",
+    "punctuation": "句読点・記号",
+    "reason": "理由",
+    "spelling": "表記・誤字",
+    "suggestion": "修正案",
+    "title": "AI 文法チェック",
+    "errors": {
+      "modelRequired": "先に AI 設定で文章アシスタントモデルを選択してください",
+      "invalidAuth": "APIキーまたはモデルIDが正しくありません",
+      "noErrors": "文法エラーは見つかりませんでした",
+      "parseFailed": "AIレスポンスの解析に失敗しました",
+      "requestFailed": "文章チェックのリクエストに失敗しました。通信環境をご確認のうえ再試行してください。",
+      "invalidPayload": "文章チェックの応答形式を解析できませんでした。"
+    }
+  },
+  "iconSelector": {
+    "all": "すべて",
+    "categories": {
+      "achievements": "実績",
+      "education": "学歴",
+      "experience": "職歴",
+      "hobbies": "趣味",
+      "languages": "言語",
+      "others": "その他",
+      "personal": "個人情報",
+      "projects": "プロジェクト",
+      "skills": "スキル",
+      "social": "SNS"
+    },
+    "icons": {
+      "address": "住所",
+      "art": "アート",
+      "bookmark": "ブックマーク",
+      "branch": "ブランチ",
+      "communication": "コミュニケーション",
+      "company": "企業",
+      "database": "データベース",
+      "dateRange": "期間",
+      "education": "学歴",
+      "email": "メール",
+      "facebook": "Facebook",
+      "filter": "フィルター",
+      "flag": "フラグ",
+      "idea": "アイデア",
+      "instagram": "Instagram",
+      "interest": "関心",
+      "language": "言語",
+      "library": "ライブラリ",
+      "link": "リンク",
+      "linkedin": "LinkedIn",
+      "major": "専攻",
+      "medal": "メダル",
+      "mobile": "携帯",
+      "music": "音楽",
+      "office": "オフィス",
+      "phone": "電話",
+      "photography": "写真",
+      "profile": "プロフィール",
+      "programming": "プログラミング",
+      "project": "プロジェクト",
+      "release": "リリース",
+      "review": "レビュー",
+      "salary": "希望給与",
+      "scholarship": "奨学金",
+      "school": "学校",
+      "search": "検索",
+      "send": "送信",
+      "settings": "設定",
+      "share": "共有",
+      "skill": "スキル",
+      "speaking": "スピーキング",
+      "star": "スター",
+      "system": "システム",
+      "target": "目標",
+      "techStack": "技術スタック",
+      "terminal": "ターミナル",
+      "thumbsUp": "いいね",
+      "trophy": "トロフィー",
+      "twitter": "Twitter",
+      "user": "ユーザー",
+      "website": "Webサイト",
+      "work": "職務",
+      "workTime": "勤務時間"
+    },
+    "noMatchingIcons": "一致するアイコンが見つかりません",
+    "searchPlaceholder": "アイコンを検索...",
+    "selectOtherCategory": "別のカテゴリをお選びください",
+    "tryOtherKeywords": "別のキーワードで検索してください"
+  },
+  "photoConfig": {
+    "actions": {
+      "cancel": "キャンセル",
+      "close": "閉じる",
+      "removePhoto": "写真を削除",
+      "reset": "リセット"
+    },
+    "config": {
+      "aspectRatio": "縦横比",
+      "border-radius": "角丸",
+      "borderRadius": {
+        "custom": "カスタム",
+        "customPlaceholder": "角丸の値を入力",
+        "full": "円形",
+        "medium": "中",
+        "none": "なし"
+      },
+      "height": "高さ",
+      "heightPlaceholder": "高さ",
+      "ratios": {
+        "16:9": "16:9 ワイド",
+        "1:1": "1:1 正方形",
+        "3:4": "3:4 証明写真",
+        "4:3": "4:3 横長",
+        "custom": "カスタム"
+      },
+      "size": "サイズ",
+      "width": "幅",
+      "widthPlaceholder": "幅"
+    },
+    "description": "履歴書の証明写真を調整します",
+    "title": "写真設定",
+    "upload": {
+      "dragHint": "画像をドラッグ＆ドロップまたはクリックしてアップロード",
+      "invalidUrl": "画像 URL が無効またはアクセスできません。別のリンクをお試しください",
+      "loadError": "画像の読み込みに失敗しました",
+      "sizeLimit": "画像サイズは 2MB 以下にしてください",
+      "timeout": "読み込みがタイムアウトしました",
+      "title": "画像 URL",
+      "typeLimit": "画像ファイルをアップロードしてください",
+      "urlPlaceholder": "画像 URL を入力",
+      "error": "画像のアップロードに失敗しました。もう一度お試しください。"
+    },
+    "url": {
+      "invalidError": "画像URLが無効またはアクセスできません。別のURLをお試しください。"
+    },
+    "cropTool": {
+      "title": "証明写真ローカル切り抜き・背景色変更",
+      "zoom": "拡大",
+      "panX": "左右位置",
+      "panY": "上下位置",
+      "background": "ローカル背景色変更（サーバー送信なし）",
+      "bgOriginal": "元の背景",
+      "bgWhite": "白",
+      "bgBlue": "薄青",
+      "bgGray": "薄グレー",
+      "applyButton": "切り抜き・背景をローカル適用",
+      "applied": "証明写真をローカルで更新しました"
+    }
+  },
+  "richEditor": {
+    "aiPolish": "AI 添削",
+    "alignCenter": "中央揃え",
+    "alignJustify": "両端揃え",
+    "alignLeft": "左揃え",
+    "alignRight": "右揃え",
+    "backgroundColor": "背景色",
+    "bold": "太字",
+    "bulletList": "箇条書き",
+    "colors": {
+      "black": "黒",
+      "blue": "青",
+      "cyan": "シアン",
+      "darkGray": "ダークグレー",
+      "gray": "グレー",
+      "green": "緑",
+      "lightBlue": "水色",
+      "magenta": "マゼンタ",
+      "orange": "オレンジ",
+      "orangeYellow": "山吹色",
+      "pink": "ピンク",
+      "purple": "紫",
+      "red": "赤",
+      "yellow": "黄",
+      "yellowGreen": "黄緑"
+    },
+    "continueNumbering": "前の番号を継続",
+    "fontSize": "本文フォントサイズ",
+    "fontSizeDefault": "デフォルト",
+    "fontSizeMixed": "混在",
+    "fontSizeReset": "デフォルトに戻す",
+    "fontSizeSelectText": "先に本文テキストを選択してください",
+    "heading1": "見出し 1",
+    "heading2": "見出し 2",
+    "heading3": "見出し 3",
+    "italic": "斜体",
+    "link": "リンク",
+    "linkApply": "適用",
+    "linkInvalid": "有効な URL を入力してください",
+    "linkPlaceholder": "URL を入力（例: https://example.com）",
+    "linkRemove": "解除",
+    "listNumbering": "番号付きリストの連番設定",
+    "orderedList": "番号付きリスト",
+    "paragraph": "段落",
+    "redo": "やり直す",
+    "restartNumbering": "1 から振り直す",
+    "textColor": "文字色",
+    "underline": "下線",
+    "undo": "元に戻す"
+  },
+  "themeModal": {
+    "delete": {
+      "cancelText": "キャンセル",
+      "confirmText": "削除",
+      "description": "「{title}」を削除してもよろしいですか？",
+      "title": "削除の確認"
+    }
+  },
+  "atsCheckDialog": {
+    "trigger": "ATS チェック",
+    "title": "米国 ATS 適合性・JD キーワード診断",
+    "description": "単一カラム ATS 対応、US Letter・写真非表示コンプライアンス、JD キーワード一致率を確認します。",
+    "overallScore": "総合 ATS スコア",
+    "structuralScore": "構造・コンプライアンス",
+    "keywordScore": "JD キーワード一致率",
+    "checklistTitle": "ATS チェックリスト",
+    "jdLabel": "求人票 (JD) を貼り付けてキーワード比較",
+    "jdPlaceholder": "英語・ドイツ語・フランス語の求人票を貼り付けて不足キーワードを確認...",
+    "missingKeywords": "不足している JD キーワード ({count})",
+    "matchedKeywords": "一致したキーワード ({count})",
+    "fix": {
+      "switchToClassic": "クラシックに切替",
+      "applyUsAts": "米国 ATS を適用"
+    },
+    "checks": {
+      "singleColumnTemplate": {
+        "title": "単一カラム ATS テンプレート",
+        "pass": "単一カラム構成で ATS 解析に適しています。",
+        "warn": "単一カラムの ATS テンプレートへの切替を推奨します。",
+        "fail": "2カラムまたは地域専用レイアウトは ATS の読み取り順を乱す恐れがあります。"
+      },
+      "paperSizeLetter": {
+        "title": "US Letter 用紙サイズ",
+        "pass": "US Letter（8.5 × 11 インチ）に設定されています。",
+        "warn": "米国・カナダ向け応募では US Letter サイズが推奨されます。",
+        "fail": "用紙サイズが US Letter ではありません。"
+      },
+      "paperSizeA4": {
+        "title": "A4 用紙サイズ",
+        "pass": "A4（210 × 297 mm）に設定されています（英・欧・豪・日本標準）。北米向けは US-ATS モードで US Letter に切替できます。",
+        "warn": "英国・欧州・豪州・日本向け応募では A4 サイズが推奨されます。",
+        "fail": "用紙サイズが A4 ではありません。"
+      },
+      "noPhoto": {
+        "title": "顔写真の非表示",
+        "pass": "写真は非表示で、米・加・英の差別禁止基準に準拠しています。",
+        "warn": "北米・英国向けでは顔写真を非表示にしてください。",
+        "fail": "現在写真が表示されています。米国 ATS では省略が必要です。"
+      },
+      "noSensitiveFields": {
+        "title": "生年月日・就業状況の非表示",
+        "pass": "生年月日と就業・婚姻状況は非表示です。",
+        "warn": "北米向けでは生年月日・属性項目を非表示にしてください。",
+        "fail": "生年月日または状況欄が表示されています。"
+      },
+      "contactComplete": {
+        "title": "基本連絡先の入力完了",
+        "pass": "メール・電話・所在地が揃っています。",
+        "warn": "メール・電話番号・都市名を入力してください。",
+        "fail": "必須の連絡先が不足しています。"
+      },
+      "quantifiedImpact": {
+        "title": "成果の数値化",
+        "pass": "実績に十分な数値指標（%、金額、規模など）が含まれています。",
+        "warn": "職歴・プロジェクトに数値指標（%、削減時間など）を追加してください。",
+        "fail": "定量的な数値指標が見つかりません。"
+      },
+      "actionVerbs": {
+        "title": "アクション動詞での記述",
+        "pass": "職務経歴の箇条書きが強いアクション動詞で始まっています。",
+        "warn": "受け身表現を避け、強いアクション動詞（Architected, Built など）で書き始めてください。",
+        "fail": "弱い表現または受動的な書き出しが多く含まれています。"
+      }
+    },
+    "overAlignedTitle": "求人票の過度な丸写し警告",
+    "overAlignedDesc": "求人票とほぼ一致する表現は採用担当者から AI 生成と疑われやすいため、自然な表現を保ってください。",
+    "headlineGapTitle": "職種タイトル整合のヒント",
+    "headlineGapDesc": "現在の肩書きに「{targetTitle}」が含まれていません。事実に基づく併記（例：希望職種 / 現職種）を検討してください。",
+    "deAiCountLabel": "AI定型表現",
+    "tabs": {
+      "audit": "ATS・JD照合",
+      "recruiter": "10秒採用診断・脱AI感",
+      "rawText": "ATS抽出テキスト"
+    },
+    "synonymAlertTitle": "表記ゆれアラート（{count} 件）",
+    "synonymAlertItem": "募集要項は「{jdTerm}」ですが、経歴書は「{foundAlias}」です。正確な表記の併記をおすすめします。",
+    "recruiterScanTitle": "採用担当者 10秒スキャン評価",
+    "deAiSectionTitle": "AI定型表現（AI臭さ）チェック",
+    "deAiClean": "自然な表現です — 定型的なAIフレーズは検出されませんでした。",
+    "deAiSuggestionPrefix": "改善案",
+    "rawTextHint": "ATSパーサーが実際に読み取るテキスト順序：",
+    "copyRawText": "テキストをコピー",
+    "rawTextCopied": "抽出テキストをコピーしました",
+    "rawTextCopyFailed": "コピーに失敗しました",
+    "rawTextEmpty": "抽出可能なテキストがありません。",
+    "recruiterScan": {
+      "structurePass": {
+        "title": "上から下への明快なスキャン導線",
+        "detail": "単一カラムの読み順により、採用担当者が10秒以内に見出し・職種・実績数値を把握できます。"
+      },
+      "structureWarn": {
+        "title": "複数カラムによる視線分散",
+        "detail": "2カラム構成は速読やATS解析時に日付・職種名が分散しやすくなります。"
+      },
+      "impactPass": {
+        "title": "定量実績の密度（{matched}/{total}）",
+        "detail": "具体的な数値（%・金額・規模・遅延改善など）の割合が高く、10秒スキャンで強い印象を与えます。"
+      },
+      "impactWarn": {
+        "title": "定量実績の密度（{matched}/{total}）",
+        "detail": "上位3つの職務要点に実際の規模や改善数値（%・ユーザー数・削減時間など）を追加しましょう（架空の数値はNG）。"
+      },
+      "deAiPass": {
+        "title": "自然な表現（AI定型句 0件）",
+        "detail": "採用担当者に敬遠されやすいAI特有の定型表現は検出されませんでした。"
+      },
+      "deAiWarn": {
+        "title": "AI定型表現を{count}件検出",
+        "detail": "抽象的な表現（{phrases}）を具体的な名詞と成果に置き換えましょう。"
+      },
+      "readabilityPass": {
+        "title": "簡潔な箇条書きの長さ",
+        "detail": "各項目が1〜2行に収まっており、採用担当者が素早く確認できます。"
+      },
+      "readabilityWarn": {
+        "title": "長文すぎる箇条書きが{count}件あります",
+        "detail": "180文字を超える項目は1〜2行の簡潔な成果表現に整理しましょう。"
+      }
+    },
+    "parserDiagnostics": {
+      "title": "ATS解析診断",
+      "tenureLabel": "推定職務年数",
+      "tenureYears": "{years}年",
+      "unparseableDatesLabel": "解析不能な日付",
+      "unparseableDatesWarn": "YYYY-MM - YYYY-MM形式を推奨",
+      "emDashLabel": "全角ダッシュ（—）",
+      "emDashWarn": "通常のハイフンを推奨",
+      "iconBulletLabel": "アイコン付き箇条書き",
+      "iconBulletWarn": "標準の箇条書きを推奨"
+    }
+  },
+  "footer": {
+    "siteInfoAria": "サイト情報",
+    "languagesAria": "言語設定",
+    "about": "EasyResume について",
+    "privacy": "プライバシーポリシー",
+    "terms": "利用規約",
+    "contact": "お問い合わせ",
+    "templatesTitle": "テンプレート",
+    "allTemplates": "全17テンプレート一覧",
+    "featuresTitle": "主な機能",
+    "allFeatures": "機能一覧",
+    "useCasesTitle": "用途別ガイド",
+    "guidesTitle": "応募書類ガイド",
+    "allGuides": "ガイド一覧",
+    "security": "安全性・データ管理",
+    "tokushoho": "特定商取引法に基づく表記"
+  },
+  "legal": {
+    "contact": "お問い合わせ",
+    "operator": "運営者",
+    "privacy": {
+      "title": "プライバシーポリシー",
+      "paragraphs": [
+        "初期状態では、入力された履歴書・職務経歴書データおよび証明写真はお使いのブラウザ内（localStorage）にのみ保存され、運営サーバーへ送信・保存されません。人材紹介会社・転職エージェント等への第三者提供や営業電話・スカウト自動登録は一切行いません。",
+        "共有PC等でご利用後は、設定画面または安全性ページの「ブラウザ内データを完全削除」ボタンからいつでも端末内の全データを即座に消去できます。",
+        "複数端末での同期を希望し Sign in with Apple でサインインした場合のみ、認証済みご本人だけが読み書きできる行レベルセキュリティ（RLS）保護下の暗号化領域へ同期されます。",
+        "任意のAI添削・翻訳機能を利用する場合、送信前自動マスク機能により氏名・連絡先・企業名を伏せ字化した上で対象文章のみを処理します。入力内容がAIモデルの再学習に使用されることはありません。"
+      ]
+    },
+    "terms": {
+      "title": "利用規約",
+      "paragraphs": [
+        "EasyResume の基本的な履歴書・職務経歴書の作成、テンプレート切替、PDF（A4/A3見開き）・Word(.docx)・送付状・JSON出力は登録不要・無料でご利用いただけます。自動更新されるサブスクリプション課金は一切なく、任意の有料機能も1回払いの買い切り型のみで提供されます。",
+        "提出前には、日付（西暦・和暦の統一）、応募先企業名、AIによる文章提案の内容をご自身で確認し、履歴書 JSON バックアップおよび書き出した PDF を手元に保管してください。"
+      ]
+    }
+  },
+  "seoUi": {
+    "breadcrumbAria": "パンくずリスト",
+    "home": "ホーム",
+    "templates": "テンプレート",
+    "features": "機能",
+    "guides": "ガイド",
+    "faqTitle": "よくある質問",
+    "useTemplateFree": "このテンプレートを無料で使う",
+    "importJson": "Web/iOS JSON を読み込む",
+    "bestFor": "おすすめの用途・職種",
+    "aboutLayout": "レイアウトの特徴",
+    "keyHighlights": "主なポイント",
+    "writingTips": "作成・レイアウトのコツ",
+    "previewCaption": "リアルタイムプレビュー · 厚生労働省様式例・和暦西暦統一 · A4/A3 PDF・Word出力",
+    "moreTemplates": "その他の無料テンプレート",
+    "allTemplatesLink": "全17テンプレートを見る",
+    "whyWorkflow": "この機能のメリット",
+    "howItWorks": "4ステップでかんたん作成",
+    "recommendedTemplates": "あわせておすすめのテンプレート",
+    "browseAllTemplates": "全17テンプレートを見る",
+    "readMinutes": "約 {minutes} 分で読めます",
+    "updatedAt": "更新日: {date}",
+    "authorLabel": "EasyResume 編集部",
+    "guideCtaTitle": "ガイドを見ながら履歴書を作成してみませんか？",
+    "guideCtaDesc": "登録不要・営業電話なしで今すぐ厚生労働省様式例の履歴書や職務経歴書を作成し、そのままPDF出力できます。",
+    "guideCtaButton": "無料で履歴書を作成する",
+    "moreGuides": "関連ガイド"
+  },
+  "notFound": {
+    "title": "ページが見つかりません",
+    "description": "お探しのページは移動した可能性があります。ホームに戻るか、全17種類の無料履歴書テンプレートをご覧ください。",
+    "home": "ホームへ戻る",
+    "templates": "テンプレート一覧"
+  },
+  "importPage": {
+    "loading": "履歴書の下書きをインポートしてエディタを開いています...",
+    "success": "履歴書の下書きをインポートしました",
+    "errorTitle": "下書きをインポートできませんでした",
+    "missingDraft": "リンクに下書きデータ（#draft=...）が含まれていません。",
+    "invalidDraft": "下書きリンクが破損しているか形式が無効です。",
+    "backToResumes": "履歴書一覧に戻る",
+    "confirmTitle": "履歴書の下書きをインポートしますか？",
+    "confirmDescription": "ワークスペースに追加する前に、以下の下書き情報をご確認ください。",
+    "nameLabel": "氏名",
+    "templateLabel": "テンプレート",
+    "sectionsLabel": "セクション数",
+    "unnamedDraft": "無題の履歴書",
+    "confirmButton": "インポートして開く",
+    "cancelButton": "キャンセル"
+  },
+  "dateRangeInput": {
+    "startDate": "開始年月",
+    "endDate": "終了年月",
+    "present": "現在"
+  },
+  "resumeStore": {
+    "untitledItem": "無題の項目",
+    "copySuffix": "コピー",
+    "newResumeTitle": "新しい履歴書"
+  },
+  "githubWidget": {
+    "starOnGitHub": "Star on GitHub",
+    "contributions": "{count} 件のコントリビューション",
+    "loadError": "GitHub のコントリビューションを読み込めませんでした"
+  },
+  "aboutUi": {
+    "home": "ホーム",
+    "brandLabel": "製品名",
+    "openLabel": "開く"
+  },
+  "iosApp": {
+    "navLabel": "iOS アプリ",
+    "footerLabel": "EasyResume iOS アプリをダウンロード",
+    "downloadCta": "App Store でダウンロード",
+    "exportBannerTitle": "スマホでも編集 · EasyResume iOS アプリ",
+    "exportBannerDesc": "JSON 連携や Apple サインイン同期に対応。iPhone・iPad でも履歴書の編集や証明書スキャン、PDF 出力が可能です。",
+    "proGateCta": "iOS アプリで Pro を入手",
+    "pricingCta": "App Store で iOS アプリをダウンロード"
+  },
+  "jpTools": {
+    "editor": {
+      "heading": "日本式 履歴書・職務経歴書設定（厚生労働省様式例対応）",
+      "switchRirekisho": "履歴書を表示",
+      "switchShokumu": "職務経歴書を表示（自動連動）",
+      "calendarLabel": "年号表記（全項目を一括統一）",
+      "calendarSeireki": "西暦（2026年）",
+      "calendarWareki": "和暦（令和8年）",
+      "presetLabel": "履歴書フォーマット種別",
+      "presets": {
+        "mhlw": "厚生労働省様式例（標準・推奨）",
+        "tenshoku": "中途転職（職歴欄広め）",
+        "shinsotsu": "新卒・学生（ゼミ・ガクチカ欄付き）",
+        "arbeit": "アルバイト・パート（A4一枚・希望シフト欄）",
+        "no-photo": "写真不要（外資系・IT・Web応募向け）",
+        "foreigner": "在日外国人向け（在留資格・JLPT欄付き）",
+        "jis-legacy": "旧JIS互換（通勤時間・扶養欄：企業指定時用）"
+      },
+      "shokumuFormatLabel": "職務経歴書の形式（3大形式ワンクリック切替）",
+      "shokumuFormats": {
+        "reverse-chronological": "逆編年体（最新順・中途採用推奨）",
+        "chronological": "編年体（古い順・時系列）",
+        "career": "キャリア式（職種・スキル軸）"
+      },
+      "postalLabel": "郵便番号から住所・ふりがなを自動入力（完全ローカル処理）",
+      "postalPlaceholder": "例: 150-0041（ハイフンなし可）",
+      "postalAction": "自動補完",
+      "postalInvalid": "3桁または7桁の郵便番号を入力してください（例: 150-0041）",
+      "postalFilled": "住所とふりがなを補完しました（{address}）",
+      "furiganaLabel": "ふりがな（氏名・ひらがな）",
+      "furiganaPlaceholder": "例: さとう けんた",
+      "submissionDateLabel": "記入日・提出日（空欄で自動）",
+      "today": "今日",
+      "genderLabel": "性別（記載任意・厚労省様式準拠）",
+      "genderUnset": "記載しない（推奨デフォルト）",
+      "genderMale": "男",
+      "genderFemale": "女",
+      "genderOther": "自由記述",
+      "genderCustomLabel": "性別（自由記述欄）",
+      "genderCustomPlaceholder": "記載したい表現を入力",
+      "addressFuriganaLabel": "現住所ふりがな（ひらがな）",
+      "addressFuriganaPlaceholder": "例: とうきょうとしぶやくじんなん",
+      "targetCompanyLabel": "応募先企業名（社名差し替え忘れ検知・送付状連動）",
+      "targetCompanyPlaceholder": "例: 株式会社〇〇",
+      "altContactSameLabel": "連絡先（現住所以外）を「同上」にする",
+      "altContactFuriganaPlaceholder": "連絡先ふりがな",
+      "altContactLocationPlaceholder": "連絡先住所（現住所以外）",
+      "altContactPhonePlaceholder": "連絡先電話",
+      "altContactEmailPlaceholder": "連絡先E-mail",
+      "motivationLabel": "志望の動機・特技・アピールポイント（履歴書専用）",
+      "motivationPlaceholder": "空欄の場合は「職務要約・自己PR」の内容が表示されます。",
+      "personalRequestsLabel": "本人希望記入欄（編集可能）",
+      "personalRequestsDefault": "貴社規定に従います。",
+      "shokumuSelfPrLabel": "自己PR（職務経歴書の末尾に表示）",
+      "shokumuSelfPrPlaceholder": "再現性のある強み・具体的な実績をPREP法で記載",
+      "seminarLabel": "ゼミ・卒業研究・ガクチカ（新卒テンプレート専用）",
+      "seminarPlaceholder": "例: 情報工学ゼミにて分散システムの遅延改善を研究。",
+      "shiftLabel": "希望勤務曜日・時間帯・開始可能日（アルバイト専用）",
+      "shiftPlaceholder": "例: 週3〜4日（火・木・土・日）／10:00〜18:00／即日勤務可能",
+      "foreignerHeading": "在日外国人向け専用欄（在留資格・語学）",
+      "nationalityPlaceholder": "国籍（例: アメリカ合衆国 / 中国 / ベトナム）",
+      "commonNamePlaceholder": "通称名（任意）",
+      "visaStatusPlaceholder": "在留資格（例: 技術・人文知識・国際業務 / 永住者）",
+      "visaExpiryPlaceholder": "在留期限（例: 2028年10月）",
+      "japaneseLevelPlaceholder": "日本語レベル（例: JLPT N1 / ビジネスレベル）",
+      "visaSponsorPlaceholder": "就労制限・ビザ支援（例: 就労制限なし）",
+      "legacyJisNotice": "旧JIS互換欄（企業から明示指定がある場合のみ入力）",
+      "nearestStationPlaceholder": "最寄り駅（例: 渋谷駅）",
+      "commuteTimePlaceholder": "通勤時間（例: 約35分）",
+      "dependentsPlaceholder": "扶養家族数（配偶者を除く・例: 0人）",
+      "spousePlaceholder": "配偶者（有 / 無）",
+      "companyMismatchTitle": "応募先企業名の不一致を検出しました",
+      "companyMismatchDesc": "志望動機または送付状・カバーレター本文に旧企業名「{found}」が残っています（現在の応募先：「{target}」）。",
+      "companyMismatchReplaceAction": "「{target}」へ一括置換",
+      "companyMismatchFixed": "すべて「{target}」に置換しました"
+    },
+    "gakureki": {
+      "title": "生年月日から学歴（入学・卒業年）を自動計算",
+      "open": "自動計算を開く",
+      "close": "閉じる",
+      "birthDateLabel": "生年月日（早生まれ 1/1〜4/1 自動判定）",
+      "finalLevelLabel": "最終学歴",
+      "levels": {
+        "highschool": "高等学校卒",
+        "vocational2": "専門学校卒（2年制）",
+        "juniorCollege2": "短期大学卒（2年制）",
+        "university4": "大学卒（4年制）",
+        "master2": "大学院修士了（2年制）"
+      },
+      "roninLabel": "浪人年数（0〜5年）",
+      "repeatLabel": "留年・休学年数（0〜5年）",
+      "applyButton": "この年表で学歴を自動入力する",
+      "invalidBirthDate": "生年月日を正しく入力してください",
+      "applied": "学歴年表を自動計算して {count} 件反映しました（学校名を書き換えてください）",
+      "overwriteConfirmMessage": "現在の学歴（{count}件）を上書きします。よろしいですか？",
+      "overwriteConfirmAction": "上書きして反映"
+    },
+    "educationLabels": {
+      "entryLabel": "開始表記（入学・編入など）",
+      "entryPlaceholder": "入学 / 編入",
+      "exitLabel": "終了表記（卒業・卒業見込み・修了など）",
+      "exitPlaceholder": "卒業 / 卒業見込み / 修了 / 在学中 / 中退"
+    },
+    "experienceLabels": {
+      "heading": "日本式 履歴書・職務経歴書 拡張項目（自由編集可）",
+      "entryLabel": "入社表記（入社・入職・採用）",
+      "entryPlaceholder": "入社 / 入職 / 採用",
+      "exitLabel": "退社表記（退社・退職・一身上の都合）",
+      "exitPlaceholder": "退社 / 退職 / 一身上の都合により退職",
+      "employmentType": "雇用形態",
+      "employmentTypePlaceholder": "正社員 / 契約社員 / 業務委託",
+      "employees": "従業員数",
+      "employeesPlaceholder": "例: 180名",
+      "business": "事業内容",
+      "businessPlaceholder": "例: SaaS開発・運営",
+      "capital": "資本金・上場区分（任意）",
+      "capitalPlaceholder": "例: 1億円 / 東証プライム",
+      "techStack": "使用技術・ツール（職務経歴書に表示）",
+      "techStackPlaceholder": "例: TypeScript / React / AWS / PostgreSQL"
+    },
+    "photoCrop": {
+      "title": "証明写真 3:4（縦40×横30mm）トリミング（完全ローカル）",
+      "subtitle": "写真はサーバーに送信されず、ブラウザ内だけで切り抜きます",
+      "selectPhoto": "写真を選ぶ",
+      "emptyHint": "スマホやPCの写真を選んで顔位置をガイドに合わせてください",
+      "zoom": "拡大・縮小",
+      "offsetX": "左右位置",
+      "offsetY": "上下位置",
+      "brightness": "明るさ",
+      "bg": {
+        "white": "白背景",
+        "lightblue": "水色背景",
+        "gray": "グレー",
+        "original": "元画像"
+      },
+      "showGuide": "顔ガイド表示",
+      "hideGuide": "ガイド非表示",
+      "reset": "位置をリセット",
+      "applyToResume": "この証明写真を履歴書に反映",
+      "downloadSingle": "3×4cm 単体保存",
+      "downloadLSize": "L判6連（コンビニ30円印刷用）",
+      "noPhotoError": "先に写真を選択してください",
+      "appliedToast": "3:4（40×30mm）証明写真を履歴書に反映しました",
+      "downloadedSingleToast": "証明写真（40×30mm）を保存しました",
+      "downloadedSheetToast": "L判6連プリント用画像を保存しました（コンビニ写真プリントで約30〜40円）",
+      "loadError": "写真を読み込めませんでした。ローカル画像を選択してください。",
+      "exportError": "ブラウザのセキュリティ制限により書き出せませんでした。ローカル画像をアップロードしてください。"
+    },
+    "aiMask": {
+      "label": "送信前に氏名・連絡先・企業名を自動マスク（プライバシー保護）"
+    },
+    "selfCheck": {
+      "title": "日本式 提出前セルフチェック（誤記・マナー自動点検）",
+      "checks": {
+        "jpRequiredBasics": {
+          "title": "必須基本情報の入力",
+          "pass": "氏名・生年月日・電話・E-mail が揃っています。",
+          "warn": "一部の基本情報が未入力です。",
+          "fail": "必須の基本情報が不足しています。"
+        },
+        "jpCalendarConsistency": {
+          "title": "西暦・和暦の表記統一",
+          "pass": "文書全体の年号表記が統一されています。",
+          "warn": "年号の表記ゆれを確認してください。",
+          "fail": "西暦と和暦が混在しています。どちらかに統一してください。"
+        },
+        "jpNoAbbreviatedCompany": {
+          "title": "会社名の正式表記（(株) 略記チェック）",
+          "pass": "(株)・(有) などの略記は見つかりませんでした。",
+          "warn": "会社名の正式表記を確認してください。",
+          "fail": "「(株)」などの略記が含まれています。「株式会社」と正式名称で記載してください。"
+        },
+        "jpTargetCompanyMismatch": {
+          "title": "社名差し替え忘れチェック",
+          "pass": "応募先企業名と志望動機内の社名に矛盾はありません。",
+          "warn": "応募先企業名の記載を確認してください。",
+          "fail": "志望動機に別の企業名が残っている可能性があります。差し替え忘れを確認してください。"
+        },
+        "jpMhlwCompliance": {
+          "title": "厚生労働省様式例・公正採用チェック",
+          "pass": "最新の厚生労働省様式例に準拠し、不要な個人情報項目を含みません。",
+          "warn": "旧JIS互換モードが選択されています（企業指定時以外は厚労省様式例が推奨です）。",
+          "fail": "厚生労働省の公正採用基準に抵触する項目（出生地など）が含まれています。"
+        },
+        "jpMotivationFilled": {
+          "title": "志望動機・自己PRの文字量",
+          "pass": "十分なボリュームで記載されています。",
+          "warn": "志望動機・自己PRが短めです。具体的なエピソードや数値を加えると説得力が増します。",
+          "fail": "志望動機・自己PRが空欄です。"
+        },
+        "jpNaturalWording": {
+          "title": "定型句・AIっぽさチェック",
+          "pass": "具体的で自然な表現になっています。",
+          "warn": "汎用的な定型表現が複数含まれています。自分の実体験や具体数値に言い換えると採用担当に響きます。",
+          "fail": "テンプレート表現が多すぎます。"
+        }
+      }
+    },
+    "export": {
+      "a3SpreadTitle": "A3/B4 見開き1枚 PDF（コンビニ二つ折り印刷用）",
+      "a3SpreadDesc": "2ページを左右見開き1枚に自動配置。コンビニ複合機で片面印刷して半分に折るだけで提出できます。",
+      "konbiniTitle": "コンビニで20円〜安く印刷する手順（セブン・ファミマ・ローソン）",
+      "konbiniStep1": "まず上のボタンから無料でPDFをスマホ／PCに保存してください（内蔵高額プリント380〜500円は不要です）。",
+      "konbiniStep2": "セブン-イレブンは「かんたんnetprint（登録不要）」、ファミマ・ローソンは「ネットワークプリント／PrintSmash」にPDFを登録。",
+      "konbiniStep3": "店頭マルチコピー機で普通紙モノクロ片面印刷すれば1枚10〜20円（カラー50〜80円）で鮮明に印刷できます。",
+      "sofujoButton": "送付状（添え状）を印刷/PDF",
+      "copyEmailButton": "応募メール本文をコピー",
+      "emailCopied": "応募メールの件名と本文をクリップボードにコピーしました",
+      "companyMismatchBlockedToast": "本文に「{found}」が残っています（応募先：「{target}」）。修正するか、そのまま書き出す場合はもう一度クリックしてください。"
+    },
+    "clearLocal": {
+      "title": "ブラウザ内の全データを完全削除（共有PC・ネットカフェ向け）",
+      "description": "この端末のブラウザ（localStorage）に保存されているすべての履歴書下書きと設定を即座に消去します。この操作は元に戻せません。",
+      "button": "ブラウザ内データを完全削除",
+      "confirmButton": "本当にすべて削除する",
+      "clearedToast": "このブラウザ内の履歴書データをすべて削除しました",
+      "errorToast": "データの削除に失敗しました"
+    }
+  },
+  "tailorTrack": {
+    "triggerButton": "最適化＆応募管理",
+    "title": "マスター履歴書の最適化とローカル応募ログ",
+    "description": "求人ごとに実績箇条書きを非破壊でオン/オフし、求人票スナップショット保存と活動ログ CSV 出力ができます。",
+    "tabs": {
+      "tailor": "マスター履歴書最適化",
+      "tracker": "応募＆求人票ログ"
+    },
+    "filterByTag": "タグで職歴・プロジェクトを絞り込む",
+    "allTags": "すべて表示",
+    "tagFiltered": "タグ「{tag}」で表示項目を絞り込みました",
+    "tagFilterCleared": "すべての職歴とプロジェクトを再表示しました",
+    "jdLabel": "応募先の求人票を貼り付け（100% ローカル処理）",
+    "jdPlaceholder": "求人票を貼ると不足キーワードを見ながら下の実績を取捨選択できます...",
+    "jdMatchSummary": "求人キーワード一致 {matched}/{total} · 不足：",
+    "experienceBank": "職歴・実績バンク",
+    "projectBank": "プロジェクトバンク",
+    "untitledCompany": "無題の職歴",
+    "untitledRole": "応募職種",
+    "shown": "表示中",
+    "hidden": "非表示",
+    "saveSnapshotTitle": "応募バージョンと求人票をローカル保存",
+    "companyPlaceholder": "企業名",
+    "rolePlaceholder": "応募職種",
+    "urlPlaceholder": "求人 URL（任意）",
+    "saveSnapshotButton": "ローカル履歴に保存",
+    "missingCompanyOrRole": "企業名または職種を入力してください",
+    "applicationSaved": "ローカル応募履歴に保存しました",
+    "trackerLocalHint": "ブラウザ内に 100% 保存。募集終了後も求人票を確認できます。",
+    "exportUnemploymentCsv": "求職活動ログを出力 (.csv)",
+    "noRecordsToExport": "出力する応募履歴がありません",
+    "csvExported": "求職活動ログ CSV を書き出しました",
+    "emptyTracker": "応募履歴はまだありません。最適化タブまたは書き出し時に記録できます。",
+    "viewJd": "求人票を見る",
+    "hideJd": "閉じる",
+    "deleteRecord": "記録を削除",
+    "status": {
+      "saved": "保存済み",
+      "applied": "応募済み",
+      "interview": "面接中",
+      "offer": "内定",
+      "rejected": "終了"
+    }
+  }
+}

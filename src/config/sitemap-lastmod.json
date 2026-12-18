@@ -1,0 +1,813 @@
+{
+  "version": 1,
+  "pages": {
+    "/de": {
+      "lastmod": "2026-12-17",
+      "hash": "6ee19727dc135915e43b4f6131c3749d67a6cf04ca06e607534ca3178d65e743"
+    },
+    "/de/alternatives/resume-io": {
+      "lastmod": "2026-12-14",
+      "hash": "4437eca6adf8035122b661ccdd8dde064ec1c5762fd4655595c1e354def7a500"
+    },
+    "/de/features/free-no-login-resume": {
+      "lastmod": "2026-12-16",
+      "hash": "2b707d532a7ab6b7807d9a121dd297e87cabc1fed0b0440f9ad57467b647b6aa"
+    },
+    "/de/features/regional-application-packet": {
+      "lastmod": "2026-12-16",
+      "hash": "82a0c8a140aeb16806b029bea45b2087130e6c6299624bb7a59257b1767e8763"
+    },
+    "/de/lebenslauf-ohne-abo": {
+      "lastmod": "2026-12-14",
+      "hash": "afa926d4003a3957ba47f8aabd0b7bcb96410087455871c8accc4902f714933c"
+    },
+    "/de/templates": {
+      "lastmod": "2026-12-17",
+      "hash": "01ad3009ec8290d413b87731646799a520a44d5e190813f46cee349055aba97e"
+    },
+    "/de/templates/de-anschreiben": {
+      "lastmod": "2026-12-16",
+      "hash": "1187fbb4243f09da014b48faef55ddd1a0102d1877f7da60360e8d1b3516b68a"
+    },
+    "/de/templates/de-lebenslauf": {
+      "lastmod": "2026-12-16",
+      "hash": "a4746062bb23d89974fc39ec3f46e9ef06ea01ac0ad29b94d2290cf30ffb1baf"
+    },
+    "/en": {
+      "lastmod": "2026-12-17",
+      "hash": "7fb7072f7e1ed60d974c77327942d9766a0091c622fa1ac96c15290cd9771788"
+    },
+    "/en/about": {
+      "lastmod": "2026-12-15",
+      "hash": "0a24813a70831dcbe5aeecc5c2773c561266dd6037c9133abc2c8c6a8961e0f1"
+    },
+    "/en/alternatives/canva-resume": {
+      "lastmod": "2026-12-14",
+      "hash": "dd73e61fcb370c32afa9fd40bdd7d4970289c8e7599b30c7394db645f31fd695"
+    },
+    "/en/alternatives/enhancv": {
+      "lastmod": "2026-12-14",
+      "hash": "b039ea7aab17fcb5119c8f78c2963093d525360ae793767dfaa46feb6d7aa488"
+    },
+    "/en/alternatives/flowcv": {
+      "lastmod": "2026-12-14",
+      "hash": "eaaeb838026740e4dd619904b6dbb7cad3f5bba50abf1bb251a6efe29a49d0eb"
+    },
+    "/en/alternatives/jobscan": {
+      "lastmod": "2026-12-14",
+      "hash": "7254425efe2541a22e2c817d36fa17b7915497d0b235e746a597f8f3f563eedf"
+    },
+    "/en/alternatives/novoresume": {
+      "lastmod": "2026-12-14",
+      "hash": "66c665a4e50115b2b94fa30305c3020637f10ee0ce474e578f0b59133225c408"
+    },
+    "/en/alternatives/overleaf-resume": {
+      "lastmod": "2026-12-14",
+      "hash": "e27c22cac17e4a543d89800bc5b0a10fbb10e7f5137b1569fb93b96437de4ae5"
+    },
+    "/en/alternatives/resume-io": {
+      "lastmod": "2026-12-14",
+      "hash": "a8b8c71b4fedab0d2af963d11975b49c2d40ef8b90ffb2ab6654c63c189f6322"
+    },
+    "/en/alternatives/rezi": {
+      "lastmod": "2026-12-14",
+      "hash": "4ac839942adb8bd0a13161e0df284901e2d29af1bdd38cd60a47044bed6f98fd"
+    },
+    "/en/alternatives/teal": {
+      "lastmod": "2026-12-14",
+      "hash": "3cc33ffd2ac4cfbbf445192d6cd6011cade9c91bf290072509a35ba14e08f772"
+    },
+    "/en/alternatives/zety": {
+      "lastmod": "2026-12-14",
+      "hash": "1bc0f73d7f73d143b790ec129cc02939bc28c9a359ee44574285921ecf4f77e0"
+    },
+    "/en/anonymize-resume-tool": {
+      "lastmod": "2026-12-14",
+      "hash": "9a2fa76cee7088996c513519abcb8358250805e96109b3ab68d9597eba5cfd24"
+    },
+    "/en/ats-parser-preview": {
+      "lastmod": "2026-12-14",
+      "hash": "75879eb408783df1a57713f512d095f5ee725b3983b39964a8f0f92bb4024ae8"
+    },
+    "/en/australian-resume-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "1d06e62219fd8adbccd319b8fb0d3922ba8d81296ac786af1715d2384b2437c7"
+    },
+    "/en/canadian-resume-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "defeed3a3e19e9aa786d0c00cdee537f080fe8332fde801cb6abaa8235164967"
+    },
+    "/en/canva-resume-ats": {
+      "lastmod": "2026-12-15",
+      "hash": "1612ed0f0e4a2f1f3ea786927d81b9d505f389e695fe9596f932e75fce8b7678"
+    },
+    "/en/canva-to-ats-resume": {
+      "lastmod": "2026-12-14",
+      "hash": "40fd7f8ba1a41d6ec3317c843965ce2f1e81aa4b12215feb700c6cc81da6ee77"
+    },
+    "/en/cv-maker": {
+      "lastmod": "2026-12-15",
+      "hash": "fed6f7ce13480c55e97a0ca7667567061a7b1105cc23dd15b561bac9a296ea2e"
+    },
+    "/en/developer-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "ec7864af2352a6cb30fc4e3071ab30ffb7a5cf050fcb45d9bbeb32bdff7ed35e"
+    },
+    "/en/examples": {
+      "lastmod": "2026-12-15",
+      "hash": "7f3cef96894c42ee2db9f96662e43da280f2590b30bef9da308b7a7768a2bb02"
+    },
+    "/en/examples/backend-developer": {
+      "lastmod": "2026-12-15",
+      "hash": "cb09822ea3db81b3eee07d95bc91501552437c10c4c6720ea26d8ffc407f45c5"
+    },
+    "/en/examples/data-analyst": {
+      "lastmod": "2026-12-15",
+      "hash": "93b210dfc2abbcdb80034240327cd039eb582f08b36b78ddf338a008b2652a05"
+    },
+    "/en/examples/finance-accountant": {
+      "lastmod": "2026-12-15",
+      "hash": "86e921b2a9ed13e1be1f31be60b3e4e43161d6c3b87cbbd3b4219188dc1ed77d"
+    },
+    "/en/examples/frontend-developer": {
+      "lastmod": "2026-12-15",
+      "hash": "44fc71497cb7ecd5dacfe46da40466ff4bcef960b1b7da87a38cfcdd72679c02"
+    },
+    "/en/examples/marketing-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "f3044e178569e3c727b10e7e035b8e40958464590c404ae4b08a532b95906d70"
+    },
+    "/en/examples/operations-specialist": {
+      "lastmod": "2026-12-15",
+      "hash": "9d86fcbe7facae3946fe06c72d4d064d4a57d8913b9d6cad8fa742a509c2898b"
+    },
+    "/en/examples/product-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "29db06e79388f5d2c4f1ffb8c9bdf8804fc51b64337b3262083461c0201cf291"
+    },
+    "/en/examples/project-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "c49bc3b26c59786e5e16c516e89cc62d25cdb81781cf76d2812d01643a6c2f72"
+    },
+    "/en/examples/software-engineer": {
+      "lastmod": "2026-12-15",
+      "hash": "f5923f50922ac0a0c8c114dfc2d6686c0831f41eaffa2ecfbf822fba1e3eb754"
+    },
+    "/en/examples/ui-ux-designer": {
+      "lastmod": "2026-12-15",
+      "hash": "de6bc0f4b914a68b3be9fb67efc61c61516ffff5877a4c1bf5948e74f46db0dd"
+    },
+    "/en/features": {
+      "lastmod": "2026-12-17",
+      "hash": "49622f817c2b900c2849b262f355ace5702ee95b53e8e44f25d646f5108f1ee1"
+    },
+    "/en/features/ai-resume-optimizer": {
+      "lastmod": "2026-12-15",
+      "hash": "d9ec8a8ed18b7c7806acf8971a601a5f3cf22c68fc1214195ee8597be7b9a01b"
+    },
+    "/en/features/ats-resume-checker": {
+      "lastmod": "2026-12-15",
+      "hash": "b8b725b906092cbed794344ff7fa18a8f5eda666b58c4c6553907b5fb0a85ec9"
+    },
+    "/en/features/free-no-login-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "c1ba27d8f5cf9776aad35a390176881bb71ab7b3faaea7102c8ad2fcc9a51545"
+    },
+    "/en/features/ios-web-sync": {
+      "lastmod": "2026-12-15",
+      "hash": "a969d156ac0eb437e905421c4dc257ba1aa4ba67d16f14bcbf2b6b86983abcc2"
+    },
+    "/en/features/mcp-agent-skill": {
+      "lastmod": "2026-12-17",
+      "hash": "adec62f9ad3ea302d3a510f0cba0baf5f6f7a8211318308c600bf7ad94317073"
+    },
+    "/en/features/regional-application-packet": {
+      "lastmod": "2026-12-15",
+      "hash": "eed869c7811c34fcb38e7dd21c5c670c5e29715fc87bb628d2d96f9e9e10937e"
+    },
+    "/en/free-ats-tools": {
+      "lastmod": "2026-12-15",
+      "hash": "88a225ef23cfe52e91ab701bba3cd7bd052a336ed1f50fbd79f1f49d6c663e1e"
+    },
+    "/en/german-lebenslauf-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "23eb30afccbbbd37a90740e1cad2254f5939429f4949ae7d04db11ee21edc921"
+    },
+    "/en/guides": {
+      "lastmod": "2026-12-14",
+      "hash": "aecced686e6883d94cfa12ffe23a2deb45e439495cb5aab4dece7988ce04a9a5"
+    },
+    "/en/guides/ats-pdf-parsing-benchmark-2026": {
+      "lastmod": "2026-12-16",
+      "hash": "44097b4c6b7aa18388c17a0f56dbb3c17e386d647c2033db9e181c8be3c4f344"
+    },
+    "/en/guides/ats-resume-guide": {
+      "lastmod": "2026-12-16",
+      "hash": "247f3940ed44c555be7cc2f065645d7deb48f16453d483cfe494e9c77cf4db1b"
+    },
+    "/en/guides/fresh-graduate-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "c46ed16eeffff1fdcb42c30e9293e1b08b0f8942b55b7e8ad38fd0f5614b742e"
+    },
+    "/en/guides/jis-rirekisho-guide": {
+      "lastmod": "2026-12-15",
+      "hash": "5b075ba01c087224e63dd48391e716e3da59d9925b30390f1ad3646c5cdfa895"
+    },
+    "/en/guides/resume-pdf-export-tips": {
+      "lastmod": "2026-12-15",
+      "hash": "e1cd71f2f431d822c42a0efa26064252ff3eec4205989ed202644a456bedb737"
+    },
+    "/en/guides/star-method-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "9bb319152a42c84484d31fe13a58d99ba26ff3b4a33e1a827a57c5a067e1b768"
+    },
+    "/en/guides/tech-developer-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "d6c87683c4f9c4e5788ddcf273f3b075b315266fad3d36d89effc96b46bd0005"
+    },
+    "/en/jakes-resume-builder": {
+      "lastmod": "2026-12-16",
+      "hash": "2bcde24177e26d76a568d87a7700f60026d9cbde7ba2527c1069666bda4c4e0f"
+    },
+    "/en/japanese-resume-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "9212c009c7d2f3157bbe9c156598171af00264c52e1cad062c57f7a4888058b9"
+    },
+    "/en/no-sign-up-resume-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "e35f82ca96d7bb17b6c1e7cd8ff2288ea16074bd96b9762e19bd961609feca90"
+    },
+    "/en/one-time-payment-resume-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "cd335e872a77defa0a6a3b952f6b6c1f5f3f32c05c7dd42efbf5f46f13847408"
+    },
+    "/en/resume-builder": {
+      "lastmod": "2026-12-15",
+      "hash": "ac70ab72b14c12a418a1c1876746642203a441df0edfaa8051c571864d517918"
+    },
+    "/en/resume-io-alternative": {
+      "lastmod": "2026-12-15",
+      "hash": "908c00f910c968b4fc3b2bbb99d5c2f91e2ed68e2d5c7018c8a973fab291dcc1"
+    },
+    "/en/singapore-resume-builder": {
+      "lastmod": "2026-12-14",
+      "hash": "21d9bc48bdb87131e63329220f02b494b33004ba51ef03e77fc6161588504290"
+    },
+    "/en/student-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "83204b39ada997758a8a5b2049db087265cd5494115c1b9470215c2c513df1de"
+    },
+    "/en/templates": {
+      "lastmod": "2026-12-17",
+      "hash": "b1df27a6ba126436f4895fec5f699fad33695e24d3ef7837ae7fe80c5067b78f"
+    },
+    "/en/templates/career-hybrid": {
+      "lastmod": "2026-12-15",
+      "hash": "bce9358e73bf163df11afc3d50eafa7576de033ad6b9ea4c23da6406e3a3da83"
+    },
+    "/en/templates/classic": {
+      "lastmod": "2026-12-15",
+      "hash": "58e5b0fd037cb9c2c7189f4e1a58ca82766562eda527cf93f8e75fcb475893d8"
+    },
+    "/en/templates/creative": {
+      "lastmod": "2026-12-15",
+      "hash": "00392436d9d7c098d1d7b8522bd3d75ec059119d63451b2e9dd8cef360619425"
+    },
+    "/en/templates/de-anschreiben": {
+      "lastmod": "2026-12-15",
+      "hash": "39d77417f79032af49770098f219e3c13d68be04d59da5b7e9f0d6042dbbe121"
+    },
+    "/en/templates/de-lebenslauf": {
+      "lastmod": "2026-12-15",
+      "hash": "1d7ae226158b9e15e81f055ed5b57430390af072964b7e039bfa1dc3cb2d9fa2"
+    },
+    "/en/templates/editorial": {
+      "lastmod": "2026-12-15",
+      "hash": "bc76199f7021e1582cdbc518cb4001d68a139bae931bd9df2363f44b423dbd5a"
+    },
+    "/en/templates/elegant": {
+      "lastmod": "2026-12-15",
+      "hash": "ff9551dc4728b6a0d656eb21d935c95152a4f1e50ec64920c16068fd60b30a70"
+    },
+    "/en/templates/fr-cv": {
+      "lastmod": "2026-12-15",
+      "hash": "f3346ba1341dd510a111e5de1f36e0ce641061fb624801917425601de1c58ab8"
+    },
+    "/en/templates/fr-lettre-motivation": {
+      "lastmod": "2026-12-15",
+      "hash": "2d3c9e76b30160340125b5ac777768f207eb4089cc0e3a2b8a5204d08f810a7e"
+    },
+    "/en/templates/jakes-latex": {
+      "lastmod": "2026-12-15",
+      "hash": "e92e22b93dcbb858aed5e76f0a677e85f6b1c13e942398695a0da6fde5e54c41"
+    },
+    "/en/templates/jp-rirekisho": {
+      "lastmod": "2026-12-15",
+      "hash": "e169d765587ee354848fb94fee7032885e28b30f95dc5d660dff6bfa1e5b7ea9"
+    },
+    "/en/templates/jp-shokumukeirekisho": {
+      "lastmod": "2026-12-15",
+      "hash": "7cf3dbbea9362c7f802bab400a26077f8b345a85306f2270406b3f156c93d6ca"
+    },
+    "/en/templates/left-right": {
+      "lastmod": "2026-12-15",
+      "hash": "9974d46775653468675205a00ce62a7ec05392c62a1ceee6b7cf93609f509d8f"
+    },
+    "/en/templates/minimalist": {
+      "lastmod": "2026-12-15",
+      "hash": "0ef392fc226ff94917bb75b17887c1128778a524efa5546c5fe2022c88ca0c96"
+    },
+    "/en/templates/modern": {
+      "lastmod": "2026-12-15",
+      "hash": "bb1aeebc266b8ee5d5f3a5d22b06567c8c72080af2872416de6128ff8907ae58"
+    },
+    "/en/templates/swiss": {
+      "lastmod": "2026-12-15",
+      "hash": "27c98329d2db5e1b99b50061080c6dfb5b016c5e781b66dfd0deae20181cb871"
+    },
+    "/en/templates/timeline": {
+      "lastmod": "2026-12-15",
+      "hash": "ea7fc567363ed15983634ae6b25e0711cca5cbfcc255cfacfe8b3aa9dd46a3b0"
+    },
+    "/en/uk-cv-maker": {
+      "lastmod": "2026-12-14",
+      "hash": "042dc3dfd136a168a8273366b480d1c3c617d7c2f37e3fc9015abebcbdd381ca"
+    },
+    "/en/zety-alternative": {
+      "lastmod": "2026-12-15",
+      "hash": "79f330b5874f96a08a88abe098c6131984bff74f86f886f866015a97d09a78f6"
+    },
+    "/fr": {
+      "lastmod": "2026-12-17",
+      "hash": "b0284c0826662aed0e5b7e32690b69083a5207d9355fa3527d29dad9ebc4311d"
+    },
+    "/fr/features/free-no-login-resume": {
+      "lastmod": "2026-12-16",
+      "hash": "67934359a92d1f81441027c8db3a1317a5704297738f6650046e1137b59bfe12"
+    },
+    "/fr/features/regional-application-packet": {
+      "lastmod": "2026-12-16",
+      "hash": "b07af6dbeccaad6c3a037a2574914b3325632f5c8b83868490b62612f4a4565f"
+    },
+    "/fr/templates": {
+      "lastmod": "2026-12-17",
+      "hash": "e7fce79634afcd338ee055c772c57861697ea86a1b336ba0101ac16446cdd70f"
+    },
+    "/fr/templates/fr-cv": {
+      "lastmod": "2026-12-16",
+      "hash": "faa9ec30bd485c34e04569444e36936a28fb2c397141969bf59b883f3aa8330b"
+    },
+    "/fr/templates/fr-lettre-motivation": {
+      "lastmod": "2026-12-16",
+      "hash": "90389ec86d2ed33b2fc107e9c540ab49916ca6f4946ddb5b2b0a5e8814970ca8"
+    },
+    "/ja": {
+      "lastmod": "2026-12-17",
+      "hash": "bfc7e94830c5a2a3ccf381766494c3ca7fe1706df9452a8473bc35614c3ee552"
+    },
+    "/ja/about": {
+      "lastmod": "2026-12-15",
+      "hash": "bb5e4d48f81d7953e44af08ec23f8cdf467b8007200ca7f712f5fed55ea97bf5"
+    },
+    "/ja/developer-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "a810e93b8989d572cec844ae263222e95214a2f4376e38fb5cf4a58bdcc9f6f6"
+    },
+    "/ja/examples": {
+      "lastmod": "2026-12-15",
+      "hash": "1b473038a3bc53f2bcc9284ebe0073d2ad2d5d60a40c8bb4ccf0fc157e603dcc"
+    },
+    "/ja/examples/backend-developer": {
+      "lastmod": "2026-12-15",
+      "hash": "b524f9a2d007eb61afd96f889d06b45b9d259065cd347069fb25063005ca2e17"
+    },
+    "/ja/examples/data-analyst": {
+      "lastmod": "2026-12-15",
+      "hash": "ba9c3c316c88dfec03fce62e543c1b26a3e898075f9133a1511500526fa0ce23"
+    },
+    "/ja/examples/finance-accountant": {
+      "lastmod": "2026-12-15",
+      "hash": "d38175b87914f773ea9ba61a8a459144745b391e32049e59cdd0430333953148"
+    },
+    "/ja/examples/frontend-developer": {
+      "lastmod": "2026-12-15",
+      "hash": "c3ae4d229ef2a12dc11551fb60f693acd8109cee543687bdc369f31ef1a91957"
+    },
+    "/ja/examples/marketing-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "4101596f31c66c0748bb3ac499edf84b62cc5f5a4e2e92c08a128fcde571dad9"
+    },
+    "/ja/examples/operations-specialist": {
+      "lastmod": "2026-12-15",
+      "hash": "24cc1e230e272bbad901176fd907de2815b6ab1b7a5cc9df7b835e48aea8839f"
+    },
+    "/ja/examples/product-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "9bef54bd4c0f7188ac7592d6a7fa178a7a406137ae02e13384c490437f48d5af"
+    },
+    "/ja/examples/project-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "69c72792f97c02e058b22a4c62a544de5fe38c2482a10a9ac01ab728b0060139"
+    },
+    "/ja/examples/software-engineer": {
+      "lastmod": "2026-12-15",
+      "hash": "3c9a42a79beabd406a0121ced7a6afa5e67bd1b10fec97643708b8c006ec58ae"
+    },
+    "/ja/examples/ui-ux-designer": {
+      "lastmod": "2026-12-15",
+      "hash": "a9ba545427b2cfbf4f7247208065137c5d60ca508f41d85c709f9a367107dc4d"
+    },
+    "/ja/features": {
+      "lastmod": "2026-12-17",
+      "hash": "4d2a5ea41bf332910b499a2df3db2d443ae74221d270db591b0eab3818b23bb2"
+    },
+    "/ja/features/ai-resume-optimizer": {
+      "lastmod": "2026-12-15",
+      "hash": "882bed8b62148b308d7f5d0f8af4cd19306ee100230bd0332ec58d1aa7e98a75"
+    },
+    "/ja/features/ats-resume-checker": {
+      "lastmod": "2026-12-15",
+      "hash": "881e046b68ca34b329031345ffe671a4a55b50f16ad18c7ead7388290c4dc314"
+    },
+    "/ja/features/free-no-login-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "e54e95ff7bec528f0376166445fb9eb209f909c31a04f5ad9690bfd899f7e26d"
+    },
+    "/ja/features/ios-web-sync": {
+      "lastmod": "2026-12-15",
+      "hash": "70642d83f7ee9e07af4b89326d7746ba632601994181db790df35e8cec8d0dc9"
+    },
+    "/ja/features/mcp-agent-skill": {
+      "lastmod": "2026-12-17",
+      "hash": "44d20e77fbe88b8a3a8ecec0a6591571ea0bc031decfa2c8a2111cf9f9ed1ba4"
+    },
+    "/ja/features/regional-application-packet": {
+      "lastmod": "2026-12-15",
+      "hash": "b8333f9a6fa7397b14b7b9f5728b95140e3e2a980079d720a430060a1c63292b"
+    },
+    "/ja/guides": {
+      "lastmod": "2026-12-15",
+      "hash": "22e572a8b9d1e7261404239712dba939890f8742f268e750127ea349499ca0fb"
+    },
+    "/ja/guides/ai-resume-natural": {
+      "lastmod": "2026-12-15",
+      "hash": "4af57383457606364579a66dd827e42f74f4843a0bbe1638483d938faf025581"
+    },
+    "/ja/guides/ats-resume-guide": {
+      "lastmod": "2026-12-16",
+      "hash": "e6b70a53acc6a62a594969d5c7423731ab1700186b7149f4fabc8e1a2028cd5a"
+    },
+    "/ja/guides/convenience-store-print": {
+      "lastmod": "2026-12-15",
+      "hash": "09074523bc19b4e47747f5f9d66091b1f05a33d266bd3bda61a60ec9d3cbeb8e"
+    },
+    "/ja/guides/foreigner-rirekisho-guide": {
+      "lastmod": "2026-12-15",
+      "hash": "86c69bd97fea8093d09451f11161ad1c91a86a1a0d6cca601031479d61635f8d"
+    },
+    "/ja/guides/fresh-graduate-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "7d17485204a52dbe3872c059bc18b9032fb308bd9aa672d95e3f9b21eeba8f2a"
+    },
+    "/ja/guides/jis-rirekisho-guide": {
+      "lastmod": "2026-12-15",
+      "hash": "597f81832a74b3e9dc5e4e1d9e2997633194ea0f4b96c96e876d24ca19fcd40b"
+    },
+    "/ja/guides/jis-vs-mhlw": {
+      "lastmod": "2026-12-15",
+      "hash": "c7be2640b799306c755c6d3d035f2f902aca852b73f638b32fe209e21dce727c"
+    },
+    "/ja/guides/resume-pdf-export-tips": {
+      "lastmod": "2026-12-15",
+      "hash": "db03d4aa7cb84f06aafaf7f2230d65e212e7aca0a5111ddf9c322ea00a4924cb"
+    },
+    "/ja/guides/resume-size-a4-b5": {
+      "lastmod": "2026-12-15",
+      "hash": "ae68bb820bfc13790b554fec7b5cabc9a8eaf56da040e41e742e99076780432b"
+    },
+    "/ja/guides/safe-resume-tool-comparison": {
+      "lastmod": "2026-12-15",
+      "hash": "6a163809cd223b11da10013fdbb6b28987167e4d081753b9d82414100a1df090"
+    },
+    "/ja/guides/star-method-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "4a0d8fc1a59ca10a9bd4d71627b9f89c4624fae168fbb5f1266e4649f07ef93a"
+    },
+    "/ja/guides/tech-developer-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "0a2051261ed13cfe21cb8528cf040632a17b9a19911f7b168b2fca6024ab2e1b"
+    },
+    "/ja/rirekisho-shokumukeirekisho-sync": {
+      "lastmod": "2026-12-14",
+      "hash": "b845652029980de25d77933db1fedb44902fd564760c74025ded38ded1fa55bf"
+    },
+    "/ja/security": {
+      "lastmod": "2026-12-15",
+      "hash": "e1992aca906d503a2bec766bafb061c81ad2033010979b47992c0df88f310b78"
+    },
+    "/ja/student-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "cbc7db43b41633dea52ddeb3dbfc68714f019dde7964e8b0671218f64c0fada4"
+    },
+    "/ja/templates": {
+      "lastmod": "2026-12-17",
+      "hash": "5b9a7ea5c2ecf03f29dfc803f5e351ee22cdbfac107248b43662410f0baa66b3"
+    },
+    "/ja/templates/career-hybrid": {
+      "lastmod": "2026-12-15",
+      "hash": "5232dce01e7fafd3e8f0b6669381d93b17b343243072d4ce9b28517909d894a2"
+    },
+    "/ja/templates/classic": {
+      "lastmod": "2026-12-15",
+      "hash": "87fd328a9ac96384f8bca19276b7b0959145b91b2927b80dadfbf1e809de00d0"
+    },
+    "/ja/templates/creative": {
+      "lastmod": "2026-12-15",
+      "hash": "8f45775a7bca9a99a1b91cdda9ba55984be6629e10543be17444505498a87d41"
+    },
+    "/ja/templates/de-anschreiben": {
+      "lastmod": "2026-12-15",
+      "hash": "0064bc4d9ac0d416736692a4ff34bca57e1b4dbf9f381fffc5207119c5470637"
+    },
+    "/ja/templates/de-lebenslauf": {
+      "lastmod": "2026-12-15",
+      "hash": "b92553abd80247e2cd1bf6630a072cfab0921bf1caacfaeb29c8e7be264a2e79"
+    },
+    "/ja/templates/editorial": {
+      "lastmod": "2026-12-15",
+      "hash": "c0985b4e8c75d028353412dccc93738a5025988ece977c590ed35d79e1ef2359"
+    },
+    "/ja/templates/elegant": {
+      "lastmod": "2026-12-15",
+      "hash": "f27092bb42421bf7aa7a9e836c866b94c91c85eaff33012af2a5a6a457c20a5d"
+    },
+    "/ja/templates/fr-cv": {
+      "lastmod": "2026-12-15",
+      "hash": "09f22b473c463c6a3702585fadf786a67ffb43d632785831e876e9850303784c"
+    },
+    "/ja/templates/fr-lettre-motivation": {
+      "lastmod": "2026-12-15",
+      "hash": "785c7672c12f892af053a8842b24de234239fb4f5cf31df4c1d08ad85d99bbf2"
+    },
+    "/ja/templates/jakes-latex": {
+      "lastmod": "2026-12-15",
+      "hash": "3b6bc4ff6613a0acb7d53fb30823bc83c89b5309607f3f3b210511af25324e83"
+    },
+    "/ja/templates/jp-rirekisho": {
+      "lastmod": "2026-12-15",
+      "hash": "442d5bbea0e610b2721b8b95d14bfbd769ff48c6fffcf7b7ee3f546c4fb5e203"
+    },
+    "/ja/templates/jp-shokumukeirekisho": {
+      "lastmod": "2026-12-15",
+      "hash": "f7a2c5568c10925ecb2adb3818135bb942048b3e8663a8f1eadfadcf09f149a8"
+    },
+    "/ja/templates/left-right": {
+      "lastmod": "2026-12-15",
+      "hash": "8b2df440c6095136d95aa446e613f288927571a52b3f14d9b4dc7ed4218d3507"
+    },
+    "/ja/templates/minimalist": {
+      "lastmod": "2026-12-15",
+      "hash": "2c322a1ae123bcc2491e6d0e9d6912f3b492df10969e7dec8907f32275803d01"
+    },
+    "/ja/templates/modern": {
+      "lastmod": "2026-12-15",
+      "hash": "d848588d1a5c0c8ea1c66ea1032cc1ecad5b8d93b88f581dc8eeb1cf4a9b510e"
+    },
+    "/ja/templates/swiss": {
+      "lastmod": "2026-12-15",
+      "hash": "2563bfa127711f3a461c7b753ca82851ac7611de7731d8fe569158649109f6c2"
+    },
+    "/ja/templates/timeline": {
+      "lastmod": "2026-12-15",
+      "hash": "4ddd6f587dfb580220b78b87136aa006767d5a9726f62667c79974cc452bba39"
+    },
+    "/ja/tokushoho": {
+      "lastmod": "2026-12-15",
+      "hash": "2fc23bb0a627c4ab4db0f690bd9870d4721037264850a56d60850231d77470f9"
+    },
+    "/ja/tools/gakureki-calculator": {
+      "lastmod": "2026-12-14",
+      "hash": "61f031b40abe2037cc5d8a2c3e173129bcd48e23386dcc7faca9d28e5ddb3b10"
+    },
+    "/ja/tools/photo-crop": {
+      "lastmod": "2026-12-14",
+      "hash": "17b7f6c30dda5b4999f46a7f6d2e590a6e4490b0235a733aacc4136028db0e3d"
+    },
+    "/ja/tools/sofujo": {
+      "lastmod": "2026-12-14",
+      "hash": "02639c158e1d55e10ab2936098ed42a70d6ffb34e86a3fa16fa8f7a4e2dc2ecf"
+    },
+    "/zh": {
+      "lastmod": "2026-12-17",
+      "hash": "20763a8ff027e686d40f97ce3eb6f6f25a71f3a98fc03959a3cba4ad1538b034"
+    },
+    "/zh-hant": {
+      "lastmod": "2026-12-17",
+      "hash": "57783f7904f66666bb892b10261e7a3094ca6cf7fe4598f271dc1d28dea12558"
+    },
+    "/zh-hant/features/free-no-login-resume": {
+      "lastmod": "2026-12-16",
+      "hash": "d1aa7e55725579bfc6be5623ae892d008a5d08675a8a72887dabf58f77e05cc8"
+    },
+    "/zh-hant/guides/ats-resume-guide": {
+      "lastmod": "2026-12-16",
+      "hash": "4bbac5f7800f682a79311bddcb2fbae8ad52825925d3bc7f787824d6cff7dc51"
+    },
+    "/zh-hant/templates": {
+      "lastmod": "2026-12-17",
+      "hash": "33f2c711148987949750fae0f33ee6ff2cf4f8d4693c18323d341e47a86ce433"
+    },
+    "/zh-hant/templates/classic": {
+      "lastmod": "2026-12-16",
+      "hash": "ce537feedc10bf7822fcb5d62a10bb9e8e63c9fb6112c6ae23ac902fcbdc00b6"
+    },
+    "/zh-hant/templates/jp-rirekisho": {
+      "lastmod": "2026-12-16",
+      "hash": "d76096db34be601b9eda401a87e72a76a9e54aa9e312de96407fe94e9c667855"
+    },
+    "/zh/about": {
+      "lastmod": "2026-12-15",
+      "hash": "5a834c35f0f11a224cdee409d060826bbf4bab08121058f1a0d2a60c117f8845"
+    },
+    "/zh/developer-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "ec4525dd3a3a8347a2ab4339d014264cf5f5322030f540c0f502122335f7313a"
+    },
+    "/zh/examples": {
+      "lastmod": "2026-12-15",
+      "hash": "0d2220dc1fd5f46b2b30779376deb060b3a7969183d2f0f9c43bc8582c2b938f"
+    },
+    "/zh/examples/backend-developer": {
+      "lastmod": "2026-12-15",
+      "hash": "393221151205a6bc11cb460a9064e53c727d6355e4f990c9eca1fcd607b99519"
+    },
+    "/zh/examples/data-analyst": {
+      "lastmod": "2026-12-15",
+      "hash": "7fd2bf5c67d0c947bf6f19cceb74a1b1b52d44c44ae4b0a1ac5cbd664786dbce"
+    },
+    "/zh/examples/finance-accountant": {
+      "lastmod": "2026-12-15",
+      "hash": "74ada3845a737a9602f4b57aed85db24de93af4d8a0f400c4668fa4fca881412"
+    },
+    "/zh/examples/frontend-developer": {
+      "lastmod": "2026-12-15",
+      "hash": "908eb3399df9979de90420a51ae91a77b163efde527d0962bc46ee0e7c52724d"
+    },
+    "/zh/examples/marketing-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "fbc141293c863d33334c8ab705f440f54fb431189f13052f043c5e0451e68453"
+    },
+    "/zh/examples/operations-specialist": {
+      "lastmod": "2026-12-15",
+      "hash": "8c15d01bda58c1d447d578eb7ddb278f7b6681c8bd8eeb8f66d0184e496a7dad"
+    },
+    "/zh/examples/product-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "fa27c90836821a597852e55b800b52e63e3e3575f4b3ce525b032ad2ab735cf9"
+    },
+    "/zh/examples/project-manager": {
+      "lastmod": "2026-12-15",
+      "hash": "d774c1683908b95accf5e1b5ae15587ebb7086aa0d6e6dd5c6facba6d55bf004"
+    },
+    "/zh/examples/software-engineer": {
+      "lastmod": "2026-12-15",
+      "hash": "c2bdb8b14af06c0e7c3cc1365bc61e3a0c7e23a9737a6b47705f2f59e8b21bfb"
+    },
+    "/zh/examples/ui-ux-designer": {
+      "lastmod": "2026-12-15",
+      "hash": "564125033bf27926358a2fdc6cb368a46614ed67708780c8815143727288e8bd"
+    },
+    "/zh/features": {
+      "lastmod": "2026-12-17",
+      "hash": "348c5a26c924dd02839c1f7cf2da43b3b6676243987451559b308275b72f1030"
+    },
+    "/zh/features/ai-resume-optimizer": {
+      "lastmod": "2026-12-15",
+      "hash": "c6b3b6e298fdc72bfe9a06d586d2ea4b5d715b3df55f5b4a436e18e3786bd2fe"
+    },
+    "/zh/features/ats-resume-checker": {
+      "lastmod": "2026-12-15",
+      "hash": "cf09ea55281b8f5cc99aa71eb27524be17170a2d677e5198347eadcae9f0fb69"
+    },
+    "/zh/features/free-no-login-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "b32e6f762d8c31800cf7ac5e93017a8d384dbd9a6a860ee5ec1f41232f78c62e"
+    },
+    "/zh/features/ios-web-sync": {
+      "lastmod": "2026-12-15",
+      "hash": "0e6defc797826ea18ceb2a76e759eb5c0865b6d1c8543ff85f0761b16bd71685"
+    },
+    "/zh/features/mcp-agent-skill": {
+      "lastmod": "2026-12-17",
+      "hash": "e56af9f4479a186ea79e7d69c154fdfd42c897f39cfe426c6a2867f30d52f069"
+    },
+    "/zh/features/regional-application-packet": {
+      "lastmod": "2026-12-15",
+      "hash": "19206d5f210668f75b247f06ff7f1f5e23b6c0cb79602c62b3bb032c9f62aa26"
+    },
+    "/zh/guides": {
+      "lastmod": "2026-12-14",
+      "hash": "129c6e3a7cf969e5dc6dbf51e8392fa905be52287c46504611aabcedc6dd9380"
+    },
+    "/zh/guides/ats-resume-guide": {
+      "lastmod": "2026-12-16",
+      "hash": "420e34349ad553f81ca78ae8a0fe280182baf892f83d5101eaf0368c8c42e152"
+    },
+    "/zh/guides/fresh-graduate-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "498f75096821b010e5eb80be6c896a9b8b5b06cba583fbf57735babf02332051"
+    },
+    "/zh/guides/jis-rirekisho-guide": {
+      "lastmod": "2026-12-15",
+      "hash": "b62d975f25187f5ac9bf08391dca3e68794d481df146f7c2366e72e196b5f16c"
+    },
+    "/zh/guides/resume-pdf-export-tips": {
+      "lastmod": "2026-12-15",
+      "hash": "3ca1f35f1275facca5d1ef5677bb0fa79a4595af131fabc1098709fae19432da"
+    },
+    "/zh/guides/star-method-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "b45d5fbf57c2d82491700780e0f9ef86b544e2d262bb8b67d55a1e1d651c6b25"
+    },
+    "/zh/guides/tech-developer-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "dfe14c1aa7e824770a4e4180814ba9920d4a2d3b7367dedb5bcb109dbcee4e1e"
+    },
+    "/zh/student-resume": {
+      "lastmod": "2026-12-15",
+      "hash": "63b82c5d75115bbdc90fe2451709c3617249d9133d74b3ce96f1858cca976c55"
+    },
+    "/zh/templates": {
+      "lastmod": "2026-12-17",
+      "hash": "45dfafd6c8836eaecb4254117d6ebf3655cc72bf687bd883a10f7864585e7d43"
+    },
+    "/zh/templates/career-hybrid": {
+      "lastmod": "2026-12-15",
+      "hash": "5b0bc830acdbaee85e8fcdc2849fbf0594d07bf9e64515594f242b0295dea507"
+    },
+    "/zh/templates/classic": {
+      "lastmod": "2026-12-15",
+      "hash": "2dbcd255520b6194f553809bbf1d8e7b47ba65d2f56d5a2635a74660304cd3fb"
+    },
+    "/zh/templates/creative": {
+      "lastmod": "2026-12-15",
+      "hash": "9d30774f8dc731d1de62f9f0b4770bb30543dbd6e8bfb7980ce70f7fe64f278a"
+    },
+    "/zh/templates/de-anschreiben": {
+      "lastmod": "2026-12-15",
+      "hash": "9ef432d001d8c185c6279db51d8ef22a246246e1ec9951c33218d87a1461b3fc"
+    },
+    "/zh/templates/de-lebenslauf": {
+      "lastmod": "2026-12-15",
+      "hash": "ae9616a83d41648c9a1eaf88e085b3b404ec370712e74294facf868bf7579a76"
+    },
+    "/zh/templates/editorial": {
+      "lastmod": "2026-12-15",
+      "hash": "5d48abafa19d5a18af2935ec5c598b000c863ac605d0c48cbd7aea29be6ed003"
+    },
+    "/zh/templates/elegant": {
+      "lastmod": "2026-12-15",
+      "hash": "f9fc05ef62021d9ba30f39cae21d2f9b79c8058a367738a5707ba93f61fdf237"
+    },
+    "/zh/templates/fr-cv": {
+      "lastmod": "2026-12-15",
+      "hash": "a34bf58af2e2ba857df395a3e8e7050906bd5a5323de19e5793f73eb01719563"
+    },
+    "/zh/templates/fr-lettre-motivation": {
+      "lastmod": "2026-12-15",
+      "hash": "88c5a829b30091b18918c199443f7ed30f887f8d0e43e6834f66cc5da90267bd"
+    },
+    "/zh/templates/jakes-latex": {
+      "lastmod": "2026-12-15",
+      "hash": "9c5a974c20f79c2169c6de066b94484c888100a450b19d15d2b1410dea170750"
+    },
+    "/zh/templates/jp-rirekisho": {
+      "lastmod": "2026-12-15",
+      "hash": "7b0176b776a20bd642241b55c787c62f0472fd66078fd7309868576068db809e"
+    },
+    "/zh/templates/jp-shokumukeirekisho": {
+      "lastmod": "2026-12-15",
+      "hash": "452faa9d3362fb621bcc49c448219d20eed57db8efa97430669bbe386b955869"
+    },
+    "/zh/templates/left-right": {
+      "lastmod": "2026-12-15",
+      "hash": "2d93fe6d77cf543f672e3d8e55070873612652cb781a505ed1caaae85462d0b9"
+    },
+    "/zh/templates/minimalist": {
+      "lastmod": "2026-12-15",
+      "hash": "d7ae36dd2b1539cef609bdfe65f156f5e91aaa1fe03b266f68545ec664de705f"
+    },
+    "/zh/templates/modern": {
+      "lastmod": "2026-12-15",
+      "hash": "69939cd0147d544fa1822027c16b0c2253fb0ccba3d65a49522812f8eb314f58"
+    },
+    "/zh/templates/swiss": {
+      "lastmod": "2026-12-15",
+      "hash": "7a6a65d14d89ba3e75450b77fee2903d082ee694f4b8271b2e3679dec3278abd"
+    },
+    "/zh/templates/timeline": {
+      "lastmod": "2026-12-15",
+      "hash": "f9552bc66515a23c90e9403ebe09f4dc4da4f711d9315bf40e53d3f919f61259"
+    }
+  }
+}

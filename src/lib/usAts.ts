@@ -1,8 +1,8 @@
 import { DEFAULT_FIELD_ORDER, DEFAULT_FIELD_ORDER_EN } from "@/config/constants";
 import { initialResumeStateEn } from "@/config/initialResumeData";
 import { DEFAULT_TEMPLATES } from "@/config";
-import { PUBLICATION_STATUSES, hasPublicationContent } from "@/domain/resume/fieldHelpers";
-import type { ImportedResumeContent } from "@/domain/resume/importSchema";
+import { PUBLICATION_STATUSES, hasPublicationContent } from "@/lib/publication";
+import type { ImportedResumeContent } from "@/lib/resume-import-schema";
 import {
   DEFAULT_CONFIG,
   type BasicFieldType,
@@ -13,8 +13,8 @@ import {
   type Publication,
   type ResumeData,
 } from "@/types/resume";
-import { generateUUID } from "@/services/idGenerator";
-import { toListHtml, toString, toStringArray } from "@/domain/resume/importBuilder";
+import { generateUUID } from "@/utils/uuid";
+import { toListHtml, toString, toStringArray } from "@/app/app/dashboard/resumes/utils";
 
 const SENSITIVE_US_FIELD_KEYS = new Set<BasicFieldType["key"]>([
   "birthDate",
@@ -85,10 +85,13 @@ export function buildUsAtsPatch(
     },
     globalSettings: enabled
       ? {
+          complianceMode: "us-ats",
           pageSize: "LETTER",
           dateFormat: "short-month",
         }
-      : {},
+      : {
+          complianceMode: "standard",
+        },
   };
 }
 
@@ -209,7 +212,9 @@ export function createTranslatedEnglishResume(
         highlightedAuthor: toString(item.highlightedAuthor),
         venue: toString(item.venue),
         date: toString(item.date),
-        status: PUBLICATION_STATUSES.includes(item.status as Publication["status"])
+        status: (PUBLICATION_STATUSES as readonly string[]).includes(
+          item.status ?? ""
+        )
           ? (item.status as Publication["status"])
           : "",
         link: toString(item.link) || sourcePub?.link || "",

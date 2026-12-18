@@ -1,5 +1,5 @@
 {
-  "name": "EasyResume - CV Builder",
+  "name": "EasyResume - Resume Builder",
   "lang": "en",
   "short_name": "EasyResume",
   "start_url": "/",
@@ -18,5 +18,5 @@
       "type": "image/png"
     }
   ],
-  "description": "Free, no sign-up, privacy-first online resume builder with 9 ATS-friendly templates & AI polish."
+  "description": "Free, no-signup online resume builder with 17 ATS & regional templates (JIS/DIN/FR), Honest AI bullet polish, MCP & Agent Skill support, and watermark-free PDF export."
 }

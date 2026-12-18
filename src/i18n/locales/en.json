@@ -1,8 +1,8 @@
 {
   "common": {
-    "title": "EasyResume - CV Builder",
-    "subtitle": "Free Online Resume Builder | No Sign-Up PDF Templates & AI Polish",
-    "description": "EasyResume is a free, privacy-first online resume builder with no sign-up and no watermarks. Switch across 9 ATS-friendly templates with live preview, AI writing polish, PDF/Markdown import, and instant local PDF export.",
+    "title": "EasyResume - Resume Builder",
+    "subtitle": "Free Online Resume Builder | 17 ATS & Regional Templates, No Sign-Up",
+    "description": "EasyResume is a free, privacy-first online resume builder and ATS resume checker with no sign-up and no watermarks. Switch across 17 general ATS and Japan/Germany/France compliance templates, check your ATS score and keyword match locally, polish bullets with DeepSeek AI, export clean PDFs or application packets, and sync across Web and iOS.",
     "dashboard": "Dashboard",
     "edit": "Edit",
     "delete": "Delete",
@@ -10,33 +10,37 @@
     "copy": "Copy",
     "cancel": "Cancel",
     "confirm": "Confirm",
-    "deleteSuccess": "Deleted successfully",
-    "deleteModuleConfirm": "Are you sure you want to delete this module? This action cannot be undone.",
+    "deleteSuccess": "Deleted",
+    "deleteModuleConfirm": "Delete this section? This action cannot be undone.",
     "configured": "Configured",
-    "notConfigured": "Not configured"
+    "notConfigured": "Not configured",
+    "toggleSidebar": "Toggle sidebar"
   },
   "home": {
     "seo": {
-      "title": "EasyResume - CV Builder | Free, No Sign-Up",
-      "description": "Build a free, ATS-friendly resume in your browser with 9 templates, live preview, AI polish and watermark-free PDF export. No sign-up and no upload."
+      "title": "EasyResume: Free ATS Resume Builder & Checker (No Paywall)",
+      "description": "Build an ATS resume, run our free ATS Resume Checker & keyword match locally, and export watermark-free PDFs—no sign-up, no paywall, plus iOS sync."
     },
     "paperStudio": {
-      "title": "Write your résumé\non the page.",
-      "intro": "EasyResume is a free, no-signup, open-source online resume builder with 9 ATS-friendly templates, AI writing polish, and local watermark-free PDF export right in your browser. Select the sample experience to try editing in place.",
-      "sampleLabel": "Interactive sample résumé",
-      "import": "Import a résumé",
-      "create": "Create a résumé",
+      "title": "Build your resume.\nDownload the PDF free.",
+      "intro": "EasyResume never holds your PDF hostage at the finish line. No sign-up, no credit card, no watermarks, and no \"$1.95 trial\" that silently turns into $40/month. Edit locally in your browser with 17 free ATS & international templates—and export clean vector PDF & table-free DOCX in seconds.",
+      "sampleLabel": "Interactive sample resume",
+      "import": "Import backup",
+      "create": "Create resume",
       "name": "Robin Lin",
-      "role": "Product designer · Shanghai",
+      "role": "Product designer · Seattle, WA",
       "experience": "Experience",
       "position": "Product Designer / Ridge Studio",
-      "sample": "Redesigned mobile checkout, using usability tests to reduce payment from five steps to three.",
+      "sample": "Redesigned mobile checkout and cut the payment flow from five steps to three.",
       "edit": "Edit sample experience",
       "skills": "Skills",
-      "skillList": "Interaction design · User interviews · Prototyping"
+      "skillList": "Interaction design · User interviews · Prototyping",
+      "trustBar": "Zero paywall at download · No sign-up or card · Local-first privacy · Clean PDF & DOCX",
+      "mockupAlt": "EasyResume workbench editor interface preview",
+      "tryHint": "Click the line below to try live paper editing"
     },
     "header": {
-      "title": "EasyResume - CV Builder",
+      "title": "EasyResume - Resume Builder",
       "startButton": "Get Started",
       "features": "Features",
       "pricing": "Pricing",
@@ -48,44 +52,46 @@
     "hero": {
       "badge": "Smart Resume Creation",
       "title": "Make Resume Creation Simple and Smart",
-      "subtitle": "EasyResume uses AI technology to help you quickly create professional resumes. No registration required, free to use, with secure data storage.",
-      "splashTitle": "EasyResume - CV Builder",
+      "subtitle": "EasyResume uses Honest AI bullet polish and regional compliance layouts to help you build professional resumes with no sign-up.",
+      "splashTitle": "EasyResume - Resume Builder",
       "splashTagline": "A little luck with every new beginning",
       "cta": "Get Started",
       "secondary": "Browse Templates"
     },
     "features": {
-      "title": "Why Choose EasyResume - CV Builder?",
-      "subtitle": "Refine your writing with AI, keep your drafts in your browser, and export your resume when it is ready.",
+      "title": "Why Choose EasyResume?",
+      "subtitle": "Refine bullets with AI, match local hiring standards, and export clean PDFs.",
       "ai": {
-        "badge": "AI Smart Check",
-        "title": "Smart Detection, Professional Advice",
-        "description": "Built-in smart grammar checking flags awkward phrasing and offers clear, role-ready revision suggestions so your resume reads sharper.",
-        "item1": "Intelligent enhancement",
-        "item1_description": "Refines bullet points with clearer verbs and measurable impact",
-        "item2": "Grammar check",
-        "item2_description": "Catches spelling, tense, and phrasing mistakes before you apply"
+        "badge": "ATS Checker & AI",
+        "title": "Stop Paying for Made-Up ATS Scores. Keep Your Real Voice.",
+        "description": "See exact ATS plain-text reading order, estimated tenure, and every missing JD keyword locally for free. Optional AI polish strips personal info (PII) locally and uses red/green diff review—or toggle Pure Manual Zero-AI mode anytime.",
+        "item1": "Transparent Local ATS X-Ray & Anti-Slop Polish",
+        "item1_description": "Free plain-text X-Ray, acronym matching, AI-cliché detector, and zero-hallucination bullet diff",
+        "item2": "Regional Compliance & Packets",
+        "item2_description": "Switch US-ATS, JIS, DIN & French CV modes and merge cover letters into one PDF",
+        "eyebrow": "Writing"
       },
       "storage": {
-        "badge": "Local Storage",
-        "title": "Data Security, Privacy First",
-        "description": "Your resumes stay in your browser, with an optional local backup folder. Keep control of your files and take them with you.",
-        "item1": "Local file storage",
-        "item1_description": "Save locally and choose a backup folder",
-        "item2": "Multiple export formats",
-        "item2_description": "Export PDF, PNG, JSON, or Markdown",
-        "item3": "Support data export backup"
+        "badge": "Privacy & Cross-Device",
+        "title": "Local-First, Ready for Web & iOS",
+        "description": "Resumes stay in your browser by default with folder backup and Web/iOS JSON interop—plus optional Sign in with Apple cloud sync.",
+        "item1": "Local Storage & Apple Sync",
+        "item1_description": "Save locally without login, or sign in with Apple to sync iOS Pro & drafts",
+        "item2": "Clean PDF, Table-Free DOCX & Packets",
+        "item2_description": "Export metadata-cleaned PDF, recruiter-ready DOCX, merged packets, Markdown, and JSON locally",
+        "eyebrow": "Storage"
       },
       "preview": {
         "badge": "Real-time Preview",
         "title": "What You See Is What You Get",
-        "item1": "Real-time preview of editing effects",
-        "item2": "Multiple export format support"
+        "item1": "Live side-by-side preview",
+        "item2": "Multiple export formats",
+        "description": "Edit and preview side by side in real time. Supports multiple professional templates and fast PDF export for every application."
       }
     },
     "news": {
       "label": "News",
-      "content": "New AI Resume Enhancement Feature is Live"
+      "content": "Japan JIS, Germany DIN, France CV templates & Web/iOS sync are live"
     },
     "footer": {
       "copyright": " 2025 EasyResume. All rights reserved."
@@ -97,73 +103,61 @@
       "button": "Get Started for Free"
     },
     "pricing": {
-      "title": "Pricing: every feature is free, with no paywall",
-      "subtitle": "No subscription and no phone number. Editing, templates, and export cost nothing; only the AI features need your own model API key, billed by whichever provider you choose.",
+      "title": "Pricing: free core builder, zero subscription traps",
+      "subtitle": "Editing, all 17 templates, and watermark-free PDF exports are free without an account. Pro is an optional one-time iOS unlock with cloud sync and 20 built-in AI credits.",
       "plans": [
         {
-          "name": "Free plan",
+          "name": "Free (No Sign-Up)",
           "price": "$0",
           "priceNote": "free forever",
-          "description": "The full editing and export workflow, with no limit on the number of resumes.",
+          "description": "The complete resume editing, regional formatting, and export workflow.",
           "features": [
-            "Nine ATS-friendly templates, unlimited resumes",
-            "Watermark-free PDF / PNG / Markdown / JSON export",
-            "PDF and Markdown resume import",
-            "Resumes stored in your browser, with optional folder backup"
+            "17 general ATS & JIS / DIN / FR templates, unlimited resumes",
+            "Built-in local ATS Resume Checker & job description keyword match",
+            "Watermark-free PDF, packet PDF, PNG, Markdown & JSON export",
+            "Local browser storage, folder backup & Web/iOS JSON import"
           ],
           "note": "No account required"
         },
         {
-          "name": "AI polish and grammar check",
-          "price": "Usage",
-          "priceNote": "no platform fee",
-          "description": "Bring your own model key and pay the provider directly.",
+          "name": "Pro Lifetime (Web + iOS)",
+          "price": "One-Time",
+          "priceNote": "no subscription",
+          "description": "Unlock Lifetime Pro once in the EasyResume iOS app and share it on Web via Apple.",
           "features": [
-            "Paragraph-level polish and a full-document grammar pass",
-            "AI parsing of PDF and Markdown resumes",
-            "OpenAI-compatible endpoints, Gemini, and Anthropic",
-            "Typically a few cents of model usage per resume"
+            "Encrypted Web & iOS cloud resume sync via Apple",
+            "20 included shared Honest AI bullet polish & translation credits",
+            "iOS voice entry, certificate scanner & application tracker",
+            "One-time unlock forever—cloud sync and Pro tools stay active after AI credits are used"
           ],
-          "note": "Bring your own API key"
-        },
-        {
-          "name": "Self-hosted",
-          "price": "$0",
-          "priceNote": "free for personal use",
-          "description": "The code is open, so you can run it on your own server or on Cloudflare.",
-          "features": [
-            "Resume data never leaves your infrastructure",
-            "Docker and Cloudflare Workers deployment",
-            "Fork it and wire it into internal workflows"
-          ],
-          "note": "Commercial deployment needs a license"
+          "note": "Sign in with Apple sync"
         }
       ],
       "cta": "Start for free",
-      "footnote": "There is no paid plan: export, watermark removal, and template switching never cost anything. If a new paid capability is added later, the existing free features stay free."
+      "footnote": "Core resume creation and clean PDF exports stay free forever—no paywall at download and no recurring monthly fees."
     },
     "faq": {
       "title": "Frequently Asked Questions",
       "items": [
         {
           "question": "Is EasyResume free to use?",
-          "answer": "Yes. Editing, all nine templates, and PDF / PNG / Markdown / JSON export are free, with no account and no watermark. Only the AI polish and grammar features need your own model API key, billed by the provider at cost."
+          "answer": "Yes. Editing, our built-in ATS Resume Checker and keyword matcher, all 17 general and regional templates, and watermark-free PDF, packet PDF, PNG, Markdown, and JSON exports are completely free with no account. Built-in Honest AI bullet polish and translation are included with a one-time EasyResume iOS Pro unlock (20 shared cloud credits synced via Sign in with Apple)."
         },
         {
           "question": "Is my resume data secure?",
-          "answer": "EasyResume uses local storage. Resume data is stored in your current browser, with an optional local backup folder. When you use AI features, relevant content is sent to your configured model provider."
+          "answer": "Resumes default to local browser storage with optional local folder backup. Data is only synced to the cloud if you opt into Sign in with Apple, and AI polish sends only the selected snippet to AI."
         },
         {
           "question": "What export formats are supported?",
-          "answer": "We currently support PDF export, PNG long image export, browser print, JSON config export, and Markdown export. PDF is best for formal applications and archiving, while PNG long image is useful for mobile previews, portfolio display, or image-upload workflows."
+          "answer": "We support selectable-text PDF, merged application packet PDF (cover letter, resume, and certificates), PNG long image, browser print, JSON, and Markdown."
         },
         {
-          "question": "How can I sync across devices?",
-          "answer": "We provide JSON configuration export, allowing you to save your resume settings in JSON format, accessible anytime, anywhere, on any device."
+          "question": "How can I sync between Web and iPhone?",
+          "answer": "Export and import resume JSON files directly between EasyResume Web and the iOS app without an account—or sign in with the same Apple ID to sync cloud resumes and Pro credits automatically."
         },
         {
-          "question": "How customizable is it?",
-          "answer": "We offer rich customization options, including colors, layouts, and more, allowing you to adjust your resume style according to personal preferences and industry requirements."
+          "question": "Does it support US, Japan, Germany, and France formats?",
+          "answer": "Yes. Switch compliance modes and dedicated templates for US-ATS (photo/birthdate hidden), Japan JIS Rirekisho & Shokumukeirekisho, Germany DIN Lebenslauf & Anschreiben, and France CV & Lettre de motivation."
         }
       ]
     },
@@ -174,38 +168,56 @@
         "templates": "Templates",
         "pricing": "Pricing",
         "label": "Main navigation",
-        "home": "EasyResume - CV Builder home",
-        "language": "切换到中文",
+        "home": "EasyResume - Resume Builder home",
+        "language": "Change language",
         "theme": "Change theme",
         "menu": "Open menu",
         "close": "Close menu",
         "skip": "Skip to content",
-        "contact": "Contact Me",
-        "xiaohongshuAlt": "Xiaohongshu QR code card"
+        "contact": "Contact Us",
+        "xiaohongshuAlt": "Xiaohongshu QR code card",
+        "guides": "Guides",
+        "jpRirekisho": "JIS Rirekisho",
+        "jpShokumukeirekisho": "Shokumukeirekisho",
+        "jpGuide": "JIS Guide",
+        "deLebenslauf": "Lebenslauf",
+        "deAnschreiben": "Anschreiben",
+        "dePacket": "Application Packet",
+        "frCv": "French CV",
+        "frLettre": "Cover Letter",
+        "frPacket": "Packet PDF"
       },
       "hero": {
         "editorAlt": "EasyResume workspace with content editing and a live resume preview",
         "free": "Free. No account needed.",
-        "ai": "AI writing assistance",
-        "local": "Stored on your device"
+        "ai": "Honest AI bullet polish",
+        "local": "Local-first / Apple sync"
       },
       "templates": {
         "title": "Different styles, equally professional",
-        "description": "Clean and composed, or bold and expressive. Choose a layout that fits and shape your career story with care.",
+        "description": "From US ATS single-column to Japan JIS, Germany DIN, and French CV layouts. Pick a design and shape your story.",
         "browse": "Browse Templates",
-        "all": "View All Templates",
+        "all": "View All 17 Templates",
         "samplePdf": "View a Sample Resume PDF",
         "choose": "Choose a resume template",
         "classic": "Classic",
         "minimalist": "Minimal",
         "editorial": "Editorial",
         "swiss": "Swiss",
+        "jp-rirekisho": "JIS Rirekisho",
+        "jp-shokumukeirekisho": "Shokumukeirekisho",
+        "de-lebenslauf": "German Lebenslauf",
+        "de-anschreiben": "German Anschreiben",
+        "fr-cv": "French CV",
+        "fr-lettre-motivation": "Lettre de motivation",
         "preview": "Preview {name} template",
         "alt": "Example resume in the {name} template",
-        "previewDescription": "Sample preview shown above. Open the template library to pick a layout and start editing."
+        "previewDescription": "Sample preview shown above. Open the template library to pick a layout and start editing.",
+        "use": "Use This Template",
+        "details": "Details"
       },
       "footer": {
-        "note": "Free and open source. Built for every step of your career.",
+        "note": "Free, no sign-up. Built for every step of your career.",
         "source": "View Source"
       },
       "illustrations": {
@@ -218,33 +230,173 @@
         "concise": "Fewer words",
         "yourVoice": "Your voice",
         "review": "Every suggestion is yours to approve",
-        "grammar": "Details matter",
-        "grammarStart": "",
-        "grammarCorrect": "Led",
-        "grammarEnd": " AI application development with the team.",
-        "grammarError": "Lead",
-        "corrected": "Past tense",
+        "complianceHeading": "Regional Compliance & Packets",
+        "complianceTag": "Instant Switch",
+        "complianceLine1": "US-ATS · Hides photo & birthdate automatically",
+        "complianceLine2": "JP-JIS · 3:4 portrait & station fields",
+        "complianceLine3": "DE/FR · Cover letter + CV + certificates PDF",
+        "complianceBadge": "17 Templates · Global Ready",
         "yourResume": "Your resume",
         "apply": "Applications",
-        "backup": "Editable backup",
+        "backup": "Web / iOS Interop",
         "share": "Image sharing",
         "alsoMarkdown": "Markdown and printing, too",
         "yourDevice": "Your device. Your space.",
-        "localTitle": "Stored locally",
+        "localTitle": "Local-first · Optional Apple Sync",
         "localCaption": "Keep editing. Back up anytime."
+      }
+    },
+    "craft": {
+      "pillars": {
+        "titlePrefix": "EasyResume isn't just a template, it's ",
+        "titleEmphasis": "your",
+        "titleSuffix": " career space.",
+        "items": [
+          {
+            "label": "17 Templates"
+          },
+          {
+            "label": "ATS X-Ray"
+          },
+          {
+            "label": "Honest AI"
+          },
+          {
+            "label": "Multi-Region"
+          },
+          {
+            "label": "Clean PDF"
+          }
+        ]
+      },
+      "write": {
+        "cta": "Start writing free",
+        "subfeatures": [
+          "17 ATS Templates",
+          "ATS X-Ray",
+          "Honest AI",
+          "Packet Export"
+        ]
+      },
+      "imagine": {
+        "cta": "Explore local & sync",
+        "formatsTitle": "Local multi-format export",
+        "formats": [
+          "Vector PDF",
+          "Table-free DOCX",
+          "Packet PDF",
+          "Long PNG",
+          "JSON Backup",
+          "Markdown"
+        ],
+        "devicesTitle": "Web + iOS Ready",
+        "devicesSubtitle": "Open JSON exchange without login, or sync via Apple"
+      },
+      "plan": {
+        "eyebrow": "DIAGNOSTICS",
+        "title": "Checks that catch issues before recruiters do",
+        "description": "Inspect plain-text ATS reading order, match missing job keywords, review version diffs, and keep tailored variants organized without paywalls.",
+        "cta": "Open workbench",
+        "cards": [
+          {
+            "title": "ATS X-Ray",
+            "tag": "Plain text",
+            "line1": "1 · Contact & Summary",
+            "line2": "2 · Experience (reverse)"
+          },
+          {
+            "title": "Keyword Match",
+            "tag": "Local scan",
+            "line1": "Matched: TypeScript · React",
+            "line2": "Suggested: latency metrics"
+          },
+          {
+            "title": "Version Diff",
+            "tag": "Red / Green",
+            "line1": "− Worked on web checkout",
+            "line2": "+ Cut checkout steps from 5 to 3"
+          },
+          {
+            "title": "Tailored Variants",
+            "tag": "Branches",
+            "line1": "Staff Frontend · Stripe",
+            "line2": "Full-Stack · EU / DIN"
+          }
+        ]
+      },
+      "organize": {
+        "eyebrow": "STRUCTURE",
+        "title": "Formats That Adapt to Every Hiring Region",
+        "subtitle": "Keep one source of truth for your career: switch effortlessly between US ATS, European standards, and Japanese forms.",
+        "cards": [
+          {
+            "title": "US & Global ATS",
+            "description": "Single-column reading order with auto-hidden photo and birthdate",
+            "badge1": "Classic Single-Column",
+            "badge2": "Jake's LaTeX Style",
+            "badge3": "100% Parseable Text"
+          },
+          {
+            "title": "JP / DE / FR Standards",
+            "description": "Native JIS Rirekisho, DIN 5008 Lebenslauf, and French CV packets",
+            "badge1": "JIS 履歴書 & 職務経歴書",
+            "badge2": "DIN 5008 Anschreiben",
+            "badge3": "Merged Cover Letter PDF"
+          },
+          {
+            "title": "Local-First & Sync",
+            "description": "Stored in your browser with folder backup and optional iOS sync",
+            "badge1": "Zero-Login Local Storage",
+            "badge2": "Local Folder Mirroring",
+            "badge3": "Web / iOS JSON Interop"
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "name": "Robin",
+          "initials": "R",
+          "role": "Product Designer · Seattle",
+          "text": "“I edited my resume right on the page and exported a crisp, watermark-free PDF in under two minutes—no sign-up wall at the end.”"
+        },
+        {
+          "name": "Kenji",
+          "initials": "K",
+          "role": "Software Engineer · Tokyo",
+          "text": "“Maintaining an English ATS resume alongside a Japanese Rirekisho used to take two separate tools. Here one profile switches cleanly between both.”"
+        }
+      ],
+      "customization": {
+        "eyebrow": "TEMPLATES"
+      },
+      "pricing": {
+        "eyebrow": "PRICING",
+        "proBadge": "PRO",
+        "freeCta": "Start for free",
+        "proCta": "View Pro Tools"
+      },
+      "cta": {
+        "webButton": "Continue on web",
+        "iosButton": "Download on the App Store"
       }
     }
   },
   "dashboard": {
     "sidebar": {
-      "appName": "EasyResume - CV Builder",
+      "appName": "EasyResume - Resume Builder",
       "resumes": "Resumes",
       "settings": "Settings",
       "templates": "Templates",
-      "ai": "AI Config"
+      "pro": "Pro Tools",
+      "ai": "AI Config",
+      "proSynced": "Pro Synced",
+      "freeAccount": "Free Account",
+      "appleSyncCta": "Sign in with Apple",
+      "creditsRemaining": "{remaining}/{total} AI credits left",
+      "appleSyncHint": "Sync iOS Pro, 20 AI credits & cloud resumes"
     },
     "resumes": {
-      "created": "Created At",
+      "created": "Created",
       "synced": "Synced Files",
       "view": "View",
       "myResume": "My Resumes",
@@ -253,12 +405,19 @@
       "newResumeDescription": "Create a new resume to get started.",
       "import": "Import Resume",
       "untitled": "Untitled Resume",
-      "importSuccess": "Configuration imported successfully",
-      "importError": "Import failed, please check the file format",
+      "importSuccess": "Resume imported",
+      "importError": "Import failed. Check the file format and try again.",
+      "importErrors": {
+        "invalidJson": "Invalid JSON file. Check the file and try again.",
+        "unrecognizedResume": "Unrecognized resume JSON structure (supports both EasyResume Web and iOS exports).",
+        "emptyResume": "This resume JSON has no non-empty fields to import."
+      },
       "importDialog": {
         "description": "Choose an import method. Review AI-extracted content before creating a resume.",
-        "markdownTitle": "Import Markdown",
-        "markdownDescription": "Upload a .md file or paste Markdown for AI to organize into a resume.",
+        "jsonDialogDescription": "Import a resume JSON file exported from EasyResume Web or the iOS app to continue editing in your browser.",
+        "iosCompatHint": "Cross-platform ready: works with both \"Export Web JSON\" and native resume JSON files exported from the EasyResume iOS app.",
+        "markdownTitle": "Import Markdown (.md)",
+        "markdownDescription": "Convert structured Markdown resumes directly into editable sections.",
         "markdownInstructions": "Upload or paste the full document. AI maps its content to resume fields for your review before creating a new resume.",
         "markdownUpload": "Choose Markdown file",
         "markdownTextLabel": "Markdown document",
@@ -269,21 +428,22 @@
         "markdownParse": "Import",
         "cancelParsing": "Cancel parsing",
         "markdownDefaultTitle": "Resume imported from Markdown",
-        "markdownSuccess": "Markdown resume imported successfully",
+        "markdownSuccess": "Markdown resume imported",
         "markdownPreviewDescription": "Review all extracted content below. Confirm to create a new resume using the default template. Images and original Markdown formatting are not retained.",
         "backToMarkdown": "Back to document",
         "skills": "Skills",
-        "selfEvaluation": "Self evaluation",
+        "selfEvaluation": "Summary",
         "additionalInformation": "Additional information",
-        "importFailed": "Resume extraction failed. Check the document and model settings and try again.",
+        "importFailed": "Could not parse the file. Check the document format and try again.",
+        "scannedPdfError": "This PDF looks like an image-only scan with almost no selectable text layer. Run OCR first, or import a text-based PDF, Markdown, or JSON file instead.",
         "title": "Import Resume",
         "aiSectionTitle": "AI Extraction",
         "jsonTitle": "Import JSON",
-        "jsonDescription": "Import an exported resume config file (.json)",
-        "pdfTitle": "Import PDF",
-        "pdfDescription": "Extract content with your vision model. Up to 10 pages and 20 MB.",
-        "importing": "Importing, please wait...",
-        "pdfSuccess": "PDF imported successfully",
+        "jsonDescription": "Import an exported resume file (.json)",
+        "pdfTitle": "Import PDF Resume (Canva / Legacy PDF)",
+        "pdfDescription": "Extract text locally, review fields in the Calibration Wizard, and rebuild into a clean ATS layout.",
+        "importing": "Importing…",
+        "pdfSuccess": "PDF imported",
         "pdfError": "PDF import failed. Check the file and PDF model settings.",
         "configRequired": "Add a PDF-capable model in AI settings and assign it to PDF import.",
         "modelLabel": "Import model: {model}",
@@ -291,7 +451,7 @@
         "configure": "Configure model",
         "previewTitle": "Review extracted resume",
         "previewDescription": "Content will use the default template. Review and edit all details in the editor after creation. Original layout and photos are not retained.",
-        "confirmImport": "Create resume",
+        "confirmImport": "Create Calibrated Resume",
         "cancelImport": "Cancel",
         "education": "Education",
         "experience": "Experience",
@@ -323,14 +483,36 @@
           "truncatedOutput": "The model output was incomplete. Shorten the document and retry; no resume was created.",
           "refused": "The model declined this content. Check the file or use another model.",
           "visionTestFailed": "The test image was not read correctly. Verify image input support for this model and endpoint."
-        }
+        },
+        "multiFormatDesc": "Import an existing PDF (including Canva), Word (.docx), Markdown, JSON, or full ZIP backup — 100% locally in your browser.",
+        "docxTitle": "Import Word Document (.docx)",
+        "docxDescription": "Parse .docx paragraphs locally and verify every field before creating your resume.",
+        "zipTitle": "Restore ZIP Backup",
+        "zipShortDesc": "Batch restore all resumes",
+        "zipEmptyError": "No valid resume JSON files were found inside this ZIP archive.",
+        "zipRestoreSuccess": "Restored {count} resume(s) from ZIP backup",
+        "calibrateTitle": "Verify & Calibrate Imported Fields",
+        "calibrateDesc": "Review extracted contact details and select a clean single-column ATS template before opening the editor.",
+        "targetTemplate": "Target Layout Template",
+        "statExperience": "Experience",
+        "statProjects": "Projects",
+        "statEducation": "Education",
+        "parseWarningsHint": "{count} layout/parsing flag(s) detected in the source PDF — rebuilding as single-column fixes them automatically.",
+        "backButton": "Back",
+        "zipDuplicateTitle": "Duplicate Resumes Detected",
+        "zipDuplicateDesc": "This backup contains {total} resume(s), and {duplicates} match existing resumes. Choose how to handle duplicates:",
+        "zipDuplicateListLabel": "Matching existing resumes:",
+        "zipSkipDuplicates": "Skip duplicates (import {count} new)",
+        "zipOverwriteDuplicates": "Overwrite matching existing resumes",
+        "zipImportAsCopies": "Import all as new copies",
+        "zipAllDuplicatesSkipped": "Skipped {count} duplicate resume(s); no duplicates created"
       },
       "notice": {
-        "title": "Attention",
-        "description": "It is recommended to configure a resume backup folder in the settings to prevent your data from being lost when the browser cache is cleared",
+        "title": "Back up your resumes",
+        "description": "Set up a local backup folder in Settings so you don't lose your resumes if your browser cache is cleared.",
         "goToSettings": "Go to Settings"
       },
-      "deleteConfirmTitle": "Confirm Delete Resume?",
+      "deleteConfirmTitle": "Delete Resume?",
       "deleteConfirmDescription": "This action cannot be undone. This will permanently delete this resume and remove the data from your device.",
       "createDialog": {
         "title": "Create New Resume",
@@ -357,8 +539,98 @@
           "position": "Senior Software Engineer",
           "present": "Present",
           "workDescription": "Led the frontend team and improved page performance by 40%."
-        }
+        },
+        "gradWizardTitle": "Zero-Experience / New Grad Guided Starter",
+        "gradWizardDesc": "Answer 4 quick prompts to turn coursework, capstone projects, and campus roles into a clean 1-page ATS resume.",
+        "gradWizardCta": "Start Wizard",
+        "gradSchool": "University / School",
+        "gradMajor": "Major & Graduation Year",
+        "gradProject": "Coursework / Capstone Project",
+        "gradActivity": "Campus / Part-Time / Volunteer Role",
+        "gradSkills": "Skills (comma-separated)",
+        "gradBuildAction": "Generate New Grad Resume",
+        "gradTitle": "New Grad",
+        "gradNamePlaceholder": "Alex Chen",
+        "gradRolePlaceholder": "Junior Software Engineer / Intern",
+        "gradSchoolPlaceholder": "University of Washington",
+        "gradMajorPlaceholder": "Computer Science (2026)",
+        "gradProjectPlaceholder": "Capstone Web App / Research Project",
+        "gradProjectImpactPlaceholder": "Built X using Y, improving Z by [N%]...",
+        "gradActivityPlaceholder": "Teaching Assistant / Club Lead / Part-Time",
+        "gradActivityImpactPlaceholder": "Coordinated N students / organized event for N attendees...",
+        "gradSkillsPlaceholder": "Python, TypeScript, React, SQL, Git",
+        "gradDefaultDegree": "B.S.",
+        "gradDefaultProjectRole": "Coursework / Capstone",
+        "gradDefaultActivityCompany": "Campus / Part-Time Experience"
+      },
+      "lastEdited": "Last edited",
+      "continueEditing": "Continue",
+      "compareDiff": "Compare Diff",
+      "zipBackup": "ZIP Backup",
+      "zipBackupSuccess": "Exported {count} resume(s) into a single ZIP backup",
+      "branchVariant": "Branch Tailored Variant",
+      "branchShort": "Branch",
+      "branchCreated": "Created a role-specific variant linked to your master resume",
+      "variantBadge": "Variant",
+      "diffDialog": {
+        "title": "Master Profile & Version Diff",
+        "description": "Compare any two resume versions side by side with word-level red/green highlights.",
+        "baseLabel": "Base / Master Resume",
+        "targetLabel": "Target Variant",
+        "addedLabel": "additions",
+        "removedLabel": "removals",
+        "identical": "Both selected versions have identical text content."
       }
+    },
+    "pro": {
+      "title": "Pro Tools",
+      "subtitle": "Sync your iOS Lifetime Pro membership via Sign in with Apple to unlock hosted AI polish, cloud resume sync, and upcoming Web Pro tools.",
+      "syncNow": "Sync Cloud Now",
+      "syncSuccess": "Cloud sync complete: pulled {pulled, plural, one {# update} other {# updates}}, pushed {pushed, plural, one {# resume} other {# resumes}}",
+      "syncFailed": "Sync failed. Check your connection and try again.",
+      "gateBadgeSignedOut": "Apple Sign-In Required",
+      "gateBadgeFree": "iOS Pro Lifetime Required",
+      "gateTitleSignedOut": "Sign in with Apple to sync Pro & 20 AI polish credits",
+      "gateTitleFree": "No Pro purchase bound to this Apple account",
+      "gateDescriptionSignedOut": "If you unlocked Lifetime Pro in the EasyResume iOS app and signed in with Apple there, sign in with the same Apple account here to unlock Web Pro.",
+      "gateDescriptionFree": "Open Settings → Apple Account Sync in the EasyResume iOS app and sign in with the same Apple account to bind your App Store purchase, then refresh below.",
+      "signInWithApple": "Sign in with Apple",
+      "refreshStatus": "Refresh Pro Status",
+      "openSettings": "Open Settings",
+      "activeBadge": "Pro Lifetime Active",
+      "activeSummary": "Signed in as {email} · All Pro features permanently unlocked",
+      "creditsLabel": "Shared AI Polish Credits",
+      "statusUnlocked": "Unlocked",
+      "statusLocked": "Locked",
+      "statusComingSoon": "Coming Soon",
+      "cards": {
+        "cloudPolish": {
+          "title": "Hosted AI Polish (No Key Needed)",
+          "description": "Polish resume sections directly via hosted AI included with Pro ({remaining} / {total} credits left).",
+          "action": "Open Resumes"
+        },
+        "cloudSync": {
+          "title": "Cross-Platform Cloud Sync",
+          "description": "Two-way JSON resume sync with the EasyResume iOS app across Windows, Linux, Safari, and Chrome.",
+          "action": "Sync Resumes Now"
+        },
+        "aiDiagnosis": {
+          "title": "Deep AI Resume Diagnosis",
+          "description": "Full-resume structural audit, impact scoring, and gap alerts tailored to your target role (reserved Web Pro feature).",
+          "action": "Open 10s Recruiter Scan"
+        },
+        "jdMatch": {
+          "title": "JD Match Analyzer",
+          "description": "Paste a job description to score ATS keyword coverage and generate tailored bullet improvements (reserved Web Pro feature).",
+          "action": "Open JD Keyword Matcher"
+        },
+        "proTemplates": {
+          "title": "Pro Templates & Clean PDF",
+          "description": "Switch layouts anytime and export watermark-free selectable-text PDFs that stay consistent with the iOS app.",
+          "action": "Browse Templates"
+        }
+      },
+      "webCheckoutCta": "Buy Lifetime Pro on Web (No Subscription)"
     },
     "settings": {
       "title": "Settings",
@@ -375,24 +647,127 @@
         "description": "Choose your preferred display language.",
         "zh": "简体中文",
         "zhDesc": "Chinese (Simplified)",
+        "zhHant": "繁體中文",
+        "zhHantDesc": "Chinese (Traditional / TW & HK)",
         "en": "English",
-        "enDesc": "English (US)"
+        "enDesc": "English (US)",
+        "ja": "日本語",
+        "jaDesc": "Japanese (JIS Rirekisho)",
+        "de": "Deutsch",
+        "deDesc": "German (DIN / DACH)",
+        "fr": "Français",
+        "frDesc": "French (CV / Alternance)",
+        "loadError": "Could not load the language. Check your connection, then reload and try again."
       },
       "syncDirectory": {
         "title": "Local Backup Directory",
-        "description": "Choose a folder to sync and backup your resumes. All data is stored locally for synchronization.",
+        "description": "Choose a local folder to back up and sync your resumes.",
         "currentSyncFolder": "Current Local Backup Folder",
         "noFolderConfigured": "No local backup folder configured",
         "changeFolder": "Change Folder",
         "selectFolder": "Select Folder",
         "statusConfigured": "Configured",
         "statusNotConfigured": "Not configured",
-        "removeFolder": "Remove local backup directory"
+        "removeFolder": "Remove local backup directory",
+        "syncNow": "Sync Now",
+        "syncDone": "Synced: pulled {pulled, plural, one {# update} other {# updates}}, wrote {pushed, plural, one {# resume} other {# resumes}}.",
+        "syncFailed": "Folder sync failed. Check folder permissions and try again.",
+        "unsupportedBrowser": "Your browser does not support folder picking. Use Chrome/Edge on desktop or exchange JSON files manually below.",
+        "guideTitle": "Web & iOS Cross-Platform Sync Guide",
+        "browserSupported": "Folder auto-sync supported",
+        "browserUnsupported": "Folder API unavailable here (use JSON import/export)",
+        "macGuideTitle": "Mac (Chrome / Edge) · iCloud Drive Auto-Sync",
+        "macGuideStep1": "In the iOS app, open Settings → iCloud Sync Folder and pick a folder in iCloud Drive (e.g. iCloud Drive/EasyResume).",
+        "macGuideStep2": "On your Mac in Chrome or Edge, click Select Folder above and bind that exact same iCloud Drive folder.",
+        "macGuideStep3": "Edits on either device stay in sync via standard JSON files—return to this tab or click Sync Now to pull updates.",
+        "nonMacGuideTitle": "Non-Mac / Safari / Firefox · JSON Exchange",
+        "nonMacGuideStep1": "No folder binding required on Windows, Linux, Safari, or Firefox (iCloud for Windows also works if installed).",
+        "nonMacGuideStep2": "Phone → Web: In iOS tap Resume JSON → Export Web JSON (or native JSON), then import it in Web Resumes → Import.",
+        "nonMacGuideStep3": "Web → Phone: Export JSON from Web, send to iPhone via AirDrop/Files, and tap Resume JSON → Import JSON in iOS.",
+        "statusNeedsPermission": "Permission Needed",
+        "reauthorize": "Re-authorize",
+        "reauthorized": "Local folder write access restored",
+        "reauthorizeFailed": "Could not restore write access. Please try again or pick another folder.",
+        "folderRemoved": "Local backup folder disconnected",
+        "needsPermissionHint": "Browsers reset folder write access after a page refresh. Click \"Re-authorize\" to resume automatic saving.",
+        "needsPermissionBanner": "Local backup folder \"{folder}\" needs permission again to resume auto-saving.",
+        "saveModeLabel": "What to save locally",
+        "saveModeJsonTitle": "Resume data only (JSON)",
+        "saveModeJsonDesc": "Automatically writes resume JSON files to your chosen folder on every edit for backup and cross-device sync.",
+        "saveModeJsonAndPdfTitle": "Resume data (JSON) + Exported PDFs",
+        "saveModeJsonAndPdfDesc": "Auto-saves resume JSON and also archives every exported PDF into the pdf/ subfolder.",
+        "modeBadgeJson": "JSON only",
+        "modeBadgeJsonAndPdf": "JSON + PDF",
+        "dialogTitle": "Local Folder Auto-Save",
+        "dialogDesc": "Pick a local folder to auto-save resume JSON files and optionally archive exported PDFs. Everything stays strictly on your device.",
+        "dialogPrivacyNote": "Files are written directly to your chosen local folder without touching any server.",
+        "openSettings": "Open full settings",
+        "pdfSavedToast": "PDF exported and saved to local folder: {path}",
+        "pdfPermissionHintToast": "PDF downloaded, but local folder \"{folder}\" needs re-authorization to sync a copy.",
+        "pdfSaveFailedToast": "PDF downloaded, but saving a copy to the local folder failed. Please check folder permissions.",
+        "exportBarUnconfiguredTitle": "Save to a local folder",
+        "exportBarUnconfiguredDesc": "Choose a local path to auto-save resume JSON and archive exported PDFs.",
+        "exportBarReadyDesc": "Also saves a copy into \"{folder}/pdf\" on PDF export",
+        "exportBarToggleLabel": "Also save PDF to local folder",
+        "exportBarNeedsAuthDesc": "Folder \"{folder}\" needs re-authorization before syncing exported PDFs"
       },
       "sync": {
         "title": "Local Backup Directory",
-        "description": "Choose a folder to sync and backup your resumes. All data is stored locally for synchronization.",
+        "description": "Choose a local folder to back up and sync your resumes.",
         "select": "Select Folder"
+      },
+      "cloudAccount": {
+        "title": "Apple Account & Pro Cloud Sync",
+        "description": "After unlocking Lifetime Pro in the iOS app, sign in with the same Apple account here to sync your membership, 20 AI polish credits, and cloud resumes.",
+        "badgePro": "Pro Lifetime",
+        "badgeFree": "Free",
+        "badgeSignedOut": "Signed out",
+        "signInWithApple": "Sign in with Apple",
+        "notConfiguredHint": "Cloud sync is not configured in this deployment (local & folder sync still work).",
+        "refreshEntitlement": "Refresh Pro",
+        "syncNow": "Sync Now",
+        "signOut": "Sign out",
+        "signedOut": "Signed out of Apple account",
+        "accountLabel": "Apple Account",
+        "proUnlockedDetail": "Lifetime Pro active with cloud sync and Web Pro Tools",
+        "freeDetail": "No Pro purchase bound yet. Purchase or restore Pro in the iOS app and refresh.",
+        "creditsLabel": "Cloud AI Polish Credits",
+        "creditsHint": "Shared across iOS & Web; uses hosted AI without your own API key",
+        "creditsExhaustedHint": "All 20 included AI credits are used (cloud sync and all other Pro features stay unlocked forever).",
+        "cloudSyncLabel": "Cloud Resume Sync",
+        "neverSynced": "Not synced yet",
+        "syncStates": {
+          "idle": "Idle",
+          "syncing": "Syncing...",
+          "synced": "Synced",
+          "conflict": "Conflict",
+          "error": "Sync error"
+        },
+        "conflictTitle": "Sync Conflict Detected ({count})",
+        "conflictDescription": "\"{title}\" was modified on both this browser and {platform}. Choose which version to keep.",
+        "remoteDeletedDescription": "\"{title}\" was deleted on {platform}, but this browser still has unsynced edits.",
+        "useCloudVersion": "Use Cloud Version",
+        "keepLocalVersion": "Keep Local Version",
+        "keepBothVersions": "Keep Both",
+        "deleteLocalCopy": "Delete Local Copy",
+        "keepAsNewResume": "Keep as New Resume",
+        "conflictResolved": "Sync conflict resolved",
+        "guestDraftsTitle": "{count, plural, one {# Guest Draft Found} other {# Guest Drafts Found}}",
+        "guestDraftsDescription": "These resumes were created or edited locally before signing in. Import and sync them to this account?",
+        "importGuestDrafts": "Import to Cloud",
+        "discardGuestDrafts": "Discard Drafts",
+        "guestDraftsImported": "Guest drafts imported and synced",
+        "guestDraftsDismissed": "Local guest drafts discarded",
+        "entitlementProSynced": "Pro synced: {remaining} / {total} AI credits remaining",
+        "entitlementFree": "No Pro entitlement found on this account yet",
+        "cloudSyncDone": "Cloud sync complete: pulled {pulled, plural, one {# update} other {# updates}}, pushed {pushed, plural, one {# resume} other {# resumes}}",
+        "syncFailed": "Sync failed. Try again later.",
+        "completingSignIn": "Completing Sign in with Apple and syncing Pro status...",
+        "callbackMissingCode": "Missing Apple sign-in authorization code.",
+        "signInSuccess": "Signed in with Apple and synced account",
+        "signInFailedTitle": "Sign in with Apple failed",
+        "signInFailed": "Couldn't complete Sign in with Apple. Try again from Settings.",
+        "backToSettings": "Back to Settings"
       },
       "ai": {
         "title": "AI Configuration",
@@ -412,7 +787,7 @@
         },
         "openai": {
           "title": "OpenAI",
-          "description": "Obtain the API key at OpenAI or an open platform compatible with the OpenAI format",
+          "description": "Get an API key from OpenAI or any OpenAI-compatible provider",
           "apiKey": "OpenAI API Key",
           "modelId": "Model ID",
           "apiEndpoint": "API Endpoint, example: https://openai.example.org/v1"
@@ -468,7 +843,7 @@
           "builtinModels": "Built-in models",
           "availableModels": "Available models",
           "builtinModelsHint": "No model ID required",
-          "modelCount": "{count} models",
+          "modelCount": "{count, plural, one {# model} other {# models}}",
           "recommended": "Recommended",
           "usedByText": "Used for writing",
           "usedByPdf": "Used for PDF parsing",
@@ -613,10 +988,10 @@
       },
       "modern": {
         "name": "Two Column",
-        "description": "Classic two-column layout, highlighting personal characteristics"
+        "description": "Clean two-column layout that highlights your key strengths"
       },
       "leftRight": {
-        "name": "Section Title Background",
+        "name": "Header Accent",
         "description": "Distinctive section titles with background color"
       },
       "timeline": {
@@ -625,7 +1000,7 @@
       },
       "minimalist": {
         "name": "Minimalist",
-        "description": "Large amount of whitespace, clean and pure layout style"
+        "description": "Generous whitespace with a clean, uncluttered layout"
       },
       "elegant": {
         "name": "Elegant",
@@ -633,7 +1008,7 @@
       },
       "creative": {
         "name": "Creative",
-        "description": "Visual contrast design, vibrant and personalized"
+        "description": "Bold visual contrast with a vibrant, modern feel"
       },
       "editorial": {
         "name": "Editorial",
@@ -641,14 +1016,60 @@
       },
       "swiss": {
         "name": "Swiss Aesthetic",
-        "description": "Artistic Bauhaus layout with strong typographic hierarchy and geometric accents, showing modern minimalism"
-      }
+        "description": "Bauhaus-inspired layout with strong typographic hierarchy and geometric accents"
+      },
+      "jpRirekisho": {
+        "name": "Japanese JIS Rirekisho",
+        "description": "Traditional Japanese JIS standard resume with Wareki dates, 3:4 photo, and commute details"
+      },
+      "jpShokumukeirekisho": {
+        "name": "Japanese Shokumukeirekisho",
+        "description": "Japanese career history resume highlighting summary, work achievements, and technical skills"
+      },
+      "deLebenslauf": {
+        "name": "German Lebenslauf",
+        "description": "DACH tabular CV with 3:4 headshot, personal data, chronological columns, and signature line"
+      },
+      "deAnschreiben": {
+        "name": "German DIN 5008 Anschreiben",
+        "description": "DIN 5008 German cover letter strictly grounded in your resume entries for Bewerbungsmappe"
+      },
+      "frCv": {
+        "name": "French Modern CV",
+        "description": "French two-column CV with 3:4 photo, Permis B mobility, and Alternance rhythm callout"
+      },
+      "frLettreMotivation": {
+        "name": "French Lettre de motivation",
+        "description": "French cover letter with Objet, Madame/Monsieur, and Alternance/CDI phrasing"
+      },
+      "regions": {
+        "all": "All Styles",
+        "general": "General / ATS",
+        "jp": "Japan (JIS)",
+        "de": "Germany (DACH)",
+        "fr": "France / FR"
+      },
+      "showFeatured": "Show featured templates",
+      "viewAll": "View all templates",
+      "previewContent": "Preview content",
+      "sampleResume": "Sample resume",
+      "createCopyWithTemplate": "Create a copy with this template",
+      "jakesLatex": {
+        "name": "Jake's Engineering (LaTeX)",
+        "description": "Code-free LaTeX single-column engineering layout with crisp rules and vector PDF."
+      },
+      "careerHybrid": {
+        "name": "Career Change Hybrid",
+        "description": "Skills-first ATS single-column layout highlighting transferable strengths for transitions & gaps."
+      },
+      "defaultColor": "Template Default",
+      "defaultColorShort": "Default"
     }
   },
   "aiTranslateDialog": {
-    "trigger": "AI English Resume",
+    "trigger": "AI Resume Translate",
     "title": "Translate to US-Style English Resume",
-    "description": "Creates a new idiomatic American English resume copy tailored for ATS & recruiters while keeping your original resume untouched.",
+    "description": "Creates a localized resume copy tailored to your target market (US, Germany, France, or Japan) while keeping the original intact.",
     "usAtsLabel": "Apply US No-Photo ATS Mode (Recommended)",
     "usAtsDesc": "Automatically hides headshot, date of birth, and employment status, and switches to US Letter (8.5 × 11 in) with MMM YYYY dates.",
     "instructionsLabel": "Target Role or Preferences (Optional)",
@@ -661,57 +1082,99 @@
       "success": "Created US-style English resume copy"
     },
     "error": {
-      "configRequired": "Please configure an AI model first",
+      "configRequired": "AI resume translation requires a synced EasyResume iOS Pro membership.",
       "configureButton": "Configure",
       "emptyResume": "Resume is empty. Add content before translating."
-    }
+    },
+    "targetLabel": "Target Market & Language",
+    "targets": {
+      "en-us": "United States — English (US ATS)",
+      "de-de": "Germany / DACH — Deutsch (DIN Lebenslauf)",
+      "fr-fr": "France — Français (CV Moderne)",
+      "ja-jp": "Japan — 日本語 (JIS 履歴書)"
+    },
+    "targetComplianceDesc": {
+      "en-us": "Applies US ATS mode (no photo/DOB, US Letter, Classic single-column template, MMM YYYY dates).",
+      "de-de": "Applies DACH DIN mode (Tabellarischer Lebenslauf, 3:4 photo, A4, MM/YYYY dates).",
+      "fr-fr": "Applies French CV mode (CV Moderne, 3:4 photo, A4, MM/YYYY dates).",
+      "ja-jp": "Applies Japanese JIS mode (JIS Rirekisho, 3:4 photo, A4, YYYY/MM dates)."
+    },
+    "privacyNote": "Sends your resume experience, education, and skills to our cloud AI service using Pro credits. Your name, email, phone, photo, and personal links are stripped before sending and restored locally."
   },
   "pdfExport": {
     "modal": {
       "title": "Export Resume",
-      "subtitle": "Select the format you want to export your resume",
+      "subtitle": "Choose an export format",
       "pageSizeLabel": "Paper Size",
-      "pdfDesc": "Generate a paginated PDF (A4 / US Letter) in your browser with selectable text and links.",
+      "pdfDesc": "Generate a paginated PDF (A4 / B5 / US Letter) in your browser with selectable text and links.",
+      "packetDescDe": "Combines DIN 5008 Anschreiben → Lebenslauf → certificate attachments into one complete Bewerbungsmappe PDF.",
+      "packetDescFr": "Combines Lettre de motivation → CV Français → certificate attachments into one Dossier de candidature PDF.",
+      "packetDescDefault": "Merges your current resume and certificate images into one combined A4 PDF packet.",
       "longPagePdfDesc": "Renders the entire resume as an image in a custom-height, single-page PDF. Best for online preview and sharing; not recommended for printing, text selection, or ATS parsing.",
       "longPageImageDesc": "Exports the entire resume as a single tall PNG. Best for mobile preview, portfolios, and image uploads; not recommended for formal applications or printing.",
       "printDesc": "Open the system print dialog to print or save a PDF.",
-      "jsonDesc": "Export your resume data as JSON to backup or transfer between devices.",
+      "jsonDesc": "Export your resume as JSON to back up or transfer between devices.",
       "markdownDesc": "Convert to plain Markdown text for easy sharing with AI models.",
-      "privacyNotice": "EasyResume promises never to collect, upload, or store any of your resume data. Your privacy is fully protected."
+      "moreFormats": "More formats (Image-only PDF, PNG, JSON, Markdown)",
+      "privacyNotice": "This PDF is generated locally in your browser. Nothing is uploaded when you export.",
+      "docxDesc": "Generate a clean, single-column ATS-compliant .docx file for recruiters and portals requiring Word.",
+      "targetCompanyPlaceholder": "Optional: Target company (for filename)",
+      "targetRolePlaceholder": "Optional: Target role (e.g. Staff Engineer)",
+      "redactContactsLabel": "Redact email & phone (for recruiter forwarding)",
+      "logApplicationLabel": "Save to local Application Log on export",
+      "packetDescJp": "Export both JIS Rirekisho and Shokumukeirekisho from your single data source as one lightweight PDF.",
+      "anonymizedPdfDesc": "Automatically masks name, email, phone, companies, and schools for safe Reddit or forum reviews.",
+      "sizeCheckBadge": "Last export size: {size} — Verified for portal upload limits",
+      "deckblattTitle": "Include German Deckblatt (Cover Sheet)",
+      "deckblattDesc": "Adds a formal DIN Bewerbung cover page ahead of Anschreiben and Lebenslauf in the packet PDF.",
+      "jpConveniencePrintTitle": "Japan Convenience Store Print Ready (7-Eleven / Lawson / FamilyMart)",
+      "jpConveniencePrintDesc": "Exported A4 PDF stays under 2 MB with adaptive compression. Print directly via Network Print or PrintSmash (select A4 single or A3 2-up spread at the copier).",
+      "sizeCheckOverLimit": "Last export size: {size} — Exceeds 2 MB portal upload limit",
+      "emptyResumeTitle": "Resume Content Is Empty",
+      "emptyResumeDesc": "This resume has no content yet. Exporting now would generate a blank white page. Add your details first before exporting."
     },
     "button": {
       "export": "Export",
-      "exportPdf": "Local PDF",
-      "exportLongPagePdf": "PDF (Long Page)",
+      "exportPdf": "Download PDF",
+      "exportPacket": "Application Packet PDF",
+      "exportLongPagePdf": "Image-only PDF",
       "exportLongPageImage": "PNG (Long Image)",
-      "exportJson": "Export JSON Config",
+      "exportJson": "Export JSON",
       "exportMarkdown": "Export Markdown",
       "exporting": "Exporting...",
       "exportingJson": "Exporting...",
       "exportingMarkdown": "Exporting...",
-      "print": "Browser Print"
+      "print": "Browser Print",
+      "exportDocx": "Export Editable Word (.docx)",
+      "exportPacketJp": "Export Linked Rirekisho + Shokumukeirekisho PDF",
+      "exportAnonymizedPdf": "Export Anonymized PDF (Reddit Safe)"
     },
     "toast": {
-      "success": "PDF exported successfully",
+      "success": "PDF exported",
+      "packetSuccess": "Application packet exported",
       "error": "PDF export failed",
-      "imageSuccess": "PNG long image exported successfully",
+      "imageSuccess": "PNG exported",
       "imageError": "PNG long image export failed",
-      "jsonSuccess": "Configuration exported successfully",
-      "jsonError": "Configuration export failed",
-      "markdownSuccess": "Markdown exported successfully",
-      "markdownError": "Markdown export failed"
+      "jsonSuccess": "JSON exported",
+      "jsonError": "JSON export failed",
+      "markdownSuccess": "Markdown exported",
+      "markdownError": "Markdown export failed",
+      "docxSuccess": "Editable Word (.docx) exported",
+      "docxError": "DOCX export failed",
+      "anonymizedSuccess": "Anonymized PDF exported safely",
+      "emptyResumeWarning": "Your resume is empty. Please add content before exporting to PDF."
     }
   },
   "previewDock": {
     "switchTemplate": "Switch Template",
-    "translateResume": "AI Translate to US English Resume",
+    "translateResume": "AI Translate Resume",
     "pageBreak": "End of Page {page}",
     "grammarCheck": {
       "idle": "AI Grammar Check",
       "checking": "Checking...",
-      "configurePrompt": "Please configure AI Model",
+      "configurePrompt": "Configure an AI model first",
       "configureButton": "Configure",
-      "errorToast": "Grammar check failed, please try again"
+      "errorToast": "Grammar check failed. Try again."
     },
     "sidePanel": {
       "expand": "Expand Side Panel",
@@ -726,11 +1189,11 @@
       "collapse": "Collapse Preview Panel"
     },
     "github": "GitHub",
-    "contact": "Contact Me",
+    "contact": "Contact Us",
     "backToDashboard": "Back to Dashboard",
     "copyResume": {
       "tooltip": "Copy Resume",
-      "success": "Resume copied successfully",
+      "success": "Resume duplicated",
       "error": "Failed to copy resume"
     },
     "export": {
@@ -742,30 +1205,55 @@
     },
     "autoOnePage": {
       "tooltip": "Auto Fit One Page",
-      "enabled": "One page mode enabled",
-      "disabled": "One page mode disabled",
-      "cannotFit": "Scaled to 90%, but the content still exceeds one page. The PDF will keep multiple pages. Shorten the content or adjust font size, spacing and margins."
+      "enabled": "One-page mode enabled",
+      "disabled": "One-page mode disabled",
+      "cannotFit": "Scaled to 90%, but the content still exceeds one page. The PDF will keep multiple pages. Shorten the content or adjust font size, spacing and margins.",
+      "enabledTwoPage": "Auto-Fit 2 Pages enabled",
+      "tooltipOff": "Auto Fit Pages (1P / 2P)",
+      "tooltipOnePage": "Auto Fit 1 Page (click for 2 pages)",
+      "tooltipTwoPage": "Auto Fit 2 Pages (click to disable)",
+      "disabledTwoPage": "Auto-Fit 2 Pages disabled",
+      "cannotFitOnePage": "Scaled to {minScale}%, but the content still exceeds 1 page. The PDF will keep multiple pages. Shorten the content or adjust font size, spacing, and margins.",
+      "cannotFitTwoPage": "Scaled to {minScale}%, but the content still exceeds 2 pages. Shorten the content or adjust font size, spacing, and margins."
     },
     "backup": {
       "configured": "Backed up",
       "notConfigured": "Not backed up",
-      "clickToConfigure": "Click to configure"
+      "clickToConfigure": "Click to configure",
+      "needsPermission": "Re-authorize",
+      "clickToReauthorize": "Click to restore local folder auto-save permission",
+      "clickToManage": "Click to manage local folder and PDF sync settings"
+    },
+    "pageMeter": {
+      "fitsOnePage": "{pages}p · Fits 1 page",
+      "slightOverflow": "{pages}p · +{lines} lines over",
+      "multiPage": "{pages} pages",
+      "safeFitButton": "Safe Fit 1p (≥10pt)",
+      "safeFitApplied": "Adjusted spacing safely to fit 1 page (≥10pt body floor kept)"
     }
   },
   "workbench": {
     "sidePanel": {
       "layout": {
         "title": "Layout",
-        "addCustomSection": "Add Module",
+        "addCustomSection": "Add Section",
         "addCustomSectionOption": "Add Custom Section",
         "standardSections": {
           "skills": "Skills",
           "experience": "Experience",
           "projects": "Projects",
           "education": "Education",
-          "selfEvaluation": "Self Evaluation",
+          "selfEvaluation": "Summary",
           "publications": "Publications",
           "certificates": "Certificates"
+        },
+        "pageMarginIncrease": "Increase",
+        "pageMarginDecrease": "Decrease",
+        "structurePresets": {
+          "title": "1-Click Structure Presets",
+          "freshGrad": "Fresh Grad",
+          "careerChange": "Career Pivot",
+          "experienced": "Experienced"
         }
       },
       "theme": {
@@ -776,8 +1264,8 @@
         "title": "Typography",
         "font": {
           "title": "Font",
-          "notosanssc": "Noto Sans SC",
-          "sourcehanserifsc": "Source Han Serif SC",
+          "notosanssc": "Noto Sans",
+          "sourcehanserifsc": "Source Han Serif",
           "note": "Noto Sans SC and Source Han Serif SC are used under the SIL Open Font License."
         },
         "lineHeight": {
@@ -806,6 +1294,12 @@
         },
         "paragraphSpacing": {
           "title": "Paragraph Spacing"
+        },
+        "densityPresets": {
+          "title": "Layout Density (≥10pt Safe)",
+          "compact": "Compact",
+          "balanced": "Balanced",
+          "spacious": "Spacious"
         }
       },
       "mode": {
@@ -817,7 +1311,32 @@
         },
         "usAtsMode": {
           "title": "US No-Photo ATS Mode",
-          "description": "Hides headshot, birth date, and employment status, and sets US Letter paper with MMM YYYY dates for US/CA/UK compliance."
+          "description": "Hides headshot, birth date, and employment status, and sets US Letter paper with MMM YYYY dates for US ATS compliance."
+        },
+        "complianceMode": {
+          "title": "Regional Compliance",
+          "options": {
+            "standard": "Standard (A4)",
+            "us-ats": "US No-Photo ATS (Letter)",
+            "jp-jis": "Japan JIS (3:4 Photo · A4)",
+            "de-din": "Germany / DACH (DIN · 3:4 Photo)",
+            "fr-cv": "France / Alternance (CV · 3:4 Photo)",
+            "uk-cv": "UK CV (No Photo · A4)",
+            "au-resume": "Australia Resume (No Photo · A4)",
+            "sg-resume": "Singapore Resume (Optional Photo · A4)",
+            "ca-resume": "Canada Resume (No Photo · Letter)"
+          },
+          "descriptions": {
+            "standard": "Keeps all basic profile fields visible with A4 paper size and standard dates.",
+            "us-ats": "Hides headshot, birth date, and employment status, and sets US Letter paper with MMM YYYY dates for US ATS compliance.",
+            "jp-jis": "Uses Japan A4 & 3:4 photo norms, prioritizes JIS templates, and enables Furigana, station, and dependents fields.",
+            "de-din": "Uses DACH A4, MM/YYYY & 3:4 photo norms, and enables birthplace, nationality, Anschreiben, and Bewerbungsmappe export.",
+            "fr-cv": "Uses France A4, MM/YYYY & 3:4 photo norms, and enables Permis, Alternance rhythm, and Lettre de motivation packet export.",
+            "uk-cv": "A4 paper, photo hidden, sensitive fields hidden, ready for 2-page UK CV conventions.",
+            "au-resume": "A4 paper, photo hidden, tailored for Australian employers and recruiter .docx workflows.",
+            "sg-resume": "A4 paper, photo hidden, displays Work Authorization (Citizen / PR / EP / S Pass) cleanly.",
+            "ca-resume": "US Letter paper, photo and protected fields hidden for Canadian ATS portals."
+          }
         },
         "useIconMode": {
           "title": "Icon Mode"
@@ -831,16 +1350,102 @@
         "dateFormat": {
           "title": "Date Format",
           "shortMonth": "Jun 2024 (MMM YYYY)"
+        },
+        "zeroAiMode": {
+          "title": "Pure Manual (Zero-AI Mode)",
+          "description": "Hide all AI polish & translate buttons across the editor"
         }
       }
     },
     "basicPanel": {
       "emailUnderline": "Show underline",
       "title": "Profile",
-      "avatar": "Avatar",
+      "avatar": "Profile Photo",
       "usAtsMode": {
         "title": "US No-Photo ATS Mode",
-        "description": "US, Canadian, and UK recruiters expect resumes without photos, birth dates, or status fields. Toggle on to hide them non-destructively and switch to US Letter."
+        "description": "US resume standards prohibit photos, birth dates, and marital/employment status. Hides them non-destructively and switches to US Letter."
+      },
+      "complianceMode": {
+        "title": "Regional Compliance",
+        "options": {
+          "standard": "Standard (A4)",
+          "us-ats": "US No-Photo ATS (Letter)",
+          "jp-jis": "Japan JIS (3:4 Photo · A4)",
+          "de-din": "Germany / DACH (DIN · 3:4 Photo)",
+          "fr-cv": "France / Alternance (CV · 3:4 Photo)",
+          "uk-cv": "UK CV (No Photo · A4)",
+          "au-resume": "Australia Resume (No Photo · A4)",
+          "sg-resume": "Singapore Resume (Optional Photo · A4)",
+          "ca-resume": "Canada Resume (No Photo · Letter)"
+        },
+        "descriptions": {
+          "standard": "Keeps all basic profile fields visible with A4 paper size and standard dates.",
+          "us-ats": "Hides headshot, birth date, and employment status, and sets US Letter paper with MMM YYYY dates for US ATS compliance.",
+          "jp-jis": "Uses Japan A4 & 3:4 photo norms, prioritizes JIS templates, and enables Furigana, station, and dependents fields.",
+          "de-din": "Uses DACH A4, MM/YYYY & 3:4 photo norms, and enables birthplace, nationality, Anschreiben, and Bewerbungsmappe export.",
+          "fr-cv": "Uses France A4, MM/YYYY & 3:4 photo norms, and enables Permis, Alternance rhythm, and Lettre de motivation packet export.",
+          "uk-cv": "A4 paper, photo hidden, sensitive fields hidden, ready for 2-page UK CV conventions.",
+          "au-resume": "A4 paper, photo hidden, tailored for Australian employers and recruiter .docx workflows.",
+          "sg-resume": "A4 paper, photo hidden, displays Work Authorization (Citizen / PR / EP / S Pass) cleanly.",
+          "ca-resume": "US Letter paper, photo and protected fields hidden for Canadian ATS portals."
+        }
+      },
+      "regionalFields": {
+        "title": "Regional Profile Fields",
+        "fields": {
+          "furigana": {
+            "label": "Furigana (Reading)",
+            "placeholder": "e.g. サトウ ケンタ"
+          },
+          "nearestStation": {
+            "label": "Nearest Station",
+            "placeholder": "e.g. Shibuya Station"
+          },
+          "commuteTime": {
+            "label": "Commute Time",
+            "placeholder": "e.g. ~35 min"
+          },
+          "dependentsCount": {
+            "label": "Dependents",
+            "placeholder": "e.g. 0"
+          },
+          "hasSpouse": {
+            "label": "Spouse",
+            "placeholder": "e.g. None / Yes"
+          },
+          "birthPlace": {
+            "label": "Birthplace (Geburtsort)",
+            "placeholder": "e.g. Augsburg"
+          },
+          "nationality": {
+            "label": "Nationality",
+            "placeholder": "e.g. Deutsch"
+          },
+          "drivingLicense": {
+            "label": "Driver's License (Permis)",
+            "placeholder": "e.g. Permis B"
+          },
+          "alternanceRhythm": {
+            "label": "Alternance Rhythm",
+            "placeholder": "e.g. 3 sem. entreprise / 1 sem. école"
+          },
+          "targetCompany": {
+            "label": "Target Company (Cover Letter)",
+            "placeholder": "e.g. AlpenCloud GmbH / Mistral Mobile"
+          },
+          "salaryExpectation": {
+            "label": "Salary Expectation (Gehaltsvorstellung)",
+            "placeholder": "e.g. 72,000 EUR gross/year"
+          },
+          "earliestStartDate": {
+            "label": "Earliest Start / Notice Period",
+            "placeholder": "e.g. Immediate / 3 months notice"
+          },
+          "workAuthorization": {
+            "label": "Work Authorization / Visa Status",
+            "placeholder": "e.g. US Citizen / Green Card / H-1B / OPT"
+          }
+        }
       },
       "basicField": "Basic",
       "customField": "Custom",
@@ -861,13 +1466,97 @@
         "website": "Website",
         "location": "Location",
         "birthDate": "Birth Date",
-        "employementStatus": "Employ"
+        "employementStatus": "Availability",
+        "workAuthorization": "Work Authorization",
+        "languagesLabel": "Languages"
       },
       "fieldVisibility": {
         "show": "Show",
         "hide": "Hide"
       },
-      "githubContributions": "GitHub Contributions"
+      "githubContributions": "GitHub Contributions",
+      "layoutCenter": "Center",
+      "layoutLeft": "Left",
+      "layoutRight": "Right",
+      "placeholders": {
+        "field": "Enter {field}",
+        "githubToken": "Enter GitHub access token",
+        "githubUsername": "Enter GitHub username"
+      },
+      "align": {
+        "left": "Align Left",
+        "center": "Align Center",
+        "right": "Align Right"
+      },
+      "atsGuardrail": {
+        "title": "Current layout may hinder US ATS parsing",
+        "description": "Multi-column or regional templates can scramble text order in Applicant Tracking Systems. Switch to a single-column ATS template for best results.",
+        "switchClassic": "Switch to ATS Classic",
+        "openAudit": "Open ATS Resume Checker"
+      },
+      "signature": {
+        "title": "Handwritten Signature (Unterschrift)",
+        "description": "Draw or upload a signature to render at the bottom of your German Lebenslauf and Anschreiben.",
+        "save": "Save Signature",
+        "clear": "Clear",
+        "upload": "Upload PNG/JPG",
+        "remove": "Remove"
+      },
+      "coverLetter": {
+        "titleDe": "German Cover Letter (DIN 5008 Anschreiben)",
+        "titleFr": "French Cover Letter (Lettre de motivation)",
+        "description": "Leave blank to auto-compose from your resume, or edit / generate a tailored letter below.",
+        "subjectLabel": "Subject",
+        "subjectPlaceholderDe": "Leave blank for automatic Betreff",
+        "subjectPlaceholderFr": "Leave blank for automatic Objet",
+        "salutationLabel": "Salutation",
+        "salutationPlaceholderDe": "Sehr geehrte Damen und Herren,",
+        "salutationPlaceholderFr": "Madame, Monsieur,",
+        "bodyLabel": "Letter Body (paragraphs separated by blank lines)",
+        "bodyPlaceholder": "Write custom paragraphs or click Insert Default Draft / AI Generate...",
+        "insertDraft": "Insert Default Draft",
+        "resetAuto": "Reset to Auto",
+        "draftInserted": "Default draft inserted",
+        "resetDone": "Cover letter reset to automatic mode",
+        "aiButton": "AI Generate from JD",
+        "aiDialogTitle": "AI Cover Letter Generator",
+        "aiDialogDesc": "Generates formal body paragraphs strictly from your real resume and the target Job Description.",
+        "jdLabel": "Target Job Description (Optional)",
+        "jdPlaceholder": "Paste the job description or key requirements...",
+        "previewLabel": "Generated Cover Letter Body (Editable)",
+        "generating": "Generating...",
+        "generateAction": "Generate Draft",
+        "applyAction": "Apply to Cover Letter",
+        "aiApplied": "Cover letter body updated",
+        "emptyResume": "Resume is empty. Add experience or summary first.",
+        "titleEn": "Cover Letter (Linked to Resume)",
+        "titleJp": "Motivation & Cover Statement",
+        "subjectPlaceholderJp": "Leave blank for automatic cover letter subject",
+        "subjectPlaceholderEn": "Application for [Position Title]",
+        "salutationPlaceholderJp": "Hiring Manager / Recruitment Team",
+        "salutationPlaceholderEn": "Dear Hiring Manager,"
+      },
+      "languages": {
+        "title": "Languages (CEFR)",
+        "description": "Structured CEFR language levels (A1–C2 / Native / Bilingual) for DACH, French, and global resumes.",
+        "sectionLabel": "Languages",
+        "addButton": "Add Language",
+        "namePlaceholder": "e.g. German / English / French",
+        "notePlaceholder": "Optional certificate or note (e.g. TOEIC 920 / Goethe C1)"
+      },
+      "jpEduCalc": {
+        "title": "Japanese School Timeline Auto-Calculator",
+        "action": "Auto-Fill Dates",
+        "desc": "Calculates standard Japanese High School & University enrollment/graduation dates from your birth date.",
+        "needBirthDate": "Please enter your Birth Date first.",
+        "highSchoolPlaceholder": "High School Name",
+        "universityPlaceholder": "University Name",
+        "success": "Added standard Japanese education timeline"
+      },
+      "github": {
+        "accessToken": "Access Token",
+        "username": "Username"
+      }
     },
     "experiencePanel": {
       "title": "Work Experience",
@@ -879,10 +1568,17 @@
         "details": "Responsible for core product development..."
       },
       "placeholders": {
-        "company": "company name",
-        "position": "job title",
-        "date": "employment period",
-        "details": "job responsibilities and achievements"
+        "company": "Company name",
+        "position": "Job title",
+        "date": "Employment period",
+        "details": "Responsibilities and achievements"
+      },
+      "addCareerBreakButton": "Add Career Break",
+      "careerBreakDefaults": {
+        "title": "Career Break — Family Care / Study / Relocation",
+        "subtitle": "Planned Sabbatical",
+        "date": "2024-01 - 2024-12",
+        "details": "<ul><li><p>Completed relevant coursework/certifications and maintained domain skills during planned career break.</p></li></ul>"
       }
     },
     "experienceItem": {
@@ -890,13 +1586,15 @@
         "company": "Company Name",
         "position": "Position",
         "date": "Employment Period",
-        "details": "Job Responsibilities"
+        "details": "Job Responsibilities",
+        "tags": "Master Resume Tags"
       },
       "placeholders": {
         "company": "Enter company name",
         "position": "e.g., Frontend Engineer",
         "date": "e.g., 2020-Present",
-        "details": "Describe your responsibilities and achievements in this role"
+        "details": "Describe your responsibilities and achievements in this role",
+        "tags": "e.g. Backend, Leadership, Cloud (comma-separated)"
       },
       "buttons": {
         "edit": "Edit",
@@ -907,23 +1605,26 @@
       "visibility": {
         "show": "Show",
         "hide": "Hide"
-      }
+      },
+      "untitled": "Untitled Company"
     },
     "projectPanel": {
-      "title": "Project Experience",
+      "title": "Projects",
       "addButton": "Add Project",
       "defaultProject": {
         "name": "Personal Project",
         "description": "Project Description",
         "role": "Responsibilities",
-        "date": "2023.01 - 2023.06"
+        "date": "2023.01 - 2023.06",
+        "technologies": "Tech Stack"
       },
       "placeholders": {
         "name": "Project Name",
         "description": "Briefly describe project background and goals",
         "role": "Your role and responsibilities in the project",
         "date": "Project time range",
-        "link": "Project link "
+        "link": "Project link",
+        "technologies": "Technologies and tools used"
       }
     },
     "projectItem": {
@@ -957,7 +1658,8 @@
       "visibility": {
         "show": "Show",
         "hide": "Hide"
-      }
+      },
+      "untitled": "Untitled Project"
     },
     "educationPanel": {
       "title": "Education",
@@ -991,8 +1693,8 @@
         "school": "Enter school name",
         "degree": "Select degree",
         "major": "Enter major",
-        "date": "Enter study time range",
-        "description": "Enter school description",
+        "date": "e.g., Sep 2020 – Jun 2024",
+        "description": "Coursework, honors, or activities",
         "gpa": "Enter GPA",
         "location": "Enter location"
       },
@@ -1005,7 +1707,8 @@
       "visibility": {
         "show": "Show",
         "hide": "Hide"
-      }
+      },
+      "untitled": "Untitled School"
     },
     "publicationsPanel": {
       "intro": "Highlight papers and research relevant to your application. Empty fields are omitted from your resume.",
@@ -1061,7 +1764,9 @@
       "tips": "Upload or paste (Cmd/Ctrl + V) images directly. Adjust width ratio for horizontal layout.",
       "width": "Width (%)",
       "delete": "Delete",
-      "empty": "No images yet. Please upload or paste images."
+      "empty": "No certificates yet. Upload or paste an image.",
+      "formatError": "Unsupported file format",
+      "uploadError": "Upload failed"
     },
     "logoUploader": {
       "label": "Logo",
@@ -1116,6 +1821,59 @@
         "next": "Next",
         "page": "Page {page}"
       }
+    },
+    "page": {
+      "outline": "Outline",
+      "editSection": "Edit section",
+      "clickToEditHint": "Click a section on the page to edit",
+      "sectionsAndStyle": "Sections and style",
+      "closePanel": "Close panel"
+    },
+    "mobile": {
+      "basicInfo": "Basic Info",
+      "editSection": "Edit section",
+      "tabs": {
+        "content": "Content",
+        "style": "Style",
+        "preview": "Preview"
+      }
+    },
+    "customPanel": {
+      "add": "Add",
+      "untitled": "Untitled Item",
+      "labels": {
+        "title": "Title",
+        "subtitle": "Subtitle",
+        "dateRange": "Date Range",
+        "description": "Description"
+      },
+      "placeholders": {
+        "title": "Enter title",
+        "subtitle": "Enter subtitle",
+        "dateRange": "e.g. 2023.01 - 2024.01",
+        "description": "Enter detailed description..."
+      }
+    },
+    "editorHeader": {
+      "untitled": "Untitled Resume",
+      "titlePlaceholder": "Resume name"
+    },
+    "editPanel": {
+      "focusHint": "Click the section title to edit"
+    },
+    "skillPanel": {
+      "placeholder": "Describe your skills, strengths, and tools..."
+    },
+    "selfEvaluationPanel": {
+      "placeholder": "Summarize your background, key strengths, and career highlights..."
+    },
+    "multiTab": {
+      "syncedMessage": "Another browser tab updated this resume. Latest saved changes have been synced.",
+      "mergedMessage": "Another tab modified this resume. Saved changes from the other tab were preserved and merged with your edits.",
+      "conflictMessage": "Multi-tab edit conflict: another tab saved newer changes. Saving is paused to protect your saved data.",
+      "useLatest": "Use other tab version",
+      "keepMine": "Keep my changes",
+      "dismiss": "Dismiss"
     }
   },
   "field": {
@@ -1131,7 +1889,7 @@
     "linkPlaceholder": "Enter a URL, for example https://example.com",
     "linkApply": "Apply",
     "linkRemove": "Remove",
-    "linkInvalid": "Please enter a valid URL",
+    "linkInvalid": "Enter a valid URL",
     "textColor": "Text Color",
     "fontSize": "Body font size",
     "fontSizeDefault": "Default",
@@ -1177,8 +1935,8 @@
     "all": "All",
     "searchPlaceholder": "Search icons...",
     "noMatchingIcons": "No matching icons found",
-    "tryOtherKeywords": "Please try other search keywords",
-    "selectOtherCategory": "Please select another category",
+    "tryOtherKeywords": "Try a different keyword",
+    "selectOtherCategory": "Try another category",
     "categories": {
       "personal": "Personal Info",
       "education": "Education",
@@ -1249,15 +2007,26 @@
   },
   "aiPolishDialog": {
     "title": "AI Polish",
+    "proCreditsBadge": "Pro {remaining}/{total} left",
+    "proSignInPrompt": "AI polish and translation are included with EasyResume Pro. Unlocked iOS Pro? Sign in with Apple to use your 20 shared cloud AI credits.",
+    "signInWithApple": "Sign in with Apple",
+    "usingProCreditsMode": "Using Pro cloud AI credits ({remaining}/{total} left).",
+    "proCreditsExhaustedNotice": "All 20 included Pro AI credits have been used (cloud sync and all other Pro features stay unlocked forever).",
     "description": {
       "ready": "Add optional instructions, then click \"Start polish\"",
       "polishing": "Polishing your content...",
-      "finished": "Content has been optimized, please check the result"
+      "finished": "Done! Review the suggested changes below."
     },
     "error": {
-      "configRequired": "Please configure AI model first",
+      "configRequired": "AI features require a synced EasyResume iOS Pro membership.",
+      "missingApiKey": "AI features require a synced EasyResume iOS Pro membership.",
+      "invalidApiKey": "Cloud AI authentication failed. Try again later.",
+      "rateLimited": "AI rate limit or quota exceeded. Try again later.",
+      "insufficientCredits": "All 20 included Pro AI credits have been used (other Pro features remain permanently unlocked).",
+      "proRequired": "AI polish and translation require an EasyResume iOS Pro membership. Unlock Pro in the iOS app and sign in with Apple to sync.",
+      "sessionExpired": "Your Apple session expired. Sign in again from Settings.",
       "polishFailed": "Polish failed",
-      "applied": "Polish content applied"
+      "applied": "Changes applied"
     },
     "content": {
       "original": "Original Content",
@@ -1269,8 +2038,27 @@
       "start": "Start polish",
       "regenerate": "Regenerate",
       "generating": "Generating...",
-      "apply": "Apply Content"
-    }
+      "apply": "Apply Changes"
+    },
+    "refreshStatus": "Refresh status",
+    "modes": {
+      "light": "Light Polish (Keep Voice)",
+      "star": "STAR Impact ([X%] Placeholders)",
+      "pivot": "Career Pivot Translator",
+      "pivotRolePlaceholder": "Target role or industry (e.g. IT Support, Product Manager)"
+    },
+    "guidedQuestions": {
+      "scopePlaceholder": "Optional fact: Team size / users / traffic scale?",
+      "outcomePlaceholder": "Optional fact: Real measurable outcome (%, $, time saved)?"
+    },
+    "honestBadge": "Zero-Hallucination · Fact-Grounded",
+    "clicheWarning": "AI clichés detected in source text: {phrases}. Consider replacing with concrete nouns and numbers.",
+    "diffReviewTitle": "Bullet-by-Bullet Red/Green Diff",
+    "diffReviewHint": "Accept, edit, or reject each line individually",
+    "metricFollowUpPrompt": "Contains metric placeholder — click Edit to fill in your own real number (never guess).",
+    "diffAccept": "Accept",
+    "diffEdit": "Edit",
+    "diffReject": "Keep Original"
   },
   "photoConfig": {
     "title": "Photo Settings",
@@ -1279,11 +2067,12 @@
       "title": "Online Link",
       "dragHint": "Drag and drop or click to upload image",
       "sizeLimit": "Image size must not exceed 2MB",
-      "typeLimit": "Please upload an image file",
+      "typeLimit": "Upload an image file",
       "urlPlaceholder": "Enter image link",
-      "invalidUrl": "Invalid image URL or inaccessible, please try another image link",
-      "timeout": "Loading timeout",
-      "loadError": "Failed to load image"
+      "invalidUrl": "Invalid or unreachable image URL. Try another link.",
+      "timeout": "Image took too long to load",
+      "loadError": "Failed to load image",
+      "error": "Upload failed. Try again."
     },
     "config": {
       "aspectRatio": "Aspect Ratio",
@@ -1313,6 +2102,22 @@
       "close": "Close",
       "cancel": "Cancel",
       "removePhoto": "Remove Photo"
+    },
+    "url": {
+      "invalidError": "Invalid or unreachable image URL. Try another link."
+    },
+    "cropTool": {
+      "title": "Local ID Photo Crop & Background",
+      "zoom": "Zoom",
+      "panX": "Horizontal",
+      "panY": "Vertical",
+      "background": "Local Background Replacement",
+      "bgOriginal": "Original",
+      "bgWhite": "White",
+      "bgBlue": "Light Blue",
+      "bgGray": "Soft Gray",
+      "applyButton": "Apply Crop & Background Locally",
+      "applied": "Photo cropped & saved locally"
     }
   },
   "templates": {
@@ -1328,7 +2133,7 @@
   },
   "grammarCheck": {
     "title": "AI Grammar Check",
-    "description": "Found {count} suggestions",
+    "description": "{count, plural, one {Found # suggestion} other {Found # suggestions}}",
     "exit": "Exit",
     "spelling": "Spelling",
     "punctuation": "Punctuation",
@@ -1338,11 +2143,19 @@
     "reason": "Reason",
     "accept": "Apply",
     "ignore": "Ignore",
-    "found_issues": "Found {count} issues",
+    "found_issues": "{count, plural, one {Found # issue} other {Found # issues}}",
     "applied_success": "Changes applied",
     "apply_error": "Text not found, cannot apply automatically",
     "no_errors_title": "Perfect!",
-    "no_errors_desc": "No grammar or punctuation errors found."
+    "no_errors_desc": "No grammar or punctuation errors found.",
+    "errors": {
+      "modelRequired": "Select a writing model in AI Settings first.",
+      "invalidAuth": "Invalid API key or model ID",
+      "noErrors": "No grammar errors found",
+      "parseFailed": "Failed to parse AI response",
+      "requestFailed": "Grammar check request failed. Please check your connection and try again.",
+      "invalidPayload": "Grammar check returned an invalid response payload."
+    }
   },
   "faqDialog": {
     "title": "Frequently Asked Questions (FAQ)",
@@ -1354,16 +2167,528 @@
       },
       "export-failure": {
         "question": "What if export fails or style is broken?",
-        "answer": "1. We recommend using Google Chrome (https://www.google.cn/intl/zh-CN/chrome/) for best compatibility.\n2. If it still fails, try in 'Incognito Mode' to exclude extension interference.\n3. Alternatively, click 'PDF (Backup)' in the export menu and select 'Save as PDF' in the print dialog."
+        "answer": "1. We recommend using Google Chrome (https://www.google.com/chrome/) for best compatibility.\n2. If it still fails, try Incognito mode to rule out browser extensions.\n3. Alternatively, click 'Browser Print' in the export menu and choose 'Save as PDF'."
       },
       "export-methods": {
         "question": "Which export format should I use?",
         "answer": "• PDF: Uses the backend service for high-precision rendering. Recommended for formal applications, printing, and archiving.\n\n• PDF (Long Page): Renders the resume as an image in a custom-height, single-page PDF. Best for online preview and sharing; not recommended for printing, text selection, or ATS parsing.\n\n• PNG (Long Image): Exports the resume as one tall image. Best for mobile preview, portfolios, and image-upload workflows.\n\n• PDF (Backup): Uses the browser's print dialog to save a PDF. Use it when the primary export service is unavailable or when you need to adjust print margins manually.\n\n• JSON Config: Exports a resume data backup for restoration or migration.\n\n• Markdown: Exports plain text for use in other tools."
       },
       "drag-and-drop": {
-        "question": "How do I drag and drop to reorder modules?",
-        "answer": "In the 'Layout' settings of the left edit panel, hover your cursor over the 'Drag Handle' (usually represented by a six-dot icon) on the left side of the module card. Click and hold the left mouse button to drag the module up or down to reorder the sections of your entire resume."
+        "question": "How do I drag and drop to reorder sections?",
+        "answer": "In the Layout panel on the left, hover over the six-dot drag handle next to a section, then click and drag it up or down to reorder your resume."
       }
+    }
+  },
+  "atsCheckDialog": {
+    "trigger": "ATS Checker",
+    "title": "ATS Resume Checker & Keyword Match",
+    "description": "Check ATS compatibility, single-column parsing, US Letter / no-photo compliance, and job description keyword coverage—100% locally in your browser.",
+    "overallScore": "ATS Readiness Score",
+    "structuralScore": "ATS Compatibility",
+    "keywordScore": "Keyword Match",
+    "checklistTitle": "ATS Compatibility Checklist",
+    "jdLabel": "Paste Job Description (JD) to Match Keywords",
+    "jdPlaceholder": "Paste the target job description (English, German, or French) to scan matched and missing keywords...",
+    "missingKeywords": "Missing Keywords ({count})",
+    "matchedKeywords": "Matched Keywords ({count})",
+    "fix": {
+      "switchToClassic": "Switch to Classic",
+      "applyUsAts": "Apply US ATS"
+    },
+    "checks": {
+      "singleColumnTemplate": {
+        "title": "Single-Column ATS Template",
+        "pass": "Current layout uses a single-column ATS-parseable flow.",
+        "warn": "Consider switching to a single-column ATS template.",
+        "fail": "Multi-column or regional layouts may scramble ATS text extraction."
+      },
+      "paperSizeLetter": {
+        "title": "US Letter Paper Size",
+        "pass": "Page size is set to US Letter (8.5 × 11 in).",
+        "warn": "US/Canadian employers expect US Letter instead of A4.",
+        "fail": "Page size is not US Letter."
+      },
+      "paperSizeA4": {
+        "title": "A4 Paper Size",
+        "pass": "Page size is A4 (210 × 297 mm), standard for UK, EU & AU. Switch to US-ATS mode for US Letter.",
+        "warn": "UK, European, and Australian employers expect A4 paper size.",
+        "fail": "Page size is not A4."
+      },
+      "noPhoto": {
+        "title": "No Headshot Photo",
+        "pass": "Photo is hidden to comply with US/CA/UK anti-discrimination norms.",
+        "warn": "Consider hiding your headshot for US/CA/UK applications.",
+        "fail": "Headshot is currently visible; US ATS resumes should omit photos."
+      },
+      "noSensitiveFields": {
+        "title": "Sensitive Personal Fields Hidden",
+        "pass": "Date of birth and marital/employment status are hidden.",
+        "warn": "Hide personal status fields for North American applications.",
+        "fail": "Birth date or status is visible; hide them for US compliance."
+      },
+      "contactComplete": {
+        "title": "Core Contact Info Complete",
+        "pass": "Email, phone, and location are present.",
+        "warn": "Add email, phone, and city/state for recruiter reachability.",
+        "fail": "Missing core contact fields."
+      },
+      "quantifiedImpact": {
+        "title": "Quantified Achievements",
+        "pass": "Strong presence of measurable metrics (%, $, scale, time).",
+        "warn": "Add more numbers/metrics (%, $, latency, users) to impact bullets.",
+        "fail": "No quantified metrics detected."
+      },
+      "actionVerbs": {
+        "title": "Action-Verb Bullet Openers",
+        "pass": "Experience bullets start with strong action verbs.",
+        "warn": "Start bullets with strong action verbs (Architected, Built, Reduced) instead of passive phrasing.",
+        "fail": "Bullets rely on passive phrasing."
+      }
+    },
+    "overAlignedTitle": "Possible JD copy-paste warning",
+    "overAlignedDesc": "Near-100% keyword saturation or verbatim JD sentences can look like AI spam to recruiters. Keep your phrasing natural.",
+    "headlineGapTitle": "Headline alignment tip",
+    "headlineGapDesc": "Your resume headline does not yet match \"{targetTitle}\". Consider honest slash alignment (e.g. Target Role / Actual Title).",
+    "deAiCountLabel": "AI Clichés",
+    "tabs": {
+      "audit": "ATS & JD Match",
+      "recruiter": "10s Recruiter & De-AI",
+      "rawText": "Raw ATS Text"
+    },
+    "synonymAlertTitle": "Wording Variance Alerts ({count})",
+    "synonymAlertItem": "JD asks for \"{jdTerm}\" — you wrote \"{foundAlias}\". Consider adding the exact JD term.",
+    "recruiterScanTitle": "10-Second Recruiter Skim Critique",
+    "deAiSectionTitle": "De-AI Cliché & Buzzword Audit",
+    "deAiClean": "Clean — zero robotic AI filler phrases detected.",
+    "deAiSuggestionPrefix": "Replace with",
+    "rawTextHint": "Exact linear text stream extracted for ATS systems:",
+    "copyRawText": "Copy Raw Text",
+    "rawTextCopied": "Raw ATS text copied",
+    "rawTextCopyFailed": "Failed to copy raw text",
+    "rawTextEmpty": "No extractable text yet.",
+    "recruiterScan": {
+      "structurePass": {
+        "title": "Clean top-to-bottom scan path",
+        "detail": "Single-column reading order lets recruiters scan headline, role titles, and metrics in under 10 seconds."
+      },
+      "structureWarn": {
+        "title": "Multi-column visual split",
+        "detail": "Two-column layouts can scatter dates and job titles during fast visual skimming and ATS parsing."
+      },
+      "impactPass": {
+        "title": "Metric evidence density ({matched}/{total})",
+        "detail": "Strong ratio of concrete numbers (%, $, scale, latency) that stand out in a 10-second skim."
+      },
+      "impactWarn": {
+        "title": "Metric evidence density ({matched}/{total})",
+        "detail": "Add real scope or before/after metrics (%, users, time saved) to top 3 experience bullets — never fabricate numbers."
+      },
+      "deAiPass": {
+        "title": "Natural human voice (0 AI clichés)",
+        "detail": "Free of overused AI filler phrases that trigger recruiter fatigue."
+      },
+      "deAiWarn": {
+        "title": "{count} robotic AI cliché(s) detected",
+        "detail": "Replace generic buzzwords ({phrases}) with specific nouns and outcomes."
+      },
+      "readabilityPass": {
+        "title": "Concise bullet length",
+        "detail": "Bullets stay scannable (1–2 lines) for quick recruiter review."
+      },
+      "readabilityWarn": {
+        "title": "{count} dense wall-of-text bullet(s)",
+        "detail": "Trim bullets over 180 characters into crisp 1–2 line achievements."
+      }
+    },
+    "parserDiagnostics": {
+      "title": "ATS Parser Diagnostics",
+      "tenureLabel": "Parsed Tenure",
+      "tenureYears": "{years} yrs",
+      "unparseableDatesLabel": "Unparseable Dates",
+      "unparseableDatesWarn": "Use YYYY-MM - YYYY-MM",
+      "emDashLabel": "Em-Dashes (—)",
+      "emDashWarn": "Prefer standard hyphens",
+      "iconBulletLabel": "Icon Bullets",
+      "iconBulletWarn": "Use plain bullet points"
+    }
+  },
+  "footer": {
+    "siteInfoAria": "Site information",
+    "languagesAria": "Languages",
+    "about": "About",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use",
+    "contact": "Contact us",
+    "templatesTitle": "Resume Templates",
+    "allTemplates": "All 17 Free Templates",
+    "featuresTitle": "Features",
+    "allFeatures": "All features",
+    "useCasesTitle": "By Use Case",
+    "guidesTitle": "Resume Guides",
+    "allGuides": "All Writing Guides",
+    "security": "Security & Local Privacy",
+    "tokushoho": "Commercial Disclosure (JP)"
+  },
+  "legal": {
+    "contact": "Contact us",
+    "operator": "Site operator",
+    "privacy": {
+      "title": "Privacy Policy",
+      "paragraphs": [
+        "By default, resume drafts and settings are saved locally in this browser. Standard editing, regional formatting, and PDF/packet exports run locally on your device without uploading your resume. You can delete drafts in the dashboard or clear this site's browser data anytime.",
+        "If you choose to sign in with Apple to sync iOS Pro status or cloud resumes, your account entitlement and synced resume JSON are stored in Supabase under strict Row-Level Security so only your authenticated account can read or write them.",
+        "Optional cloud AI features use your shared Pro credits (or your own browser-stored API key when configured). Bullet polishing sends only the selected text snippet; full-resume translation sends your resume sections (experience, education, projects, and skills) through our API to the AI provider, while your name, email, phone, photo, and personal links are stripped beforehand and restored locally.",
+        "Cloudflare processes web requests when you visit the site. If you email us, we receive the contents of your message and your return address."
+      ]
+    },
+    "terms": {
+      "title": "Terms of Use",
+      "paragraphs": [
+        "Use EasyResume to create and manage resumes using information you are authorized to provide. Avoid including unnecessary sensitive personal data when using optional AI features.",
+        "Review your resume, including DeepSeek AI suggestions and regional compliance fields, for accuracy before submitting it. Keep your own JSON backup copies of resumes and exported PDFs."
+      ]
+    }
+  },
+  "seoUi": {
+    "breadcrumbAria": "Breadcrumb",
+    "home": "Home",
+    "templates": "Resume Templates",
+    "features": "Features",
+    "guides": "Guides",
+    "faqTitle": "Frequently Asked Questions",
+    "useTemplateFree": "Use This Template Free",
+    "importJson": "Import Web/iOS JSON",
+    "bestFor": "Best For",
+    "aboutLayout": "About This Layout",
+    "keyHighlights": "Key Highlights",
+    "writingTips": "Writing & Formatting Tips",
+    "previewCaption": "Live A4 / Letter preview · Customizable font, accent color & compliance mode · Watermark-free PDF",
+    "moreTemplates": "More Free Resume Templates",
+    "allTemplatesLink": "View all 17 templates",
+    "whyWorkflow": "Why Job Seekers Use This Workflow",
+    "howItWorks": "How It Works in 4 Simple Steps",
+    "recommendedTemplates": "Recommended Resume Templates",
+    "browseAllTemplates": "Browse all 17 templates",
+    "readMinutes": "{minutes, plural, one {# min read} other {# min read}}",
+    "updatedAt": "Updated {date}",
+    "authorLabel": "By EasyResume Editorial Team",
+    "guideCtaTitle": "Ready to put this into practice?",
+    "guideCtaDesc": "Open EasyResume with zero sign-up, test 17 free general and regional templates, and export a watermark-free PDF locally.",
+    "guideCtaButton": "Build My Resume Free",
+    "moreGuides": "More Resume Guides"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for may have moved. Head back home or browse all 17 free resume templates.",
+    "home": "Back to Home",
+    "templates": "Browse Templates"
+  },
+  "importPage": {
+    "loading": "Importing resume draft and opening workbench...",
+    "success": "Resume draft imported into Workbench",
+    "errorTitle": "Failed to import resume draft",
+    "missingDraft": "No resume draft token (#draft=...) was found in this link.",
+    "invalidDraft": "This resume draft link is corrupted or invalid.",
+    "backToResumes": "Back to Resumes",
+    "confirmTitle": "Import Resume Draft?",
+    "confirmDescription": "Review the draft details below before adding it to your workspace.",
+    "nameLabel": "Name",
+    "templateLabel": "Template",
+    "sectionsLabel": "Sections",
+    "unnamedDraft": "Untitled Resume",
+    "confirmButton": "Import & Open",
+    "cancelButton": "Cancel"
+  },
+  "dateRangeInput": {
+    "startDate": "Start date",
+    "endDate": "End date",
+    "present": "Present"
+  },
+  "resumeStore": {
+    "untitledItem": "Untitled Item",
+    "copySuffix": "Copy",
+    "newResumeTitle": "New Resume"
+  },
+  "githubWidget": {
+    "starOnGitHub": "Star on GitHub",
+    "contributions": "{count, plural, one {# contribution} other {# contributions}}",
+    "loadError": "Failed to load GitHub contributions"
+  },
+  "aboutUi": {
+    "home": "Home",
+    "brandLabel": "Brand",
+    "openLabel": "Open"
+  },
+  "iosApp": {
+    "navLabel": "iOS App",
+    "footerLabel": "Download EasyResume iOS App",
+    "downloadCta": "Download on the App Store",
+    "exportBannerTitle": "Edit on the go with EasyResume iOS App",
+    "exportBannerDesc": "Sync resumes via JSON or Sign in with Apple—update your CV, scan certificates, and export PDFs on iPhone & iPad.",
+    "proGateCta": "Get iOS App for Pro",
+    "pricingCta": "Download EasyResume on the App Store"
+  },
+  "jpTools": {
+    "editor": {
+      "heading": "Japanese Rirekisho & Shokumukeirekisho (MHLW Standard)",
+      "switchRirekisho": "View Rirekisho",
+      "switchShokumu": "View Shokumukeirekisho (Synced)",
+      "calendarLabel": "Calendar Format (Unified Across Document)",
+      "calendarSeireki": "Western (2026)",
+      "calendarWareki": "Japanese Era (Reiwa 8)",
+      "presetLabel": "Rirekisho Format Variant",
+      "presets": {
+        "mhlw": "MHLW Official Standard (Recommended)",
+        "tenshoku": "Mid-Career (Expanded Work History)",
+        "shinsotsu": "New Graduate (Research / Seminar Section)",
+        "arbeit": "Part-Time / Arbeit (Compact A4 + Shifts)",
+        "no-photo": "No-Photo (Foreign / Tech Companies)",
+        "foreigner": "Foreign Residents in Japan (Visa & JLPT Fields)",
+        "jis-legacy": "Legacy JIS Compatibility (Employer-Requested Only)"
+      },
+      "shokumuFormatLabel": "Shokumukeirekisho Layout (3 Formats)",
+      "shokumuFormats": {
+        "reverse-chronological": "Reverse Chronological (Latest First · Recommended)",
+        "chronological": "Chronological (Oldest First)",
+        "career": "Career / Functional (Grouped by Role & Skills)"
+      },
+      "postalLabel": "Auto-fill Japanese Address & Furigana from Postal Code (100% Offline)",
+      "postalPlaceholder": "e.g. 150-0041",
+      "postalAction": "Auto-fill",
+      "postalInvalid": "Enter a 3- or 7-digit Japanese postal code (e.g. 150-0041)",
+      "postalFilled": "Filled address and furigana ({address})",
+      "furiganaLabel": "Name Furigana (Hiragana)",
+      "furiganaPlaceholder": "e.g. さとう けんた",
+      "submissionDateLabel": "Submission Date (Blank = Auto)",
+      "today": "Today",
+      "genderLabel": "Gender (Optional per MHLW Standard)",
+      "genderUnset": "Prefer not to state (Recommended)",
+      "genderMale": "Male",
+      "genderFemale": "Female",
+      "genderOther": "Custom",
+      "genderCustomLabel": "Custom Gender Text",
+      "genderCustomPlaceholder": "Optional custom wording",
+      "addressFuriganaLabel": "Address Furigana (Hiragana)",
+      "addressFuriganaPlaceholder": "e.g. とうきょうとしぶやくじんなん",
+      "targetCompanyLabel": "Target Company (Copy-Paste Guard & Cover Sheet)",
+      "targetCompanyPlaceholder": "e.g. Acme Japan K.K.",
+      "altContactSameLabel": "Alternate Contact: Same as Current Address (同上)",
+      "altContactFuriganaPlaceholder": "Alternate address furigana",
+      "altContactLocationPlaceholder": "Alternate address",
+      "altContactPhonePlaceholder": "Alternate phone",
+      "altContactEmailPlaceholder": "Alternate email",
+      "motivationLabel": "Motivation & Strengths (Rirekisho-Specific)",
+      "motivationPlaceholder": "Falls back to Self Summary when left blank.",
+      "personalRequestsLabel": "Personal Requests (本人希望記入欄)",
+      "personalRequestsDefault": "貴社規定に従います。",
+      "shokumuSelfPrLabel": "Self-PR (Closing Section of Shokumukeirekisho)",
+      "shokumuSelfPrPlaceholder": "Highlight repeatable strengths and measurable impact.",
+      "seminarLabel": "Seminar / Thesis / Student Activities (New Grad)",
+      "seminarPlaceholder": "e.g. Researched distributed systems latency in university lab.",
+      "shiftLabel": "Preferred Days, Hours & Start Date (Part-Time)",
+      "shiftPlaceholder": "e.g. 3-4 days/week, 10:00-18:00, available immediately",
+      "foreignerHeading": "Foreign Resident Fields (Visa & Japanese Level)",
+      "nationalityPlaceholder": "Nationality",
+      "commonNamePlaceholder": "Japanese Alias / Common Name (Optional)",
+      "visaStatusPlaceholder": "Visa Status (e.g. Engineer / Specialist in Humanities / PR)",
+      "visaExpiryPlaceholder": "Period of Stay / Expiry (e.g. Oct 2028)",
+      "japaneseLevelPlaceholder": "Japanese Level (e.g. JLPT N1 / Business)",
+      "visaSponsorPlaceholder": "Work Restriction / Visa Sponsorship",
+      "legacyJisNotice": "Legacy JIS fields (only use if explicitly required by employer)",
+      "nearestStationPlaceholder": "Nearest Station",
+      "commuteTimePlaceholder": "Commute Time",
+      "dependentsPlaceholder": "Dependents (excl. spouse)",
+      "spousePlaceholder": "Spouse (Yes / No)",
+      "companyMismatchTitle": "Target Company Name Mismatch Detected",
+      "companyMismatchDesc": "Your motivation or cover letter still mentions \"{found}\", which differs from your current target company \"{target}\".",
+      "companyMismatchReplaceAction": "Replace with {target}",
+      "companyMismatchFixed": "Replaced all mentions with \"{target}\""
+    },
+    "gakureki": {
+      "title": "Auto-Calculate Japanese Education Years from Birthday",
+      "open": "Open Calculator",
+      "close": "Close",
+      "birthDateLabel": "Birth Date (Auto-detects Jan 1–Apr 1 Hayaumare)",
+      "finalLevelLabel": "Highest Education Level",
+      "levels": {
+        "highschool": "High School",
+        "vocational2": "Vocational School (2-yr)",
+        "juniorCollege2": "Junior College (2-yr)",
+        "university4": "University (4-yr)",
+        "master2": "Graduate School / Master's (2-yr)"
+      },
+      "roninLabel": "Gap / Ronin Years (0–5)",
+      "repeatLabel": "Repeated / Leave Years (0–5)",
+      "applyButton": "Fill Education Timeline",
+      "invalidBirthDate": "Please enter a valid birth date",
+      "applied": "Calculated and populated {count} education entries (replace school names)",
+      "overwriteConfirmMessage": "This will replace your existing {count} education entries. Continue?",
+      "overwriteConfirmAction": "Replace Existing Entries"
+    },
+    "educationLabels": {
+      "entryLabel": "Entrance Label (入学 / 編入)",
+      "entryPlaceholder": "入学 / 編入",
+      "exitLabel": "Graduation Label (卒業 / 卒業見込み)",
+      "exitPlaceholder": "卒業 / 卒業見込み / 修了 / 在学中"
+    },
+    "experienceLabels": {
+      "heading": "Japanese Rirekisho & Shokumukeirekisho Details",
+      "entryLabel": "Join Label (入社 / 入職)",
+      "entryPlaceholder": "入社 / 入職 / 採用",
+      "exitLabel": "Leave Label (退社 / 退職)",
+      "exitPlaceholder": "退社 / 退職 / 一身上の都合により退職",
+      "employmentType": "Employment Type",
+      "employmentTypePlaceholder": "Full-time / Contract / Freelance",
+      "employees": "Company Headcount",
+      "employeesPlaceholder": "e.g. 180 employees",
+      "business": "Company Business",
+      "businessPlaceholder": "e.g. B2B SaaS platform",
+      "capital": "Capital / Listing (Optional)",
+      "capitalPlaceholder": "e.g. 100M JPY / TSE Prime",
+      "techStack": "Tools & Tech Stack",
+      "techStackPlaceholder": "e.g. TypeScript / React / AWS / PostgreSQL"
+    },
+    "photoCrop": {
+      "title": "3:4 ID Photo Cropper (40×30mm · 100% Local)",
+      "subtitle": "Processed strictly in your browser; photos are never uploaded.",
+      "selectPhoto": "Choose Photo",
+      "emptyHint": "Select a photo and align your face inside the guide",
+      "zoom": "Zoom",
+      "offsetX": "Horizontal",
+      "offsetY": "Vertical",
+      "brightness": "Brightness",
+      "bg": {
+        "white": "White",
+        "lightblue": "Light Blue",
+        "gray": "Gray",
+        "original": "Original"
+      },
+      "showGuide": "Show Guide",
+      "hideGuide": "Hide Guide",
+      "reset": "Reset",
+      "applyToResume": "Apply 3:4 Photo to Resume",
+      "downloadSingle": "Save 40×30mm",
+      "downloadLSize": "L-Size 6-up Print Sheet",
+      "noPhotoError": "Please select a photo first",
+      "appliedToast": "Applied 3:4 (40×30mm) ID photo to your resume",
+      "downloadedSingleToast": "Saved 40×30mm ID photo",
+      "downloadedSheetToast": "Saved L-size 6-up sheet for convenience store printing",
+      "loadError": "Could not load the photo for editing. Please choose a local image file.",
+      "exportError": "Unable to export this image due to browser security restrictions. Please upload a local image file."
+    },
+    "aiMask": {
+      "label": "Auto-mask name, contacts & company names before sending to AI"
+    },
+    "selfCheck": {
+      "title": "Japanese Pre-Submission Self-Check",
+      "checks": {
+        "jpRequiredBasics": {
+          "title": "Required Personal Details",
+          "pass": "Name, birth date, phone, and email are complete.",
+          "warn": "Some required personal details are missing.",
+          "fail": "Missing required details (name, birth date, phone, or email)."
+        },
+        "jpCalendarConsistency": {
+          "title": "Unified Calendar Style (Seireki vs Wareki)",
+          "pass": "Dates are consistent across the document.",
+          "warn": "Verify date consistency across sections.",
+          "fail": "Mixed Western (西暦) and Japanese era (和暦) dates detected."
+        },
+        "jpNoAbbreviatedCompany": {
+          "title": "Full Company Names (No (株) Abbreviations)",
+          "pass": "No abbreviated company markers found.",
+          "warn": "Check company names for formal spelling.",
+          "fail": "Abbreviated company notation like (株) found; write 株式会社 in full."
+        },
+        "jpTargetCompanyMismatch": {
+          "title": "Target Company Copy-Paste Check",
+          "pass": "No conflicting company name detected in motivation.",
+          "warn": "Double-check the target company name.",
+          "fail": "A different company name appears in your motivation section."
+        },
+        "jpMhlwCompliance": {
+          "title": "MHLW Standard & Fair Hiring Compliance",
+          "pass": "Follows the current MHLW format without prohibited personal fields.",
+          "warn": "Legacy JIS compatibility mode is active (use MHLW unless requested).",
+          "fail": "Contains a field discouraged by MHLW fair-hiring guidelines (e.g. birthplace)."
+        },
+        "jpMotivationFilled": {
+          "title": "Motivation / Self-PR Length",
+          "pass": "Motivation and self-PR have sufficient detail.",
+          "warn": "Motivation is short; add concrete examples and metrics.",
+          "fail": "Motivation / Self-PR is empty."
+        },
+        "jpNaturalWording": {
+          "title": "Generic Boilerplate / AI-Tone Check",
+          "pass": "Wording looks concrete and natural.",
+          "warn": "Contains multiple generic phrases; personalize with real numbers.",
+          "fail": "Heavy boilerplate detected."
+        }
+      }
+    },
+    "export": {
+      "a3SpreadTitle": "A3/B4 Folded Spread PDF (Convenience Store Print)",
+      "a3SpreadDesc": "Places 2 pages side-by-side on one landscape sheet for Japanese convenience store multi-copy machines.",
+      "konbiniTitle": "Print at Japanese Convenience Stores for ¥10–20/sheet",
+      "konbiniStep1": "Download the free PDF to your phone or PC first (no ¥380–500 built-in print fee).",
+      "konbiniStep2": "Upload the PDF to 7-Eleven Kantan Netprint (no signup) or FamilyMart/Lawson Network Print.",
+      "konbiniStep3": "Print single-sided B&W on plain paper for ¥10–20/page (color ¥50–80).",
+      "sofujoButton": "Print Cover Sheet (送付状)",
+      "copyEmailButton": "Copy Application Email",
+      "emailCopied": "Copied Japanese application email subject and body",
+      "companyMismatchBlockedToast": "Text still mentions \"{found}\" instead of \"{target}\". Fix it above or click Export again to proceed anyway."
+    },
+    "clearLocal": {
+      "title": "Clear All Browser Data (Shared PC / Internet Cafe)",
+      "description": "Permanently erase all resume drafts and settings stored in this browser's localStorage. This cannot be undone.",
+      "button": "Erase All Local Data",
+      "confirmButton": "Confirm Erase All",
+      "clearedToast": "All local resume data in this browser has been erased",
+      "errorToast": "Failed to clear local data"
+    }
+  },
+  "tailorTrack": {
+    "triggerButton": "Tailor & Track",
+    "title": "Master Resume Tailor & Local Application Log",
+    "description": "Toggle individual bullets per job description, filter by tags, archive JD snapshots locally, and export your Work-Search Log CSV.",
+    "tabs": {
+      "tailor": "Master Resume Tailor",
+      "tracker": "Applications & JD Log"
+    },
+    "filterByTag": "Filter roles & projects by tag",
+    "allTags": "Show All",
+    "tagFiltered": "Filtered visible items for tag \"{tag}\"",
+    "tagFilterCleared": "Restored all experiences & projects",
+    "jdLabel": "Paste Target Job Description (100% Local)",
+    "jdPlaceholder": "Paste JD to see missing keywords while toggling bullets below...",
+    "jdMatchSummary": "Matched {matched}/{total} JD keywords · Missing:",
+    "experienceBank": "Experience Bullet Bank",
+    "projectBank": "Project Bullet Bank",
+    "untitledCompany": "Untitled Role",
+    "untitledRole": "Target Role",
+    "shown": "Visible",
+    "hidden": "Hidden",
+    "saveSnapshotTitle": "Save Tailored Version & JD Snapshot Locally",
+    "companyPlaceholder": "Company name",
+    "rolePlaceholder": "Role title",
+    "urlPlaceholder": "Job posting URL (optional)",
+    "saveSnapshotButton": "Save to Local Tracker",
+    "missingCompanyOrRole": "Enter a company or role name first",
+    "applicationSaved": "Saved to local application tracker",
+    "trackerLocalHint": "Stored 100% locally in your browser—archive JDs before postings expire.",
+    "exportUnemploymentCsv": "Export Work-Search Log (.csv)",
+    "noRecordsToExport": "No tracked applications yet",
+    "csvExported": "Exported Work-Search Log CSV",
+    "emptyTracker": "No applications logged yet. Save one from the Tailor tab or when exporting PDF/DOCX.",
+    "viewJd": "View JD",
+    "hideJd": "Hide JD",
+    "deleteRecord": "Delete application record",
+    "status": {
+      "saved": "Saved",
+      "applied": "Applied",
+      "interview": "Interview",
+      "offer": "Offer",
+      "rejected": "Rejected"
     }
   }
 }

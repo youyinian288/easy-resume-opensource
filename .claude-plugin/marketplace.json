@@ -1,0 +1,26 @@
+{
+  "name": "easy-resume",
+  "owner": {
+    "name": "EasyResume",
+    "url": "https://cv.oncebench.com"
+  },
+  "metadata": {
+    "description": "Official EasyResume plugin & Agent Skill bundle for multilingual ATS resumes and regional formats.",
+    "version": "2.0.12"
+  },
+  "plugins": [
+    {
+      "name": "easy-resume",
+      "source": "./",
+      "description": "Build, tailor, audit ATS/JD keyword gaps, and anonymize multilingual resumes with clickable EasyResume editor links.",
+      "version": "2.0.12",
+      "keywords": [
+        "resume",
+        "cv",
+        "ats",
+        "mcp",
+        "skill"
+      ]
+    }
+  ]
+}

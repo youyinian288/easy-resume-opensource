@@ -122,9 +122,22 @@ const writeManifest = async (
   await writeFile(SNAPSHOT_MANIFEST_FILE, fileContent, "utf8");
 };
 
+const launchChromium = async () => {
+  const executablePath = process.env.PLAYWRIGHT_CHROMIUM_EXECUTABLE_PATH?.trim();
+  if (executablePath) {
+    return chromium.launch({ executablePath });
+  }
+  for (const options of [undefined, { channel: "chromium" }, { channel: "chrome" }] as const) {
+    try {
+      return await chromium.launch(options);
+    } catch {}
+  }
+  return chromium.launch();
+};
+
 const ensurePlaywrightBrowser = async () => {
   try {
-    const browser = await chromium.launch();
+    const browser = await launchChromium();
     await browser.close();
   } catch (error) {
     throw new Error(
@@ -152,7 +165,7 @@ const main = async () => {
     await waitForServer();
     console.log("Preview server is ready.");
 
-    const browser = await chromium.launch();
+    const browser = await launchChromium();
     const page = await browser.newPage({
       viewport: {
         width: TEMPLATE_PREVIEW_WIDTH_PX,

@@ -1,28 +1,25 @@
 import { createFileRoute, notFound } from "@tanstack/react-router";
 import { RootNotFound } from "./__root";
+import { SolutionPageView } from "@/components/home/SeoSolutionPages";
 import {
-  SolutionPageView,
-  buildSolutionHead,
-} from "@/features/landing/SeoSolutionPages";
-import { resolveSeoLocale } from "@/config/seo";
+  buildSolutionHeadFromCache,
+  ensureSeoSolutions,
+} from "@/config/seo-loaders";
 
 // English-only keyword page: a Chinese twin would compete with the /zh homepage
 // for "online resume builder", so the other locales return 404.
 export const Route = createFileRoute("/$locale/resume-builder")({
-  loader: ({ params }) => {
+  loader: async ({ params }) => {
     if (params.locale !== "en") {
       throw notFound();
     }
+    await ensureSeoSolutions();
   },
   notFoundComponent: RootNotFound,
-  head: ({ params }) =>
-    buildSolutionHead(resolveSeoLocale(params.locale), "resume-builder"),
+  head: () => buildSolutionHeadFromCache("en", "resume-builder"),
   component: ResumeBuilderPage,
 });
 
 function ResumeBuilderPage() {
-  const { locale } = Route.useParams();
-  return (
-    <SolutionPageView locale={resolveSeoLocale(locale)} slug="resume-builder" />
-  );
+  return <SolutionPageView locale="en" slug="resume-builder" />;
 }

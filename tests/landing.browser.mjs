@@ -66,8 +66,11 @@ for (const locale of ["zh", "en"]) {
         await page.setViewportSize({ width, height: 844 });
         assert.equal((await readLayout(page)).overflow, false);
       }
-      await page.locator(".landing-language").click();
-      await page.waitForURL(`${baseURL}/${locale === "zh" ? "en" : "zh"}`);
+      const targetLocale = locale === "zh" ? "en" : "zh";
+      await page
+        .locator(`footer .landing-footer-language[href="/${targetLocale}"]`)
+        .click();
+      await page.waitForURL(`${baseURL}/${targetLocale}`);
       assert.equal((await readLayout(page)).display, "grid");
       for (const group of ["ai", "storage"]) {
         for (const index of [1, 0]) {
@@ -83,74 +86,60 @@ for (const locale of ["zh", "en"]) {
   );
 }
 
-for (const preference of ["dark", "system"]) {
-  test(
-    `landing stays light without changing ${preference} app preference`,
-    { timeout: 45_000 },
-    async (t) => {
-      const browser = await chromium.launch();
-      t.after(() => browser.close());
-      const page = await browser.newPage({
-        colorScheme: "dark",
-        viewport: { width: 1440, height: 900 },
-      });
-      await page.addInitScript(
-        (theme) => localStorage.setItem("lucky-resume-theme", theme),
-        preference,
-      );
-      await page.route("https://api.github.com/**", (route) => route.abort());
-      await page.route("**/node_modules/.vite/deps/react-grab*", (route) =>
-        route.fulfill({
-          contentType: "application/javascript",
-          body: "export {};",
-        }),
-      );
-      await page.goto(`${baseURL}/zh`);
-      await page.waitForLoadState("networkidle");
-      assert.equal(
-        await page.locator('header [aria-label="切换主题"]').count(),
-        0,
-      );
-      assert.equal(await page.locator("html").getAttribute("class"), "light");
-      assert.equal(
-        await page.evaluate(() => localStorage.getItem("lucky-resume-theme")),
-        preference,
-      );
-      await page.locator(".landing-template-card").first().click();
-      const dialog = page.getByRole("dialog");
-      await dialog.waitFor({ state: "visible" });
-      const background = await dialog.evaluate(
-        (element) => getComputedStyle(element).backgroundColor,
-      );
-      assert.ok(Number(background.match(/\d+/)[0]) > 200, background);
-      await page.keyboard.press("Escape");
-      await page.locator(".landing-nav-cta").click();
-      await page.waitForURL("**/app/dashboard**");
-      await page.waitForFunction(() =>
+test(
+  "landing and app always stay in light mode",
+  { timeout: 45_000 },
+  async (t) => {
+    const browser = await chromium.launch();
+    t.after(() => browser.close());
+    const page = await browser.newPage({
+      colorScheme: "dark",
+      viewport: { width: 1440, height: 900 },
+    });
+    await page.addInitScript(() =>
+      localStorage.setItem("lucky-resume-theme", "dark"),
+    );
+    await page.route("https://api.github.com/**", (route) => route.abort());
+    await page.route("**/node_modules/.vite/deps/react-grab*", (route) =>
+      route.fulfill({
+        contentType: "application/javascript",
+        body: "export {};",
+      }),
+    );
+    await page.goto(`${baseURL}/zh`);
+    await page.waitForLoadState("networkidle");
+    assert.equal(
+      await page.locator('header [aria-label="切换主题"]').count(),
+      0,
+    );
+    assert.equal(await page.locator("html").getAttribute("class"), "light");
+    await page.locator(".landing-template-card").first().click();
+    const dialog = page.getByRole("dialog");
+    await dialog.waitFor({ state: "visible" });
+    const background = await dialog.evaluate(
+      (element) => getComputedStyle(element).backgroundColor,
+    );
+    assert.ok(Number(background.match(/\d+/)[0]) > 200, background);
+    await page.keyboard.press("Escape");
+    await page.locator(".landing-nav-cta").click();
+    await page.waitForURL("**/app/dashboard**");
+    assert.equal(
+      await page.evaluate(() =>
         document.documentElement.classList.contains("dark"),
-      );
-      assert.equal(
-        await page.evaluate(() => localStorage.getItem("lucky-resume-theme")),
-        preference,
-      );
-      await page.goBack();
-      await page.waitForFunction(() =>
-        document.documentElement.classList.contains("light"),
-      );
-      await page.reload();
-      await page.waitForLoadState("networkidle");
-      assert.equal(await page.locator("html").getAttribute("class"), "light");
-      await page.setViewportSize({ width: 320, height: 844 });
-      await page.locator(".landing-menu-toggle").click();
-      await page.locator("#landing-menu").waitFor({ state: "visible" });
-      assert.equal(
-        await page.locator('header [aria-label="切换主题"]').count(),
-        0,
-      );
-      assert.equal(
-        await page.evaluate(() => localStorage.getItem("lucky-resume-theme")),
-        preference,
-      );
-    },
-  );
-}
+      ),
+      false,
+    );
+    assert.equal(await page.locator("html").getAttribute("class"), "light");
+    await page.goBack();
+    await page.reload();
+    await page.waitForLoadState("networkidle");
+    assert.equal(await page.locator("html").getAttribute("class"), "light");
+    await page.setViewportSize({ width: 320, height: 844 });
+    await page.locator(".landing-menu-toggle").click();
+    await page.locator("#landing-menu").waitFor({ state: "visible" });
+    assert.equal(
+      await page.locator('header [aria-label="切换主题"]').count(),
+      0,
+    );
+  },
+);

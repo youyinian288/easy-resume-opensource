@@ -1,11 +1,15 @@
 import { readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
+import { syncSitemapLastmod } from "./sitemap-lastmod.mjs";
 
 /**
  * Strips stray NUL (0x00) chunk-padding bytes that React 18 streaming SSR can
- * emit on 2048-byte UTF-8 multibyte boundaries under newer Node.js versions.
+ * emit on 2048-byte UTF-8 multibyte boundaries under newer Node.js versions,
+ * and syncs per-page sitemap <lastmod> dates against substantive HTML hashes.
  */
-const clientDir = resolve(process.cwd(), "dist/client");
+const rootDir = process.cwd();
+const clientDir = resolve(rootDir, "dist/client");
+const publicDir = resolve(rootDir, "public");
 
 function walkHtml(dir, results = []) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
@@ -31,6 +35,21 @@ for (const htmlFile of walkHtml(clientDir)) {
 
 if (cleanedCount > 0) {
   console.log(`[seo] Sanitized stray NUL padding bytes in ${cleanedCount} prerendered HTML files.`);
+}
+
+const sitemapSync = syncSitemapLastmod({
+  rootDir,
+  clientDir,
+  publicDir,
+});
+if (sitemapSync.updatedPaths.length > 0) {
+  console.log(
+    `[seo] Updated sitemap <lastmod> for ${sitemapSync.updatedPaths.length} changed page(s).`,
+  );
+} else {
+  console.log(
+    `[seo] Sitemap <lastmod> unchanged across all ${sitemapSync.urlCount} pages.`,
+  );
 }
 
 // Write the verification file directly to the deployed assets.

@@ -38,7 +38,7 @@ for (const engine of [chromium, webkit]) {
     const contentButton = page.getByRole("button", { name: "内容", exact: true });
     await contentButton.waitFor();
     const brand = page.locator("header").getByText(
-      /^(EasyResume 简历制作专家|EasyResume - CV Builder)$/,
+      /^(EasyResume 简历制作专家|EasyResume - Resume Builder)$/,
     );
     await brand.waitFor();
     assert.match(await page.locator('meta[name="viewport"]').getAttribute("content") || "", /viewport-fit=cover/);

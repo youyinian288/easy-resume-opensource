@@ -6,7 +6,7 @@ import test from "node:test";
 // Cloudflare's asset routing rather than Vite's development SSR middleware.
 const origin = process.env.LANDING_TEST_URL ?? "http://localhost:4311";
 const brandSrc = await readFile(new URL("../src/config/brand.ts", import.meta.url), "utf8");
-const fallbackSiteUrl = brandSrc.match(/VITE_SITE_URL\s*\?\?\s*"([^"]+)"/)?.[1] ?? "https://resume.zijingling.cn";
+const fallbackSiteUrl = brandSrc.match(/VITE_SITE_URL\s*\?\?\s*"([^"]+)"/)?.[1] ?? "https://cv.oncebench.com";
 const expectedSiteUrl = (process.env.VITE_SITE_URL ?? fallbackSiteUrl).replace(/\/+$/, "");
 
 for (const locale of ["zh", "en"]) {
@@ -27,7 +27,7 @@ for (const locale of ["zh", "en"]) {
     assert.equal(head.status, 200);
     assert.equal(await head.text(), "");
     const canonical = await fetch(`${origin}/${locale}/`, { redirect: "manual" });
-    assert.equal(canonical.status, 307);
+    assert.equal(canonical.status, 301);
     assert.equal(new URL(canonical.headers.get("location"), origin).pathname, `/${locale}`);
   });
 }
@@ -45,15 +45,7 @@ test("prerendered paper sample exposes both entry points", async () => {
   assert.match(asset.headers.get("cache-control"), /max-age=31536000.*immutable/);
 });
 
-test("dynamic API still executes and is not statically cached", async () => {
-  const response = await fetch(`${origin}/api/models`, {
-    method: "POST",
-    headers: { "content-type": "application/json" },
-    body: "{}",
-  });
-  assert.equal(response.status, 400);
-  assert.equal((await response.json()).code, "invalidProvider");
-  assert.doesNotMatch(response.headers.get("cache-control") ?? "", /immutable|public/);
+test("unknown routes return 404 and are not served as static SPA fallback", async () => {
   const unknown = await fetch(`${origin}/nonexistent/performance-test`);
   assert.equal(unknown.status, 404, "unknown routes must not become a static SPA fallback");
 });

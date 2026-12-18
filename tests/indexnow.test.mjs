@@ -69,4 +69,19 @@ test("IndexNow submits sitemap changes and keeps the last accepted state on fail
   assert.deepEqual(requests.shift(), rejectedPayload);
   await submitIndexNow(assets, state, key, fetcher);
   assert.deepEqual(requests, []);
+
+  // Domain migration: changing origin resets saved state and submits all new URLs.
+  const newHost = "cv.example.org";
+  const newOrigin = `https://${newHost}`;
+  const migratedSitemap = ["en", "en/guide"].map(
+    (path) => `<url><loc>${newOrigin}/${path}</loc><lastmod>fourth</lastmod></url>`,
+  );
+  await writeFile(join(assets, "sitemap.xml"), `<urlset>${migratedSitemap.join("")}</urlset>`);
+  await submitIndexNow(assets, state, key, fetcher);
+  assert.deepEqual(requests.shift(), {
+    host: newHost,
+    key,
+    keyLocation: `${newOrigin}/${key}.txt`,
+    urlList: [`${newOrigin}/en`, `${newOrigin}/en/guide`],
+  });
 });

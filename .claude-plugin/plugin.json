@@ -1,0 +1,25 @@
+{
+  "name": "easy-resume",
+  "version": "2.0.12",
+  "description": "Multilingual ATS resume builder, JD auditor, PII anonymizer, and regional compliance templates (US-ATS, JP JIS, DE DIN, FR CV) via MCP.",
+  "author": {
+    "name": "EasyResume",
+    "url": "https://cv.oncebench.com"
+  },
+  "homepage": "https://cv.oncebench.com",
+  "repository": "https://github.com/youyinian288/easy-resume-opensource",
+  "license": "MIT",
+  "keywords": [
+    "resume",
+    "cv",
+    "ats",
+    "mcp",
+    "skill",
+    "career",
+    "pdf",
+    "rirekisho",
+    "lebenslauf"
+  ],
+  "skills": "./skills",
+  "mcpServers": "./.mcp.json"
+}

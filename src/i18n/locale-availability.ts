@@ -1,37 +1,29 @@
-import seoRoutes from "@/config/seo-routes.json";
-import { isSupportedLocale, locales, type Locale } from "@/i18n/localeConfig";
+import { publicLocales, type PublicLocale } from "./config";
+import { isSupportedPublicLocale } from "./runtime";
+import { getPublishedLocalesForSuffix } from "@/config/seo-route-map";
 
-const ALL_LOCALES: Locale[] = [...locales];
-
-/**
- * English-only routes, derived from the same `seo-routes.json` that generates
- * the sitemap and `_redirects`. Those loaders call `notFound()` for other
- * locales, so the language switcher must not rewrite their prefix — it would
- * link to a 404.
- *
- * When publishing a new page in a subset of locales, add its suffix here (and
- * to the matching list in `seo-routes.json`) so the switcher and the sitemap
- * stay in agreement.
- */
-const EN_ONLY_SUFFIXES = new Set<string>(
-  (seoRoutes.enSolutions as string[]).map((slug) => `/${slug}`),
-);
+const ALL_PUBLIC_LOCALES: PublicLocale[] = [...publicLocales];
 
 /**
- * Locales in which `pathname` is actually rendered. Returns every locale when
- * the path carries no locale prefix, is a locale root, or belongs to a route
- * that is published in all locales.
+ * Public locales in which `pathname` is actually rendered. Derived directly
+ * from `seo-routes.json` via `seo-route-map.ts` so language switchers,
+ * sitemaps, and hreflang annotations stay in agreement and never link to 404.
  */
-export function getAvailableLocales(pathname: string): Locale[] {
+export function getAvailableLocales(pathname: string): PublicLocale[] {
   const segments = pathname.split("/").filter(Boolean);
-  if (segments.length === 0) return ALL_LOCALES;
+  if (segments.length === 0 || !isSupportedPublicLocale(segments[0])) {
+    return ALL_PUBLIC_LOCALES;
+  }
 
-  const rest = isSupportedLocale(segments[0]) ? segments.slice(1) : segments;
-  if (rest.length === 0) return ALL_LOCALES;
+  const rest = segments.slice(1);
+  if (rest.length === 0) return getPublishedLocalesForSuffix("");
 
-  return EN_ONLY_SUFFIXES.has(`/${rest.join("/")}`) ? ["en"] : ALL_LOCALES;
+  return getPublishedLocalesForSuffix(`/${rest.join("/")}`);
 }
 
-export function isLocaleAvailable(pathname: string, locale: Locale): boolean {
+export function isLocaleAvailable(
+  pathname: string,
+  locale: PublicLocale,
+): boolean {
   return getAvailableLocales(pathname).includes(locale);
 }

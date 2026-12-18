@@ -7,6 +7,7 @@ declare global {
 }
 
 interface FilePickerOptions {
+  id?: string;
   multiple?: boolean;
   mode?: "read" | "readwrite";
 }

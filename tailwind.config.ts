@@ -23,13 +23,29 @@ const config = {
         sans: ["Inter", "system-ui", "sans-serif"],
       },
       colors: {
-        baseFont: "#212529",
-        subtitleFont: "#212529",
+        baseFont: "hsl(var(--paper-ink))",
+        subtitleFont: "hsl(var(--paper-ink))",
         border: "hsl(var(--border))",
         input: "hsl(var(--input))",
         ring: "hsl(var(--ring))",
         background: "hsl(var(--background))",
         foreground: "hsl(var(--foreground))",
+        canvas: "hsl(var(--canvas))",
+        focusAccent: "hsl(var(--focus-accent))",
+        craft: {
+          beige: "#fcf9f7",
+          ink: "#030302",
+          blue: "#d1eef9",
+          "blue-deep": "#9ed4ef",
+          purple: "#d6e0f7",
+          "purple-deep": "#b8caf5",
+          green: "#d5f0db",
+          "green-deep": "#9bd8a9",
+          yellow: "#fcf1c5",
+          "yellow-deep": "#fde99b",
+          orange: "#f9debd",
+          pink: "#e9d6ea",
+        },
         primary: {
           DEFAULT: "hsl(var(--primary))",
           foreground: "hsl(var(--primary-foreground))"
@@ -40,7 +56,20 @@ const config = {
         },
         destructive: {
           DEFAULT: "hsl(var(--destructive))",
-          foreground: "hsl(var(--destructive-foreground))"
+          foreground: "hsl(var(--destructive-foreground))",
+          hover: "hsl(var(--destructive-hover))",
+          text: "hsl(var(--destructive-text))",
+          soft: "hsl(var(--destructive-soft))"
+        },
+        status: {
+          success: {
+            DEFAULT: "hsl(var(--success))",
+            soft: "hsl(var(--success-soft))"
+          },
+          warning: {
+            DEFAULT: "hsl(var(--warning))",
+            soft: "hsl(var(--warning-soft))"
+          }
         },
         muted: {
           DEFAULT: "hsl(var(--muted))",

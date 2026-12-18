@@ -1,12 +1,14 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect } from "react";
-import WorkbenchPage from "@/features/workbench/StudioWorkbenchView";
+import appCss from "@/app/globals.css?url";
+import WorkbenchPage from "@/app/app/workbench/[id]/page";
 import { useResumeStore } from "@/store/useResumeStore";
-import { preloadFontFamily } from "@/services/fontRegistry";
+import { preloadFontFamily } from "@/utils/fonts";
 
 export const Route = createFileRoute("/app/workbench/$id")({
   head: () => ({
-    meta: [{ name: "robots", content: "noindex,nofollow" }]
+    meta: [{ name: "robots", content: "noindex,nofollow" }],
+    links: [{ rel: "stylesheet", href: appCss }],
   }),
   ssr: false,
   component: WorkbenchRoutePage

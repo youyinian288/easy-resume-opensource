@@ -1,8 +1,8 @@
 {
   "common": {
     "title": "EasyResume 简历制作专家",
-    "subtitle": "免费在线简历制作 | 免登录无水印 PDF 简历模板与 AI 润色",
-    "description": "EasyResume是一款免费开源的在线简历制作工具，免登录、无水印、隐私优先。内置 9 套专业简历模板，支持实时预览、AI 简历润色与语法检查、PDF 与 Markdown 导入，以及本地高清 PDF/PNG/JSON 导出。",
+    "subtitle": "免费在线简历制作 | 免登录无水印 PDF、多国合规模板与 AI 润色",
+    "description": "EasyResume 是一款免费、隐私优先的在线简历制作工具，免登录、无水印。内置 17 套通用 ATS 与日/德/法合规模板，支持实时预览、AI 零幻觉精修、无水印 PDF 与投递套包导出，以及 Web/iOS 跨端同步。",
     "dashboard": "仪表盘",
     "edit": "编辑",
     "delete": "删除",
@@ -13,18 +13,19 @@
     "deleteSuccess": "删除成功",
     "deleteModuleConfirm": "确定要删除此模块吗？此操作无法撤销。",
     "configured": "已配置",
-    "notConfigured": "未配置"
+    "notConfigured": "未配置",
+    "toggleSidebar": "切换侧边栏"
   },
   "home": {
     "seo": {
-      "title": "EasyResume 简历制作专家 - 免费在线简历制作 | 免登录无水印 PDF 简历模板与 AI 润色",
-      "description": "EasyResume是一款免费开源的在线简历制作工具，免登录、无水印、隐私优先。内置 9 套专业简历模板，支持实时预览、AI 简历润色与语法检查、PDF 与 Markdown 导入，以及本地高清 PDF/PNG/JSON 导出。"
+      "title": "EasyResume - 免登录无水印ATS简历制作 | 日德法多国模板",
+      "description": "真正免费、免登录不收费的在线简历工具：支持单栏ATS、日本JIS履历书、德国DIN与法国CV共17套模板，AI零幻觉精修，浏览器本地导出无水印PDF与投递套包，支持iOS跨端同步。"
     },
     "paperStudio": {
       "title": "简历写在纸上，\n经历点开就改。",
-      "intro": "EasyResume 简历制作专家是一款免费、免登录的开源在线简历制作工具，内置 9 套 ATS 友好模板、AI 润色与本地无水印 PDF 导出，数据保存在当前浏览器。点一下右侧样稿里的工作经历，直接试改。",
+      "intro": "EasyResume 简历制作专家是一款免费、免登录的在线简历制作工具，内置 17 套通用 ATS 与日/德/法地区合规模板、AI 零幻觉精修与本地无水印 PDF 导出，数据默认保存在当前浏览器。点一下下方样稿里的工作经历，直接试改。",
       "sampleLabel": "交互简历样稿",
-      "import": "导入已有简历",
+      "import": "导入简历 JSON",
       "create": "新建简历",
       "name": "林青",
       "role": "产品设计师 · 上海",
@@ -33,7 +34,10 @@
       "sample": "负责移动端结账流程设计，通过可用性测试将支付步骤从五步缩短至三步。",
       "edit": "编辑样稿经历",
       "skills": "专业技能",
-      "skillList": "交互设计 · 用户访谈 · 原型验证"
+      "skillList": "交互设计 · 用户访谈 · 原型验证",
+      "trustBar": "免登录 · 本地存储 · 无水印 PDF · 开源",
+      "mockupAlt": "EasyResume 简历编辑器界面预览",
+      "tryHint": "点一下下方文字，直接体验纸稿实时编辑"
     },
     "header": {
       "title": "EasyResume 简历制作专家",
@@ -48,33 +52,34 @@
     "hero": {
       "badge": "免费简历制作",
       "title": "让简历制作变得简单而智能",
-      "subtitle": "EasyResume利用 AI 技术，帮助您快速创建专业的简历。无需注册，免费使用，数据安全存储。",
+      "subtitle": "EasyResume 结合 AI 零幻觉精修与多国合规标准，帮你快速制作专业简历。免登录免费导出，本地优先存储。",
       "splashTitle": "EasyResume 简历制作专家",
       "splashTagline": "让每一次出发，都有好运",
       "cta": "立即开始",
       "secondary": "浏览模板"
     },
     "features": {
-      "title": "为什么选择EasyResume 简历制作专家？",
-      "subtitle": "用 AI 润色文字，在浏览器保存草稿，完成后导出简历。",
+      "title": "为什么选择 EasyResume 简历制作专家？",
+      "subtitle": "用 AI 打磨文字，一键切换多国合规格式，完成即导出无水印 PDF。",
       "ai": {
-        "badge": "AI 驱动",
-        "title": "智能识别，专业建议",
-        "description": "内置智能语法检查，自动识别不恰当的表达，提供专业的修改建议，让您的简历更加出色。",
-        "item1": "智能润色",
-        "item1_description": "AI 自动优化文案表达，让简历更专业",
-        "item2": "语法检查",
-        "item2_description": "自动检测并修正语法和拼写错误"
+        "badge": "AI 与多国合规",
+        "title": "智能润色，多国格式一步到位",
+        "description": "逐段流式润色工作与项目描述，同时内置美/日/德/法求职合规模式与投递套包导出，海内外投递都能直接上场。",
+        "item1": "AI 零幻觉精修",
+        "item1_description": "逐段提炼动词与量化成果，每条修改由你逐条确认",
+        "item2": "多国合规与套包",
+        "item2_description": "支持 US-ATS、日本 JIS、德国 DIN 与法国 CV 套包合并 PDF",
+        "eyebrow": "写作"
       },
       "storage": {
-        "badge": "隐私安全",
-        "title": "数据安全，隐私优先",
-        "description": "简历保存在当前浏览器中，也可以选择本地文件夹备份。数据由你管理，导出后随时带走。",
-        "item1": "本地文件存储",
-        "item1_description": "本地保存，支持选择文件夹备份",
-        "item2": "多种导出格式",
-        "item2_description": "支持 PDF、PNG、JSON 和 Markdown",
-        "item3": "支持数据导出备份"
+        "badge": "隐私与跨端",
+        "title": "本地优先，Web 与 iOS 无缝互通",
+        "description": "默认保存在当前浏览器，支持本机文件夹备份与 Web/iOS JSON 互通；也可选 Sign in with Apple 开启云端同步。",
+        "item1": "本地保存与 Apple 同步",
+        "item1_description": "免登录本地保存，可选 Apple 登录同步云端简历与 Pro 额度",
+        "item2": "多格式与套包导出",
+        "item2_description": "支持矢量 PDF、投递套包 PDF、PNG、JSON 与 Markdown",
+        "eyebrow": "存储"
       },
       "preview": {
         "badge": "实时预览",
@@ -86,7 +91,7 @@
     },
     "news": {
       "label": "新闻",
-      "content": " 全新的 AI 简历优化功能已上线"
+      "content": "已上线日本 JIS、德国 DIN、法国 CV 模板与 Web/iOS 跨端同步"
     },
     "cta": {
       "title": "从一份好简历，走向下一程",
@@ -98,73 +103,61 @@
     },
     "changelog": "更新日志",
     "pricing": {
-      "title": "定价：全部功能免费，没有付费墙",
-      "subtitle": "不需要订阅，也不需要绑定手机号。编辑、模板、导出都不收费；只有 AI 功能需要你自备模型 API Key，费用由你选择的服务商按用量收取。",
+      "title": "定价：基础能力全免费，拒绝订阅套路",
+      "subtitle": "编辑、全部 17 套模板与无水印 PDF 导出永久免费且无需登录；Pro 仅在需要跨端云同步与内置 AI 润色额度时通过 iOS App 一次性永久买断。",
       "plans": [
         {
-          "name": "免费版",
+          "name": "免费版（免登录）",
           "price": "¥0",
           "priceNote": "永久免费",
-          "description": "完整的简历编辑与导出能力，个人求职完全够用。",
+          "description": "完整的编辑、合规切换与导出能力，日常求职完全够用。",
           "features": [
-            "9 套 ATS 友好模板，简历份数不限",
-            "无水印 PDF / PNG / Markdown / JSON 导出",
-            "PDF 与 Markdown 简历导入",
-            "简历保存在本地浏览器，可备份到文件夹"
+            "17 套通用 ATS 与日/德/法合规模板，不限份数",
+            "无水印 PDF / 投递套包 / PNG / Markdown / JSON 导出",
+            "支持 Web 与 iOS 原生 JSON 互导与本地文件夹备份",
+            "本地浏览器存储，无需账号、无推广水印"
           ],
           "note": "无需注册登录"
         },
         {
-          "name": "AI 润色与语法检查",
-          "price": "按量",
-          "priceNote": "平台不收费",
-          "description": "用你自己的模型 Key，成本直接付给模型服务商。",
+          "name": "Pro 永久买断（跨端共享）",
+          "price": "买断",
+          "priceNote": "无订阅费",
+          "description": "在 EasyResume iOS 端一次性解锁 Pro 后，登录同一 Apple ID 即可在 Web 共享。",
           "features": [
-            "逐段润色与全文语法检查",
-            "AI 解析 PDF / Markdown 简历",
-            "支持 OpenAI 兼容接口、Gemini、Anthropic",
-            "一份简历的润色成本通常只需几分钱"
+            "Web 与 iOS 云端简历自动加密同步",
+            "内置 20 次跨端共享 AI 零幻觉精修与翻译额度",
+            "解锁 iOS 语音填表、证书扫描与投递看板",
+            "一次买断永久有效，20 次 AI 额度用完后云同步等 Pro 功能继续永久可用"
           ],
-          "note": "自备 API Key"
-        },
-        {
-          "name": "开源自托管",
-          "price": "¥0",
-          "priceNote": "个人使用免费",
-          "description": "代码开源，可以部署在自己的服务器或 Cloudflare。",
-          "features": [
-            "简历数据完全留在自己的服务器",
-            "Docker 与 Cloudflare Workers 两种部署",
-            "可二次开发、接入团队内部流程"
-          ],
-          "note": "商业部署需按 LICENSE 获取授权"
+          "note": "Sign in with Apple 同步"
         }
       ],
       "cta": "免费开始使用",
-      "footnote": "我们没有付费计划：导出、去水印、切换模板都不收费。如果未来增加新的付费能力，现有免费功能保持不变。"
+      "footnote": "核心制作与导出永远不设付费墙：17 套模板、去水印 PDF 与 JSON 互通保持免费，无按月扣费的订阅陷阱。"
     },
     "faq": {
       "title": "常见问题",
       "items": [
         {
-          "question": "使用EasyResume需要付费吗？",
-          "answer": "不需要。编辑、9 套模板与 PDF / PNG / Markdown / JSON 导出全部免费，没有账号也没有水印；只有 AI 润色与语法检查需要用你自己的模型 API Key，费用由服务商按用量收取，平台不加价。"
+          "question": "使用 EasyResume 需要付费吗？",
+          "answer": "不需要。编辑、全部 17 套通用与多国合规模板，以及无水印 PDF、投递套包、PNG、Markdown 和 JSON 导出全部免费且无需登录。AI 零幻觉精修与翻译属于 Pro 会员权益，在 iOS 一次买断 Pro 并通过 Apple 登录后即可在双端共享 20 次云端额度。"
         },
         {
           "question": "我的简历数据安全吗？",
-          "answer": "EasyResume采用本地存储方式，简历数据保存在当前浏览器中，支持选择本地文件夹备份。使用 AI 功能时，相关内容会发送给您配置的模型服务商处理。"
+          "answer": "默认采用纯本地优先存储，简历保存在当前浏览器中，并支持绑定本机文件夹备份。仅当你主动开启 Sign in with Apple 云端同步时才会加密同步到云端，使用 AI 精修时仅发送选中段落。"
         },
         {
           "question": "支持哪些简历格式导出？",
-          "answer": "目前支持导出 PDF、PNG 长图、JSON 配置和 Markdown，也支持浏览器打印。PDF 适合正式投递，JSON 可用于备份和换设备继续编辑。"
+          "answer": "支持标准分页矢量 PDF、求职信+简历+证书合并的投递套包 PDF、长页 PNG、Markdown、JSON 以及系统打印。PDF 保留可选中文本与可点击链接，适合正式投递。"
         },
         {
-          "question": "多设备如何同步",
-          "answer": "我们提供了导出JSON配置，您可以将简历的配置以JSON格式保存，随时随地，任何设备上都可以打开查看。"
+          "question": "电脑 Web 版和 iPhone App 如何同步？",
+          "answer": "有两种方式：免登录时可通过导出/导入 JSON 在 Web 与 EasyResume iOS App 间直接互通；若在 iOS 端买断了 Pro，两头登录同一个 Apple 账号即可自动同步云端简历与 20 次 AI 额度。"
         },
         {
-          "question": "自定义程度如何？",
-          "answer": "我们提供丰富的自定义操作，包括颜色、布局等，让您能够根据个人喜好和行业特点调整简历风格。"
+          "question": "支持日本、德国、法国或美国求职格式吗？",
+          "answer": "支持。内置日本 JIS 履歴書与職務経歴書、德国 DIN Lebenslauf 与 Anschreiben、法国 CV 与 Lettre de motivation，以及自动隐藏照片和生日的 US-ATS 合规模式。"
         }
       ]
     },
@@ -182,31 +175,49 @@
         "close": "关闭菜单",
         "skip": "跳转到主要内容",
         "contact": "联系我",
-        "xiaohongshuAlt": "四月清晨的小红书名片二维码"
+        "xiaohongshuAlt": "四月清晨的小红书名片二维码",
+        "guides": "求职指南",
+        "jpRirekisho": "JIS 履历书",
+        "jpShokumukeirekisho": "职务经历书",
+        "jpGuide": "填写指南",
+        "deLebenslauf": "德语简历",
+        "deAnschreiben": "DIN 求职信",
+        "dePacket": "申请材料套包",
+        "frCv": "法语 CV",
+        "frLettre": "动机信",
+        "frPacket": "套包 PDF"
       },
       "hero": {
         "editorAlt": "EasyResume真实工作台：内容编辑与实时简历预览",
         "free": "免费，无需注册",
-        "ai": "AI 辅助表达",
-        "local": "简历本地保存"
+        "ai": "AI 零幻觉精修",
+        "local": "本地保存 / Apple 云同步"
       },
       "templates": {
         "title": "不同风格，同样专业",
-        "description": "或沉稳干练，或舒展鲜明。选一款顺眼的版式，认真梳理属于你的职业经历。",
+        "description": "覆盖通用 ATS、日本 JIS、德国 DIN 与法国 CV。选一款顺眼的版式，认真梳理属于你的职业经历。",
         "browse": "浏览模板",
-        "all": "查看全部模板",
+        "all": "查看全部 17 套模板",
         "samplePdf": "查看简历 PDF 示例（英文）",
         "choose": "选择简历模板",
         "classic": "经典",
         "minimalist": "极简",
         "editorial": "画报",
         "swiss": "瑞士",
+        "jp-rirekisho": "JIS 履歴書",
+        "jp-shokumukeirekisho": "職務経歴書",
+        "de-lebenslauf": "德国 Lebenslauf",
+        "de-anschreiben": "德国 Anschreiben",
+        "fr-cv": "法国 CV",
+        "fr-lettre-motivation": "法国动机信",
         "preview": "放大预览{name}模板",
         "alt": "{name}模板的示例简历",
-        "previewDescription": "以上为模板示例，进入模板库即可选用并开始编辑。"
+        "previewDescription": "以上为模板示例，进入模板库即可选用并开始编辑。",
+        "use": "立即使用此模板",
+        "details": "查看详情"
       },
       "footer": {
-        "note": "免费、开源。愿你走好职业路上的每一步。",
+        "note": "免费、免登录。愿你走好职业路上的每一步。",
         "source": "查看源码"
       },
       "illustrations": {
@@ -219,20 +230,154 @@
         "concise": "表达简洁",
         "yourVoice": "保留你的声音",
         "review": "修改建议，由你确认",
-        "grammar": "细节，也照顾到",
-        "grammarStart": "在项目中",
-        "grammarCorrect": "独立负责",
-        "grammarEnd": "AI 应用开发，与团队协作交付。",
-        "grammarError": "独力负责",
-        "corrected": "用词已修正",
+        "complianceHeading": "地区合规与套包导出",
+        "complianceTag": "一键切换",
+        "complianceLine1": "US-ATS · 自动隐藏照片与生日",
+        "complianceLine2": "JP-JIS · 3:4 证件照与最寄り駅",
+        "complianceLine3": "DE/FR · 求职信 + 简历 + 证书合并 PDF",
+        "complianceBadge": "17 套模板 · 多国即用",
         "yourResume": "你的简历",
         "apply": "投递申请",
-        "backup": "可编辑备份",
+        "backup": "Web / iOS 互通",
         "share": "长图分享",
         "alsoMarkdown": "也支持 Markdown 与打印",
         "yourDevice": "你的设备，你的空间",
-        "localTitle": "保存在本地",
+        "localTitle": "本地保存 · 可选 Apple 同步",
         "localCaption": "随时编辑，自主备份"
+      }
+    },
+    "craft": {
+      "pillars": {
+        "titlePrefix": "简历不止一份模板，而是",
+        "titleEmphasis": "你的",
+        "titleSuffix": "求职工作台。",
+        "items": [
+          {
+            "label": "17 套模板"
+          },
+          {
+            "label": "ATS 透视"
+          },
+          {
+            "label": "零幻觉润色"
+          },
+          {
+            "label": "多国合规"
+          },
+          {
+            "label": "无水印 PDF"
+          }
+        ]
+      },
+      "write": {
+        "cta": "立即开始撰写",
+        "subfeatures": [
+          "17 套专业版式",
+          "ATS 关键词匹配",
+          "零幻觉 AI 精修",
+          "套包 PDF 导出"
+        ]
+      },
+      "imagine": {
+        "cta": "体验本地与同步",
+        "formatsTitle": "全格式本地直出",
+        "formats": [
+          "矢量 PDF",
+          "Word (.docx)",
+          "投递套包",
+          "长图 PNG",
+          "JSON 互通",
+          "Markdown"
+        ],
+        "devicesTitle": "Web + iOS 跨端互通",
+        "devicesSubtitle": "免登录 JSON 互导，或 Apple 账号加密同步"
+      },
+      "plan": {
+        "eyebrow": "DIAGNOSTICS",
+        "title": "投递前自检，像改稿一样顺手",
+        "description": "把 ATS 解析顺序检查、岗位关键词匹配、版本差异对比与定向变体管理放在同一个工作台，投递前心中有数。",
+        "cta": "打开简历工作台",
+        "cards": [
+          {
+            "title": "ATS 解析透视",
+            "tag": "纯文本序",
+            "line1": "1 · 姓名与求职意向",
+            "line2": "2 · 工作经历（倒序）"
+          },
+          {
+            "title": "JD 关键词匹配",
+            "tag": "本地计算",
+            "line1": "已命中 TypeScript · React",
+            "line2": "建议补充 性能优化量化"
+          },
+          {
+            "title": "版本差异对比",
+            "tag": "Diff 审阅",
+            "line1": "− 负责前端页面开发",
+            "line2": "+ 主导重构，首屏提速 38%"
+          },
+          {
+            "title": "定向投递变体",
+            "tag": "多版本",
+            "line1": "前端架构 · 字节跳动版",
+            "line2": "全栈开发 · 英文 ATS 版"
+          }
+        ]
+      },
+      "organize": {
+        "eyebrow": "STRUCTURE",
+        "title": "适配各地求职标准的简历结构",
+        "subtitle": "同一份经历，随时切换通用单栏 ATS、东亚与欧洲正式规格，无需反复重排。",
+        "cards": [
+          {
+            "title": "通用 & 美式 ATS",
+            "description": "标准单栏阅读顺序，自动隐藏照片与出生日期",
+            "badge1": "Classic 经典单栏",
+            "badge2": "Jake's LaTeX 风格",
+            "badge3": "纯文本零遮挡解析"
+          },
+          {
+            "title": "日 / 德 / 法合规套包",
+            "description": "原生支持 JIS 履历书、DIN 申请信与法国 CV 规范",
+            "badge1": "日本 JIS 履歴書 / 職務経歴書",
+            "badge2": "德国 DIN 5008 Lebenslauf",
+            "badge3": "法国 CV + 求职信合并 PDF"
+          },
+          {
+            "title": "本地优先 & 跨端备份",
+            "description": "默认存于浏览器，可绑定本机文件夹或 iOS 同步",
+            "badge1": "浏览器本地毫秒级保存",
+            "badge2": "本机文件夹自动镜像",
+            "badge3": "Web / iOS 原生 JSON 互通"
+          }
+        ]
+      },
+      "quotes": [
+        {
+          "name": "林深",
+          "initials": "林",
+          "role": "产品设计 · 上海",
+          "text": "“点开页面就能直接改简历，导出的 PDF 干干净净没有任何水印和账号拦截，改完立刻就能投。”"
+        },
+        {
+          "name": "Kenji",
+          "initials": "K",
+          "role": "软件工程师 · 东京",
+          "text": "“以前写日文履历书和英文 ATS 要维护两套文档，现在同一份经历一键切换版式，还能合并求职信。”"
+        }
+      ],
+      "customization": {
+        "eyebrow": "TEMPLATES"
+      },
+      "pricing": {
+        "eyebrow": "PRICING",
+        "proBadge": "PRO",
+        "freeCta": "免费开始制作",
+        "proCta": "查看 Pro 工具箱"
+      },
+      "cta": {
+        "webButton": "在网页端立即开始",
+        "iosButton": "在 App Store 下载"
       }
     }
   },
@@ -242,7 +387,13 @@
       "resumes": "我的简历",
       "settings": "通用设置",
       "templates": "简历模板",
-      "ai": "AI服务商"
+      "pro": "Pro 工具箱",
+      "ai": "AI服务商",
+      "proSynced": "Pro 已同步",
+      "freeAccount": "免费版账号",
+      "appleSyncCta": "Apple 登录同步",
+      "creditsRemaining": "AI 润色剩余 {remaining}/{total} 次",
+      "appleSyncHint": "同步 iOS Pro 会员、20 次润色与云端简历"
     },
     "resumes": {
       "created": "创建于",
@@ -256,10 +407,17 @@
       "untitled": "未命名简历",
       "importSuccess": "配置导入成功",
       "importError": "配置导入失败，请检查文件格式",
+      "importErrors": {
+        "invalidJson": "文件内容不是合法的 JSON 格式，请检查后重试。",
+        "unrecognizedResume": "未识别到有效的简历 JSON 结构（支持 EasyResume Web 版与 iOS 版导出格式）。",
+        "emptyResume": "该简历 JSON 没有任何可导入的有效内容。"
+      },
       "importDialog": {
         "description": "选择导入方式，AI 识别结果会在创建简历前供你确认。",
-        "markdownTitle": "导入 Markdown",
-        "markdownDescription": "上传 .md 文件或粘贴 Markdown，由 AI 理解并整理为简历。",
+        "jsonDialogDescription": "导入从 EasyResume Web 版或 iOS App 导出的简历 JSON 文件，立即在浏览器中继续编辑与导出。",
+        "iosCompatHint": "支持双端互通：可在 iOS App 中点击「简历 JSON → 导出 Web 版 JSON」或直接导入 iOS 原生简历 JSON。",
+        "markdownTitle": "导入 Markdown（.md）",
+        "markdownDescription": "将结构化 Markdown 简历直接转为可编辑模块。",
         "markdownInstructions": "上传文件或粘贴完整正文，AI 将按简历字段识别内容，预览确认后创建新简历。",
         "markdownUpload": "选择 Markdown 文件",
         "markdownTextLabel": "Markdown 正文",
@@ -276,13 +434,14 @@
         "skills": "专业技能",
         "selfEvaluation": "自我评价",
         "additionalInformation": "其他信息",
-        "importFailed": "简历识别失败，请检查内容及模型配置后重试。",
+        "importFailed": "简历文件解析失败，请检查文件格式与内容后重试。",
+        "scannedPdfError": "检测到该 PDF 为图片扫描件或几乎不含可选中文字层，无法直接解析导入。请先使用 OCR 转为文字版 PDF，或改用 Markdown / JSON 导入。",
         "title": "导入简历",
         "aiSectionTitle": "AI 识别导入",
         "jsonTitle": "导入 JSON",
         "jsonDescription": "导入已导出的简历配置文件（.json）",
-        "pdfTitle": "导入 PDF",
-        "pdfDescription": "使用所选视觉模型提取内容，支持最多 10 页、20 MB 的 PDF",
+        "pdfTitle": "导入 PDF 简历（支持 Canva / 旧版 PDF）",
+        "pdfDescription": "纯本地提取文本，经逐段字段校准向导后一键重构为纯净单栏 ATS 简历。",
         "importing": "正在导入，请稍候...",
         "pdfSuccess": "PDF 导入成功",
         "pdfError": "PDF 导入失败，请检查文件及 PDF 模型配置",
@@ -292,7 +451,7 @@
         "configure": "配置模型",
         "previewTitle": "确认识别结果",
         "previewDescription": "内容将套用默认模板；创建后可在编辑器中核对和修改全文。原 PDF 排版和照片不会保留。",
-        "confirmImport": "创建简历",
+        "confirmImport": "确认校准并创建简历",
         "cancelImport": "取消",
         "education": "教育经历",
         "experience": "工作经历",
@@ -324,11 +483,33 @@
           "truncatedOutput": "模型输出未完成，请精简内容后重试；未创建简历。",
           "refused": "模型拒绝处理该内容，请检查文件或更换模型",
           "visionTestFailed": "未能正确识别测试图片，请确认模型和接口支持图片输入"
-        }
+        },
+        "multiFormatDesc": "100% 浏览器本地导入已有 PDF（含 Canva 导出）、Word（.docx）、Markdown、JSON 或全量 ZIP 备份，数据不离机。",
+        "docxTitle": "导入 Word 文档（.docx）",
+        "docxDescription": "纯本地解析 .docx 段落并校准字段，无损迁入编辑器。",
+        "zipTitle": "恢复 ZIP 备份",
+        "zipShortDesc": "批量恢复全部简历",
+        "zipEmptyError": "该 ZIP 压缩包内未找到有效的简历 JSON 文件。",
+        "zipRestoreSuccess": "已从 ZIP 备份恢复 {count} 份简历",
+        "calibrateTitle": "逐段字段校准确认向导",
+        "calibrateDesc": "确认关键联系信息并选择纯净 ATS 模板，避免导入串行或字段丢失。",
+        "targetTemplate": "目标排版模板",
+        "statExperience": "工作经历",
+        "statProjects": "项目经历",
+        "statEducation": "教育背景",
+        "parseWarningsHint": "原 PDF 存在 {count} 项解析风险，重构为单栏 ATS 模板后将自动消除。",
+        "backButton": "返回",
+        "zipDuplicateTitle": "检测到重复简历",
+        "zipDuplicateDesc": "备份包包含 {total} 份简历，其中 {duplicates} 份与当前已有简历重复。请选择处理方式：",
+        "zipDuplicateListLabel": "重复的简历：",
+        "zipSkipDuplicates": "跳过重复项（仅导入 {count} 份新简历）",
+        "zipOverwriteDuplicates": "覆盖同名/同 ID 的已有简历",
+        "zipImportAsCopies": "全部作为新副本导入",
+        "zipAllDuplicatesSkipped": "已跳过 {count} 份重复简历，未产生重复记录"
       },
       "notice": {
         "title": "注意",
-        "description": "建议在设置里中配置简历备份文件夹，防止您的数据可能会在浏览器清除缓存后丢失",
+        "description": "建议在设置中配置简历备份文件夹，防止您的数据可能会在浏览器清除缓存后丢失",
         "goToSettings": "前往设置"
       },
       "deleteConfirmTitle": "确认删除简历？",
@@ -358,8 +539,98 @@
           "position": "高级软件工程师",
           "present": "至今",
           "workDescription": "主导前端团队，页面性能提升 40%。"
-        }
+        },
+        "gradWizardTitle": "应届生 / 零经验问答引导模式",
+        "gradWizardDesc": "填写 4 项轻量问答，将课程设计、毕业项目与校园/兼职经历转化为规范单页 ATS 简历。",
+        "gradWizardCta": "开始引导",
+        "gradSchool": "学校名称",
+        "gradMajor": "专业与毕业年份",
+        "gradProject": "课程项目 / 毕业设计",
+        "gradActivity": "社团 / 助教 / 兼职经历",
+        "gradSkills": "核心技能（逗号分隔）",
+        "gradBuildAction": "一键生成应届生简历",
+        "gradTitle": "应届生简历",
+        "gradNamePlaceholder": "张明",
+        "gradRolePlaceholder": "初级软件工程师 / 校招实习生",
+        "gradSchoolPlaceholder": "XX大学",
+        "gradMajorPlaceholder": "计算机科学与技术（2026届）",
+        "gradProjectPlaceholder": "毕业设计 / 课程研究项目",
+        "gradProjectImpactPlaceholder": "使用 X 技术构建了 Y，将性能提升 [N%]...",
+        "gradActivityPlaceholder": "助教 / 社团负责人 / 校园兼职",
+        "gradActivityImpactPlaceholder": "统筹协调 N 名成员 / 组织 N 人规模活动...",
+        "gradSkillsPlaceholder": "Python, TypeScript, React, SQL, Git",
+        "gradDefaultDegree": "本科",
+        "gradDefaultProjectRole": "课程项目 / 毕业设计",
+        "gradDefaultActivityCompany": "校园经历 / 实习实践"
+      },
+      "lastEdited": "最近编辑",
+      "continueEditing": "继续编辑",
+      "compareDiff": "版本 Diff 对比",
+      "zipBackup": "一键 ZIP 备份",
+      "zipBackupSuccess": "已打包导出 {count} 份简历至 ZIP 备份",
+      "branchVariant": "从主简历派生岗位分支",
+      "branchShort": "派生分支",
+      "branchCreated": "已从主简历派生新的岗位定制版本",
+      "variantBadge": "岗位分支",
+      "diffDialog": {
+        "title": "主简历档案 & 版本 Diff 对比",
+        "description": "红绿词级高亮对比任意两份简历版本差异，避免海投 30+ 岗发错版本。",
+        "baseLabel": "基准 / 主简历",
+        "targetLabel": "目标对比版本",
+        "addedLabel": "处新增",
+        "removedLabel": "处删改",
+        "identical": "所选两份简历的纯文本内容完全一致。"
       }
+    },
+    "pro": {
+      "title": "Pro 会员工具箱",
+      "subtitle": "iOS 永久买断 Pro 通过 Apple 账号同步后，在 Web 端解锁云端 AI 润色、跨端简历同步与即将上线的高级工具。",
+      "syncNow": "立即同步云端数据",
+      "syncSuccess": "云端同步完成：拉取 {pulled} 份更新，上传 {pushed} 份简历",
+      "syncFailed": "同步失败，请检查网络连接",
+      "gateBadgeSignedOut": "需要 Apple 登录",
+      "gateBadgeFree": "需要 iOS Pro 永久买断",
+      "gateTitleSignedOut": "登录后同步你的 Pro 会员与 20 次 AI 润色",
+      "gateTitleFree": "当前 Apple 账号尚未绑定 Pro 买断记录",
+      "gateDescriptionSignedOut": "如果你已在 EasyResume iOS App 购买 Pro 永久会员并在 App 内登录了 Apple 账号，请在此使用同一个 Apple 账号登录即可自动解锁。",
+      "gateDescriptionFree": "请在 iOS App「设置 → Apple 账号同步」中登录同一 Apple 账号完成买断验单，随后点击下方刷新权益。",
+      "signInWithApple": "通过 Apple 登录",
+      "refreshStatus": "刷新 Pro 权益",
+      "openSettings": "前往通用设置",
+      "activeBadge": "Pro 永久会员已激活",
+      "activeSummary": "当前同步账号：{email} · 所有 Pro 专属能力已永久解锁",
+      "creditsLabel": "共享 AI 润色额度",
+      "statusUnlocked": "已解锁",
+      "statusLocked": "未解锁",
+      "statusComingSoon": "即将上线",
+      "cards": {
+        "cloudPolish": {
+          "title": "云端免 Key AI 润色",
+          "description": "Pro 会员专享内置服务端 AI 零幻觉精修（当前剩余 {remaining} / {total} 次，开箱即用）。",
+          "action": "前往工作台润色"
+        },
+        "cloudSync": {
+          "title": "跨端云端简历同步",
+          "description": "与 iOS App 实时双向同步简历 JSON，即使在 Windows / Safari / 非 Mac 浏览器也能无缝接力编辑。",
+          "action": "立即双向同步"
+        },
+        "aiDiagnosis": {
+          "title": "AI 简历深度诊断",
+          "description": "面向目标岗位的整份简历结构化体检、亮点挖掘与扣分项预警（Web Pro 预留高级功能）。",
+          "action": "前往工作台体检"
+        },
+        "jdMatch": {
+          "title": "JD 岗位匹配度分析",
+          "description": "粘贴招聘 JD，一键评估关键词覆盖率、ATS 命中率并生成定向改写建议（Web Pro 预留高级功能）。",
+          "action": "前往工作台比对 JD"
+        },
+        "proTemplates": {
+          "title": "高级版式与模板库",
+          "description": "在 Web 端随时切换全部专业版式并导出无水印矢量 PDF，与 iOS 端样式保持一致。",
+          "action": "浏览模板库"
+        }
+      },
+      "webCheckoutCta": "Web 端一次性买断 Pro（无自动续费）"
     },
     "settings": {
       "title": "设置",
@@ -376,8 +647,17 @@
         "description": "选择您偏好的界面显示语言。",
         "zh": "简体中文",
         "zhDesc": "中文 (简体)",
+        "zhHant": "繁體中文",
+        "zhHantDesc": "中文 (繁體 / 台港)",
         "en": "English",
-        "enDesc": "英语 (美国)"
+        "enDesc": "英语 (美国)",
+        "ja": "日本語",
+        "jaDesc": "日语 (JIS 履历书)",
+        "de": "Deutsch",
+        "deDesc": "德语 (DIN / DACH)",
+        "fr": "Français",
+        "frDesc": "法语 (CV / Alternance)",
+        "loadError": "语言包加载失败。请检查网络，刷新后重试。"
       },
       "syncDirectory": {
         "title": "本地备份目录",
@@ -388,12 +668,106 @@
         "selectFolder": "选择文件夹",
         "statusConfigured": "已配置",
         "statusNotConfigured": "未配置",
-        "removeFolder": "移除本地备份目录"
+        "removeFolder": "移除本地备份目录",
+        "syncNow": "立即同步",
+        "syncDone": "同步完成：已导入 {pulled} 份更新，已写入 {pushed} 份简历。",
+        "syncFailed": "同步文件夹失败，请确认目录权限后重试。",
+        "unsupportedBrowser": "当前浏览器不支持直接选择本地文件夹，请使用桌面端 Chrome / Edge，或通过下方的 JSON 导入导出功能在双端流转。",
+        "guideTitle": "Web 与 iOS 双端协作指南",
+        "browserSupported": "当前浏览器支持文件夹自动同步",
+        "browserUnsupported": "当前浏览器不支持文件夹 API（可使用 JSON 手动导入导出）",
+        "macGuideTitle": "Mac（Chrome / Edge）· iCloud 云盘自动同步",
+        "macGuideStep1": "在 iOS 端「设置 → iCloud 同步文件夹」中选择 iCloud 云盘中的同一个文件夹（例如 iCloud 云盘/EasyResume）。",
+        "macGuideStep2": "在 Mac 上使用 Chrome 或 Edge 点击上方「选择文件夹」，绑定刚才相同的 iCloud 云盘目录。",
+        "macGuideStep3": "两端的修改都会以统一 JSON 写入该目录，切回网页或点击「立即同步」即可自动拉取更新。",
+        "nonMacGuideTitle": "非 Mac / Safari / Firefox · 跨端 JSON 互通",
+        "nonMacGuideStep1": "Windows（可配合 iCloud for Windows）或其他浏览器无需绑定目录，同样支持完整双端互通。",
+        "nonMacGuideStep2": "手机 → 电脑：在 iOS App 点击「简历 JSON → 导出 Web 版 JSON」（或原生 JSON），在 Web「我的简历 → 导入简历」直接导入。",
+        "nonMacGuideStep3": "电脑 → 手机：在 Web 工作台导出 JSON 文件发到手机，在 iOS App 点击「简历 JSON → 导入 JSON」即可恢复。",
+        "statusNeedsPermission": "需重新授权",
+        "reauthorize": "重新授权",
+        "reauthorized": "已恢复本地目录写入权限",
+        "reauthorizeFailed": "未能获取目录写入权限，请重试或重新选择文件夹。",
+        "folderRemoved": "已移除本地备份目录",
+        "needsPermissionHint": "刷新或重启浏览器后需重新确认写入权限，点击「重新授权」即可继续自动保存。",
+        "needsPermissionBanner": "本地备份目录「{folder}」需要重新授权后才能继续自动保存。",
+        "saveModeLabel": "本地目录保存内容",
+        "saveModeJsonTitle": "仅保存简历数据 (JSON)",
+        "saveModeJsonDesc": "编辑简历时自动写入 JSON 文件到所选目录，便于本地备份与跨端同步。",
+        "saveModeJsonAndPdfTitle": "简历数据 (JSON) + 导出 PDF",
+        "saveModeJsonAndPdfDesc": "自动保存简历 JSON，并在每次导出 PDF 时同步存一份到目录内的 pdf/ 子文件夹。",
+        "modeBadgeJson": "仅 JSON",
+        "modeBadgeJsonAndPdf": "JSON + PDF",
+        "dialogTitle": "本地文件夹自动保存",
+        "dialogDesc": "选择一个本地文件夹，简历修改会自动保存为 JSON，还可同步归档导出的 PDF。文件全程只留在你的设备上。",
+        "dialogPrivacyNote": "所有文件直接写入你选择的本地目录，不经过任何服务器。",
+        "openSettings": "打开完整设置",
+        "pdfSavedToast": "PDF 已导出并同步保存到本地目录：{path}",
+        "pdfPermissionHintToast": "PDF 已下载，但本地目录「{folder}」需要重新授权后才能同步写入。",
+        "pdfSaveFailedToast": "PDF 已下载，但同步写入本地目录失败，请检查目录权限。",
+        "exportBarUnconfiguredTitle": "同步保存到本地文件夹",
+        "exportBarUnconfiguredDesc": "选定本地路径后，简历 JSON 与导出的 PDF 将自动存入该目录。",
+        "exportBarReadyDesc": "导出 PDF 时同步保存一份到「{folder}/pdf」",
+        "exportBarToggleLabel": "同时保存 PDF 到本地目录",
+        "exportBarNeedsAuthDesc": "目录「{folder}」需要重新授权后才能同步保存 PDF"
       },
       "sync": {
         "title": "本地备份目录",
         "description": "选择一个文件夹来同步和备份您的简历，数据仅存储在本地进行同步。",
         "select": "选择文件夹"
+      },
+      "cloudAccount": {
+        "title": "Apple 账号与 Pro 云同步",
+        "description": "在 iOS App 开通 Pro 永久买断后，使用同一 Apple 账号登录即可跨端同步会员权益、20 次 AI 润色额度与云端简历。",
+        "badgePro": "Pro 永久会员",
+        "badgeFree": "免费版",
+        "badgeSignedOut": "未登录",
+        "signInWithApple": "通过 Apple 登录",
+        "notConfiguredHint": "当前部署未配置云同步环境变量（本地/文件夹模式仍可正常使用）",
+        "refreshEntitlement": "刷新权益",
+        "syncNow": "立即同步",
+        "signOut": "退出登录",
+        "signedOut": "已退出 Apple 账号登录",
+        "accountLabel": "当前 Apple 账号",
+        "proUnlockedDetail": "Pro 权益永久有效，支持双端云同步与 Pro 工具箱",
+        "freeDetail": "尚未检测到 Pro 买断记录，请先在 iOS App 购买或恢复购买后刷新",
+        "creditsLabel": "云端 AI 润色额度",
+        "creditsHint": "iOS 与 Web 端共用，免填 Key 直接调用 AI 精修",
+        "creditsExhaustedHint": "20 次会员 AI 额度已用完（云端同步等其他 Pro 永久权益继续有效）",
+        "cloudSyncLabel": "云端简历同步",
+        "neverSynced": "尚未同步",
+        "syncStates": {
+          "idle": "待同步",
+          "syncing": "同步中...",
+          "synced": "已同步",
+          "conflict": "存在冲突",
+          "error": "同步异常"
+        },
+        "conflictTitle": "检测到同步冲突（{count} 份）",
+        "conflictDescription": "「{title}」在当前浏览器和 {platform} 均有修改，请选择要保留的版本。",
+        "remoteDeletedDescription": "「{title}」已在 {platform} 删除，但当前浏览器仍有未上传的修改。",
+        "useCloudVersion": "使用云端版本",
+        "keepLocalVersion": "保留本地版本",
+        "keepBothVersions": "保留两份",
+        "deleteLocalCopy": "删除本地副本",
+        "keepAsNewResume": "保留为新简历",
+        "conflictResolved": "同步冲突已解决",
+        "guestDraftsTitle": "检测到 {count} 份访客草稿",
+        "guestDraftsDescription": "这些简历是在登录前于本地创建或编辑的，是否导入并同步到当前云端账号？",
+        "importGuestDrafts": "导入到云端",
+        "discardGuestDrafts": "暂不导入并清理",
+        "guestDraftsImported": "已将访客草稿导入当前账号并同步",
+        "guestDraftsDismissed": "已清理本地访客草稿",
+        "entitlementProSynced": "Pro 权益已同步，剩余 {remaining} / {total} 次 AI 润色",
+        "entitlementFree": "当前账号暂无 Pro 权益，请先在 iOS App 内购并登录绑定",
+        "cloudSyncDone": "云端同步完成：拉取 {pulled} 份更新，上传 {pushed} 份本地简历",
+        "syncFailed": "同步失败，请稍后重试",
+        "completingSignIn": "正在完成 Apple 登录与权益同步...",
+        "callbackMissingCode": "未收到 Apple 登录授权码，请重试。",
+        "signInSuccess": "Apple 登录成功，已同步账户信息",
+        "signInFailedTitle": "Apple 登录失败",
+        "signInFailed": "Apple 登录未能完成，请返回设置页重试。",
+        "backToSettings": "返回通用设置"
       },
       "ai": {
         "title": "AI 配置",
@@ -643,7 +1017,53 @@
       "swiss": {
         "name": "瑞士美学",
         "description": "极具艺术感的包豪斯国际排版，超粗字重对比与几何色块点缀，彰显理性与高级"
-      }
+      },
+      "jpRirekisho": {
+        "name": "日文 JIS 履历书",
+        "description": "严格遵循日本 JIS 规格的表格履历书，支持和历纪年、3:4 证件照与通勤扶养栏"
+      },
+      "jpShokumukeirekisho": {
+        "name": "日文职务经历书",
+        "description": "结构化展示职务摘要、项目实绩与技术栈的日本企业求职文书"
+      },
+      "deLebenslauf": {
+        "name": "德语表格式简历（Lebenslauf）",
+        "description": "符合 DACH 德语区招聘惯例，左栏时间轴配职业照、出生信息与底部签名栏"
+      },
+      "deAnschreiben": {
+        "name": "德语 DIN 5008 求职信",
+        "description": "遵循 DIN 5008 规范的 Anschreiben，严格基于真实简历经历生成，可一键合并投递包"
+      },
+      "frCv": {
+        "name": "法语现代双栏 CV",
+        "description": "深蓝侧栏搭配 3:4 照片、Permis B 驾照、学徒制（Alternance）节奏与经历详情"
+      },
+      "frLettreMotivation": {
+        "name": "法语求职信（Lettre de motivation）",
+        "description": "标准法语求职信（含 Objet、Madame/Monsieur、Alternance/CDI 表达）"
+      },
+      "regions": {
+        "all": "全部版式",
+        "general": "通用 / ATS",
+        "jp": "日本（JIS）",
+        "de": "德语区（DACH）",
+        "fr": "法国 / 法语区"
+      },
+      "showFeatured": "只看精选版式",
+      "viewAll": "查看全部版式",
+      "previewContent": "预览内容",
+      "sampleResume": "示例简历",
+      "createCopyWithTemplate": "用此版式创建副本",
+      "jakesLatex": {
+        "name": "Jake's 工程极简（无代码 LaTeX）",
+        "description": "免代码复刻经典 LaTeX / Jake's 单栏工程排版，纯矢量 PDF 导出，专为程序员与理工科设计。"
+      },
+      "careerHybrid": {
+        "name": "转行/空窗期混合模板（技能优先）",
+        "description": "ATS 安全单栏混合结构，前置核心技能与可迁移项目，适合跨行转型与职业空窗期。"
+      },
+      "defaultColor": "模板默认配色",
+      "defaultColorShort": "默认"
     }
   },
   "pdfExport": {
@@ -651,17 +1071,37 @@
       "title": "导出简历",
       "subtitle": "选择您希望导出简历的格式",
       "pageSizeLabel": "纸张尺寸",
-      "pdfDesc": "在当前浏览器按所选纸张（A4 / US Letter）生成分页 PDF，保留可选文字和链接。",
+      "pdfDesc": "在当前浏览器按所选纸张（A4 / B5 / US Letter）生成分页 PDF，保留可选文字与链接。",
+      "packetDescDe": "按德国投递规范自动合并：Anschreiben 求职信 → Lebenslauf 简历 → 证书附件，生成完整 Bewerbungsmappe。",
+      "packetDescFr": "按法国投递规范自动合并：Lettre de motivation → CV Français → 证书附件，生成完整 Dossier de candidature。",
+      "packetDescDefault": "将当前简历与「证书/证明」页面附件合并为单份 A4 PDF 投递包。",
       "longPagePdfDesc": "将整份简历渲染为图片，生成自定义高度的单页 PDF。适合在线预览和分享，不适合打印、复制文字或 ATS 解析。",
       "longPageImageDesc": "将整份简历导出为单张 PNG 长图。适合移动端预览、作品集展示和图片上传，不建议用于正式投递或打印。",
       "printDesc": "打开系统打印窗口，可选择打印机或另存为 PDF。",
       "jsonDesc": "保存您的配置档案副本。日后更换设备或清理缓存后，可使用此文件一键无损导入恢复进度。",
       "markdownDesc": "转换为极简的文本标记语言文件，方便快速粘贴给各种 AI 模型或是其他文本编辑器。",
-      "privacyNotice": "EasyResume承诺绝不收集、上传或存储您的任何简历数据，您的隐私完全受到保护。"
+      "privacyNotice": "EasyResume承诺绝不收集、上传或存储您的任何简历数据，您的隐私完全受到保护。",
+      "moreFormats": "更多格式（长页图片 PDF、PNG 长图、JSON、Markdown）",
+      "docxDesc": "在浏览器本地生成纯净单栏、ATS 友好的标准 .docx 文件，满足欧美猎头、新加坡及日企要 Word 刚需。",
+      "targetCompanyPlaceholder": "可选：目标公司（自动规范导出文件名）",
+      "targetRolePlaceholder": "可选：目标岗位（如 后端工程师）",
+      "redactContactsLabel": "隐藏邮箱与手机号（猎头转发脱敏版）",
+      "logApplicationLabel": "导出时自动记入本地投递记录",
+      "packetDescJp": "同一份简历数据同时生成日本 JIS 履歴書与職務経歴書并合并为单一轻量 PDF，告别重复录入。",
+      "anonymizedPdfDesc": "自动隐藏姓名、邮箱、电话、照片并将公司/学校替换为代号，安全发往 Reddit 或论坛求修改建议。",
+      "sizeCheckBadge": "本次导出体积：{size} — 已通过网申体积自检",
+      "deckblattTitle": "包含德式 Deckblatt（正式求职封面页）",
+      "deckblattDesc": "在德国 Bewerbungsmappe 套包 PDF 首页自动插入规范封面页与附件目录。",
+      "jpConveniencePrintTitle": "日本便利店打印支持（7-Eleven / 罗森 / 全家）",
+      "jpConveniencePrintDesc": "导出 A4 PDF 自动压缩控制在 2MB 以内，可直接通过 Network Print 或 PrintSmash 在便利店打印 A4 单页或 A3 见开对折版。",
+      "sizeCheckOverLimit": "上次导出大小：{size} — 超过 2 MB 投递平台上传上限",
+      "emptyResumeTitle": "当前简历内容为空",
+      "emptyResumeDesc": "检测到简历尚未填写任何个人信息或经历，直接导出会生成空白文档。请先在编辑区填写内容后再导出。"
     },
     "button": {
       "export": "导出",
       "exportPdf": "本地 PDF",
+      "exportPacket": "完整投递包 PDF",
       "exportLongPagePdf": "PDF(长页)",
       "exportLongPageImage": "PNG(长图)",
       "exportJson": "JSON配置",
@@ -669,17 +1109,25 @@
       "exporting": "导出中...",
       "exportingJson": "导出中...",
       "exportingMarkdown": "导出中...",
-      "print": "PDF(备份)"
+      "print": "PDF(备份)",
+      "exportDocx": "导出可编辑 Word（.docx）",
+      "exportPacketJp": "一键联出 履歴書 + 職務経歴書 套包 PDF",
+      "exportAnonymizedPdf": "一键脱敏 PDF（社区求点评专用）"
     },
     "toast": {
       "success": "PDF导出成功",
+      "packetSuccess": "完整投递包 PDF 导出成功",
       "error": "PDF导出失败",
       "imageSuccess": "PNG长图导出成功",
       "imageError": "PNG长图导出失败",
       "jsonSuccess": "配置导出成功",
       "jsonError": "配置导出失败",
       "markdownSuccess": "Markdown 导出成功",
-      "markdownError": "Markdown 导出失败"
+      "markdownError": "Markdown 导出失败",
+      "docxSuccess": "可编辑 Word（.docx）导出成功",
+      "docxError": "DOCX 导出失败",
+      "anonymizedSuccess": "脱敏版 PDF 导出成功",
+      "emptyResumeWarning": "当前简历为空，请先填写内容后再导出 PDF。"
     }
   },
   "workbench": {
@@ -696,6 +1144,14 @@
           "selfEvaluation": "自我评价",
           "publications": "论文发表",
           "certificates": "证书作品"
+        },
+        "pageMarginIncrease": "增加",
+        "pageMarginDecrease": "减少",
+        "structurePresets": {
+          "title": "一键结构顺序预设",
+          "freshGrad": "应届生",
+          "careerChange": "转行混合",
+          "experienced": "社招通用"
         }
       },
       "theme": {
@@ -706,7 +1162,7 @@
         "title": "排版",
         "font": {
           "title": "字体",
-          "notosanssc": "Noto Sans SC",
+          "notosanssc": "思源黑体 (Noto Sans)",
           "sourcehanserifsc": "思源宋体",
           "note": "Noto Sans SC 与思源宋体依据 SIL Open Font License 授权使用。"
         },
@@ -736,6 +1192,12 @@
         },
         "paragraphSpacing": {
           "title": "段落间距"
+        },
+        "densityPresets": {
+          "title": "版面密度（锁定 ≥10pt）",
+          "compact": "紧凑",
+          "balanced": "均衡",
+          "spacious": "舒展"
         }
       },
       "mode": {
@@ -747,7 +1209,32 @@
         },
         "usAtsMode": {
           "title": "美式无照片 ATS 模式",
-          "description": "自动隐藏头像、生日与求职状态，切换为 US Letter 纸张与英文月份格式，符合美加英反歧视招聘规范。"
+          "description": "自动隐藏头像、生日与求职状态，切换为 US Letter 纸张与英文月份格式，符合美国 ATS 与反歧视规范。"
+        },
+        "complianceMode": {
+          "title": "区域求职规范",
+          "options": {
+            "standard": "通用标准（A4）",
+            "us-ats": "美国（无照片 ATS · Letter）",
+            "jp-jis": "日本（JIS 履历书 · 3:4 照片）",
+            "de-din": "德语区（DIN / Bewerbungsmappe）",
+            "fr-cv": "法国 / 法语区（CV / Alternance）",
+            "uk-cv": "英国 CV（无照片 · A4）",
+            "au-resume": "澳大利亚简历（无照片 · A4）",
+            "sg-resume": "新加坡简历（照片可选 · A4）",
+            "ca-resume": "加拿大简历（无照片 · Letter）"
+          },
+          "descriptions": {
+            "standard": "保持所有基础字段可见，默认采用 A4 纸张与常规日期格式。",
+            "us-ats": "自动隐藏头像、生日与求职状态，切换为 US Letter 纸张与英文月份格式，符合美国 ATS 与反歧视规范。",
+            "jp-jis": "切换为日本 A4 / 3:4 证件照规范，置顶 JIS 履历书与职务经历书，并开启振假名、最近车站与扶养字段。",
+            "de-din": "切换为 DACH 德语区 A4 / MM/YYYY 与 3:4 职业照规范，支持出生地、国籍、Anschreiben 与整包导出。",
+            "fr-cv": "切换为法国 A4 / MM/YYYY 与 3:4 照片规范，支持驾照（Permis）、Alternance 节奏与 Lettre de motivation。",
+            "uk-cv": "自动切换 A4、隐藏照片与敏感字段，契合英国 2 页 CV 与猎头 .docx 规范。",
+            "au-resume": "自动切换 A4、隐藏照片，适配澳大利亚企业与 SEEK / 猎头投递习惯。",
+            "sg-resume": "自动切换 A4、隐藏照片，突出展示新加坡工作许可（Citizen / PR / EP / S Pass）。",
+            "ca-resume": "自动切换 US Letter、隐藏照片与敏感字段，严格遵循加拿大反歧视与 ATS 规范。"
+          }
         },
         "useIconMode": {
           "title": "图标模式"
@@ -761,6 +1248,10 @@
         "dateFormat": {
           "title": "日期格式",
           "shortMonth": "2024年06月 (中文年月)"
+        },
+        "zeroAiMode": {
+          "title": "纯净手动模式（零 AI）",
+          "description": "隐藏编辑器内所有 AI 润色与翻译入口"
         }
       }
     },
@@ -777,7 +1268,89 @@
       "avatar": "头像",
       "usAtsMode": {
         "title": "美式无照片 ATS 模式",
-        "description": "北美/英国简历严禁放照片、生日与求职状态。开启后将自动隐藏上述字段（不删除原数据），并切换为 US Letter 纸张。"
+        "description": "美国简历规范不放照片、生日与求职状态。开启后将自动隐藏上述字段（不删除原数据），并切换为 US Letter 纸张。"
+      },
+      "complianceMode": {
+        "title": "区域求职规范",
+        "options": {
+          "standard": "通用标准（A4）",
+          "us-ats": "美国（无照片 ATS · Letter）",
+          "jp-jis": "日本（JIS 履历书 · 3:4 照片）",
+          "de-din": "德语区（DIN / Bewerbungsmappe）",
+          "fr-cv": "法国 / 法语区（CV / Alternance）",
+          "uk-cv": "英国 CV（无照片 · A4）",
+          "au-resume": "澳大利亚简历（无照片 · A4）",
+          "sg-resume": "新加坡简历（照片可选 · A4）",
+          "ca-resume": "加拿大简历（无照片 · Letter）"
+        },
+        "descriptions": {
+          "standard": "保持所有基础字段可见，默认采用 A4 纸张与常规日期格式。",
+          "us-ats": "自动隐藏头像、生日与求职状态，切换为 US Letter 纸张与英文月份格式，符合美国 ATS 与反歧视规范。",
+          "jp-jis": "切换为日本 A4 / 3:4 证件照规范，置顶 JIS 履历书与职务经历书，并开启振假名、最近车站与扶养字段。",
+          "de-din": "切换为 DACH 德语区 A4 / MM/YYYY 与 3:4 职业照规范，支持出生地、国籍、Anschreiben 与整包导出。",
+          "fr-cv": "切换为法国 A4 / MM/YYYY 与 3:4 照片规范，支持驾照（Permis）、Alternance 节奏与 Lettre de motivation。",
+          "uk-cv": "自动切换 A4、隐藏照片与敏感字段，契合英国 2 页 CV 与猎头 .docx 规范。",
+          "au-resume": "自动切换 A4、隐藏照片，适配澳大利亚企业与 SEEK / 猎头投递习惯。",
+          "sg-resume": "自动切换 A4、隐藏照片，突出展示新加坡工作许可（Citizen / PR / EP / S Pass）。",
+          "ca-resume": "自动切换 US Letter、隐藏照片与敏感字段，严格遵循加拿大反歧视与 ATS 规范。"
+        }
+      },
+      "regionalFields": {
+        "title": "区域专属字段",
+        "fields": {
+          "furigana": {
+            "label": "ふりがな（振假名）",
+            "placeholder": "例：サトウ ケンタ"
+          },
+          "nearestStation": {
+            "label": "最寄り駅（最近车站）",
+            "placeholder": "例：渋谷駅（JR山手線）"
+          },
+          "commuteTime": {
+            "label": "通勤時間（通勤时间）",
+            "placeholder": "例：約35分"
+          },
+          "dependentsCount": {
+            "label": "扶養家族数（扶养人数）",
+            "placeholder": "例：0人"
+          },
+          "hasSpouse": {
+            "label": "配偶者（配偶）",
+            "placeholder": "例：無 / 有"
+          },
+          "birthPlace": {
+            "label": "Geburtsort（出生地）",
+            "placeholder": "例：Augsburg"
+          },
+          "nationality": {
+            "label": "Staatsangehörigkeit（国籍）",
+            "placeholder": "例：Deutsch"
+          },
+          "drivingLicense": {
+            "label": "Permis / Mobilité（驾照）",
+            "placeholder": "例：Permis B"
+          },
+          "alternanceRhythm": {
+            "label": "Rythme d'alternance（学徒节奏）",
+            "placeholder": "例：Alternance : 3 sem. / 1 sem."
+          },
+          "targetCompany": {
+            "label": "目标公司（求职信抬头）",
+            "placeholder": "例：AlpenCloud GmbH / Mistral Mobile"
+          },
+          "salaryExpectation": {
+            "label": "期望薪资 (Gehaltsvorstellung)",
+            "placeholder": "例如：72.000 € brutto/Jahr"
+          },
+          "earliestStartDate": {
+            "label": "最早入职 / 离职通知期",
+            "placeholder": "例如：ab sofort / 3个月通知期"
+          },
+          "workAuthorization": {
+            "label": "工作许可 / 签证身份",
+            "placeholder": "例如：US Citizen / Green Card / H-1B / 无需担保"
+          }
+        }
       },
       "customFields": {
         "placeholders": {
@@ -795,11 +1368,92 @@
         "website": "个人网站",
         "location": "地址",
         "birthDate": "生日",
-        "employementStatus": "状态"
+        "employementStatus": "状态",
+        "workAuthorization": "工作许可",
+        "languagesLabel": "语言能力"
       },
       "fieldVisibility": {
         "show": "显示",
         "hide": "隐藏"
+      },
+      "placeholders": {
+        "field": "请输入{field}",
+        "githubToken": "请输入 GitHub access token",
+        "githubUsername": "请输入 GitHub 用户名"
+      },
+      "align": {
+        "left": "左对齐",
+        "center": "居中",
+        "right": "右对齐"
+      },
+      "atsGuardrail": {
+        "title": "当前模板可能影响美国 ATS 解析准确率",
+        "description": "双栏或特定地区排版容易导致北美招聘系统的文本读取错位，建议切换为单栏 ATS 友好模板。",
+        "switchClassic": "切换为经典单栏",
+        "openAudit": "打开 ATS 与 JD 体检"
+      },
+      "signature": {
+        "title": "手写签名 (Unterschrift)",
+        "description": "手绘或上传透明签名图片，自动渲染在德式 Lebenslauf 与 Anschreiben 底部。",
+        "save": "保存签名",
+        "clear": "清空画板",
+        "upload": "上传签名图",
+        "remove": "移除签名"
+      },
+      "coverLetter": {
+        "titleDe": "德国求职信正文 (DIN 5008 Anschreiben)",
+        "titleFr": "法国动机信正文 (Lettre de motivation)",
+        "description": "留空时将根据简历信息自动拼装地道正文；也可随时自定义编辑或结合 JD 用 AI 生成。",
+        "subjectLabel": "信件主题",
+        "subjectPlaceholderDe": "留空则自动生成 Betreff",
+        "subjectPlaceholderFr": "留空则自动生成 Objet",
+        "salutationLabel": "称呼 (Anrede / Formule)",
+        "salutationPlaceholderDe": "Sehr geehrte Damen und Herren,",
+        "salutationPlaceholderFr": "Madame, Monsieur,",
+        "bodyLabel": "正文内容（空行分段）",
+        "bodyPlaceholder": "可直接输入多段正文，或点击下方“插入默认草稿” / “AI 结合 JD 生成”...",
+        "insertDraft": "插入默认草稿",
+        "resetAuto": "恢复自动拼装",
+        "draftInserted": "已插入默认求职信草稿",
+        "resetDone": "已恢复自动拼装模式",
+        "aiButton": "AI 结合 JD 生成",
+        "aiDialogTitle": "AI 求职信生成器",
+        "aiDialogDesc": "严格基于当前简历真实经历与目标职位 JD，生成地道求职信正文。",
+        "jdLabel": "目标职位描述 JD（可选）",
+        "jdPlaceholder": "粘贴目标岗位职责与要求...",
+        "previewLabel": "生成的正文（可直接修改）",
+        "generating": "生成中...",
+        "generateAction": "生成求职信",
+        "applyAction": "应用到求职信",
+        "aiApplied": "已应用生成的求职信正文",
+        "emptyResume": "简历内容为空，请先补充经历或个人简介。",
+        "titleEn": "配套求职信（共享简历事实）",
+        "titleJp": "日本志望動機 / 添え状（联动简历）",
+        "subjectPlaceholderJp": "留空将自动使用「応募書類の送付について」",
+        "subjectPlaceholderEn": "求职信主题（例如：Application for Software Engineer）",
+        "salutationPlaceholderJp": "採用ご担当者様",
+        "salutationPlaceholderEn": "Dear Hiring Manager,"
+      },
+      "languages": {
+        "title": "语言能力 (CEFR 等级)",
+        "description": "结构化维护欧洲语言共同参考框架等级（A1–C2 / 母语 / 双语），自动同步到德/法及通用模板。",
+        "sectionLabel": "语言能力",
+        "addButton": "添加语言",
+        "namePlaceholder": "例如：德语 / 英语 / 法语",
+        "notePlaceholder": "证书或补充说明（可选，如 TOEIC 920 / 歌德 C1）"
+      },
+      "jpEduCalc": {
+        "title": "日本学历入卒年月自动推算",
+        "action": "一键填入",
+        "desc": "根据出生日期（含早生まれ规则）自动推算日本高中与大学的标准入学/毕业年月。",
+        "needBirthDate": "请先在下方填写出生日期。",
+        "highSchoolPlaceholder": "○○高等学校",
+        "universityPlaceholder": "○○大学",
+        "success": "已自动填入日本标准学历时间线"
+      },
+      "github": {
+        "accessToken": "访问令牌",
+        "username": "用户名"
       }
     },
     "experiencePanel": {
@@ -816,6 +1470,13 @@
         "position": "请输入职位",
         "date": "请输入工作时间",
         "details": "请输入工作职责和成就"
+      },
+      "addCareerBreakButton": "添加职业空窗期",
+      "careerBreakDefaults": {
+        "title": "职业空窗期 — 进修 / 跨国搬迁 / 家庭照护",
+        "subtitle": "阶段性调整",
+        "date": "2024-01 - 2024-12",
+        "details": "<ul><li><p>在阶段性调整期间完成目标方向课程/证书学习，并持续跟进行业技术与项目实践。</p></li></ul>"
       }
     },
     "experienceItem": {
@@ -823,13 +1484,15 @@
         "company": "公司名称",
         "position": "岗位",
         "date": "工作时间",
-        "details": "工作职责"
+        "details": "工作职责",
+        "tags": "主简历技能标签"
       },
       "placeholders": {
         "company": "请输入公司名称",
         "position": "如：前端工程师",
         "date": "如：2020-至今",
-        "details": "描述你在这份工作中的职责和成就"
+        "details": "描述你在这份工作中的职责和成就",
+        "tags": "例如：后端, 架构, 增长（用逗号分隔）"
       },
       "buttons": {
         "edit": "编辑",
@@ -840,7 +1503,8 @@
       "visibility": {
         "show": "显示",
         "hide": "隐藏"
-      }
+      },
+      "untitled": "未命名公司"
     },
     "projectPanel": {
       "title": "项目经历",
@@ -868,7 +1532,8 @@
         "date": "项目时间",
         "description": "项目描述",
         "link": "项目链接",
-        "linkLabel": "显示文字"
+        "linkLabel": "显示文字",
+        "technologies": "技术栈"
       },
       "placeholders": {
         "name": "请输入项目名称",
@@ -876,7 +1541,8 @@
         "date": "项目时间范围",
         "description": "简要描述项目背景和目标",
         "link": "项目链接",
-        "linkLabel": "显示文字"
+        "linkLabel": "显示文字",
+        "technologies": "使用的技术和工具"
       },
       "hints": {
         "linkLabel": "显示文字留空时，将自动显示域名或完整链接。链接仅支持 http:// 或 https:// 链接。"
@@ -890,7 +1556,8 @@
       "visibility": {
         "show": "显示",
         "hide": "隐藏"
-      }
+      },
+      "untitled": "未命名项目"
     },
     "educationPanel": {
       "title": "教育背景",
@@ -917,7 +1584,8 @@
         "description": "学校简介",
         "gpa": "GPA",
         "startDate": "开始时间",
-        "endDate": "结束时间"
+        "endDate": "结束时间",
+        "location": "地点"
       },
       "placeholders": {
         "school": "请输入学校名称",
@@ -925,7 +1593,8 @@
         "major": "请输入专业名称",
         "date": "请输入就读时间范围",
         "description": "请输入学校简介",
-        "gpa": "请输入GPA"
+        "gpa": "请输入GPA",
+        "location": "输入学校所在地"
       },
       "buttons": {
         "edit": "编辑",
@@ -936,7 +1605,8 @@
       "visibility": {
         "show": "显示",
         "hide": "隐藏"
-      }
+      },
+      "untitled": "未填写学校"
     },
     "publicationsPanel": {
       "intro": "展示与你的申请方向相关的论文与研究成果。留空的字段不会出现在简历中。",
@@ -992,7 +1662,9 @@
       "tips": "支持点击上传或快捷键 (Cmd/Ctrl + V) 直接粘贴图片。拖动滑块可调整宽度实现横向拼接。",
       "width": "宽度 (横向拼接占比)",
       "delete": "删除",
-      "empty": "暂无图片，请上传或粘贴图片"
+      "empty": "暂无图片，请上传或粘贴图片",
+      "formatError": "仅支持图片格式",
+      "uploadError": "上传失败"
     },
     "logoUploader": {
       "label": "Logo",
@@ -1047,6 +1719,59 @@
         "next": "下一页",
         "page": "第 {page} 页"
       }
+    },
+    "page": {
+      "outline": "章节目录",
+      "editSection": "编辑章节",
+      "clickToEditHint": "点击纸稿中的章节即可编辑",
+      "sectionsAndStyle": "章节与样式",
+      "closePanel": "关闭面板"
+    },
+    "mobile": {
+      "basicInfo": "基本信息",
+      "editSection": "编辑章节",
+      "tabs": {
+        "content": "内容",
+        "style": "样式",
+        "preview": "预览"
+      }
+    },
+    "customPanel": {
+      "add": "添加",
+      "untitled": "未命名模块",
+      "labels": {
+        "title": "标题",
+        "subtitle": "副标题",
+        "dateRange": "时间范围",
+        "description": "详细描述"
+      },
+      "placeholders": {
+        "title": "标题",
+        "subtitle": "副标题",
+        "dateRange": "例如: 2023.01 - 2024.01",
+        "description": "请输入详细描述..."
+      }
+    },
+    "editorHeader": {
+      "untitled": "未命名简历",
+      "titlePlaceholder": "简历名称"
+    },
+    "editPanel": {
+      "focusHint": "点击文字部分即可聚焦编辑"
+    },
+    "skillPanel": {
+      "placeholder": "描述你的技能、专长等..."
+    },
+    "selfEvaluationPanel": {
+      "placeholder": "描述你的自我评价..."
+    },
+    "multiTab": {
+      "syncedMessage": "检测到其他标签页更新了此简历，已同步最新保存的内容。",
+      "mergedMessage": "检测到其他标签页已修改此简历，已保留其他标签页的保存内容并合并当前修改。",
+      "conflictMessage": "多标签页编辑冲突：其他标签页已保存了较新修改。为防止覆盖已保存数据，当前写入已暂停。",
+      "useLatest": "使用其他标签页版本",
+      "keepMine": "保留当前修改并覆盖",
+      "dismiss": "知道了"
     }
   },
   "field": {
@@ -1189,7 +1914,8 @@
       "urlPlaceholder": "输入图片链接",
       "invalidUrl": "图片链接无效或无法访问，请尝试使用其他图片链接",
       "timeout": "加载超时",
-      "loadError": "图片加载失败"
+      "loadError": "图片加载失败",
+      "error": "图片上传失败，请重试"
     },
     "config": {
       "aspectRatio": "宽高比",
@@ -1219,11 +1945,27 @@
       "close": "关闭",
       "cancel": "取消",
       "removePhoto": "删除头像"
+    },
+    "url": {
+      "invalidError": "图片链接无效或无法访问，请尝试使用其他图片链接"
+    },
+    "cropTool": {
+      "title": "本地证件照裁切与换底色",
+      "zoom": "缩放",
+      "panX": "左右偏移",
+      "panY": "上下偏移",
+      "background": "纯本地更换底色（不上传）",
+      "bgOriginal": "原图",
+      "bgWhite": "纯白",
+      "bgBlue": "浅蓝",
+      "bgGray": "浅灰",
+      "applyButton": "应用裁切与底色（纯本地）",
+      "applied": "证件照已在本地裁切保存"
     }
   },
   "previewDock": {
     "switchTemplate": "切换模板",
-    "translateResume": "AI 译为美式英文简历",
+    "translateResume": "AI 译为目标国家简历",
     "pageBreak": "第{page}页结束",
     "grammarCheck": {
       "idle": "AI语法纠错",
@@ -1263,18 +2005,35 @@
       "tooltip": "自动一页纸",
       "enabled": "已开启一页纸模式",
       "disabled": "已关闭一页纸模式",
-      "cannotFit": "已缩小至 90%，内容仍超出一页，PDF 将保留多页。可精简内容，或调整字号、间距和页边距。"
+      "cannotFit": "已缩小至 90%，内容仍超出一页，PDF 将保留多页。可精简内容，或调整字号、间距和页边距。",
+      "enabledTwoPage": "已开启自动适配 2 页",
+      "tooltipOff": "自动适配页数（1页 / 2页）",
+      "tooltipOnePage": "已开启自动一页（点击切换为 2 页）",
+      "tooltipTwoPage": "已开启自动两页（点击关闭）",
+      "disabledTwoPage": "已关闭自动适配 2 页",
+      "cannotFitOnePage": "已缩小至 {minScale}%，内容仍超出 1 页，PDF 将保留多页。可精简内容或调整字号、间距和页边距。",
+      "cannotFitTwoPage": "已缩小至 {minScale}%，内容仍超出 2 页。可精简内容或调整字号、间距和页边距。"
     },
     "backup": {
       "configured": "已备份",
       "notConfigured": "未备份",
-      "clickToConfigure": "点击前往设置"
+      "clickToConfigure": "点击前往设置",
+      "needsPermission": "需重新授权",
+      "clickToReauthorize": "点击一键恢复本地目录自动保存权限",
+      "clickToManage": "点击管理本地保存目录与 PDF 同步设置"
+    },
+    "pageMeter": {
+      "fitsOnePage": "{pages} 页 · 刚好一页",
+      "slightOverflow": "{pages} 页 · 溢出约 {lines} 行",
+      "multiPage": "{pages} 页",
+      "safeFitButton": "安全收进 1 页 (≥10pt)",
+      "safeFitApplied": "已按 ≥10pt 可读底线微调间距以收进一页"
     }
   },
   "aiTranslateDialog": {
-    "trigger": "AI 英文简历",
+    "trigger": "AI 多语种翻译",
     "title": "一键 AI 译为地道美式英文简历",
-    "description": "基于当前简历智能生成一份符合海外 HR 审美的美式英文 Resume 副本，保留原有排版与配色，不会覆盖当前简历。",
+    "description": "基于当前简历生成符合目标国家（美国 / 德国 / 法国 / 日本）语言与排版规范的副本，保留原简历不变。",
     "usAtsLabel": "启用美式无照片 ATS 合规模式（推荐）",
     "usAtsDesc": "自动隐藏头像、生日与求职状态，并切换为北美标准 US Letter 纸张与英文月份（MMM YYYY）格式。",
     "instructionsLabel": "目标岗位或翻译偏好（可选）",
@@ -1287,20 +2046,45 @@
       "success": "已生成地道美式英文简历副本"
     },
     "error": {
-      "configRequired": "请先配置 AI 模型后再使用一键翻译",
+      "configRequired": "AI 简历翻译仅限 Pro 会员使用，请先在设置页通过 Apple 登录同步权益。",
       "configureButton": "去配置",
       "emptyResume": "当前简历内容为空，请先填写内容后再翻译"
-    }
+    },
+    "targetLabel": "目标国家/地区与语言",
+    "targets": {
+      "en-us": "美国 — English (US ATS 规范)",
+      "de-de": "德国 / DACH — Deutsch (德式 Lebenslauf)",
+      "fr-fr": "法国 — Français (法式 CV Moderne)",
+      "ja-jp": "日本 — 日本語 (JIS 履歴書)"
+    },
+    "targetComplianceDesc": {
+      "en-us": "自动应用美式 ATS 合规：隐藏照片与生日、切换 US Letter 与经典单栏模板、MMM YYYY 日期。",
+      "de-de": "自动应用德语区 DIN 规范：切换德式 Lebenslauf 模板、3:4 照片、A4 与 MM/YYYY 日期。",
+      "fr-fr": "自动应用法语区规范：切换法式 CV Moderne 模板、3:4 照片、A4 与 MM/YYYY 日期。",
+      "ja-jp": "自动应用日本 JIS 规范：切换 JIS 履歴書模板、3:4 照片、A4 与 YYYY/MM 日期。"
+    },
+    "privacyNote": "会将工作经历、教育背景和技能发送至云端 AI 服务（消耗 Pro 点数）；姓名、邮箱、电话、照片及个人链接会在发送前剥离，并在本机回填。"
   },
   "aiPolishDialog": {
     "title": "AI 润色",
+    "proCreditsBadge": "Pro 剩余 {remaining}/{total} 次",
+    "proSignInPrompt": "AI 润色与翻译为 Pro 会员专属功能。已开通 iOS Pro？用 Apple 登录即可共享 20 次云端 AI 额度。",
+    "signInWithApple": "Apple 登录同步",
+    "usingProCreditsMode": "当前使用 Pro 云端额度（剩余 {remaining}/{total} 次）。",
+    "proCreditsExhaustedNotice": "你的 20 次会员 AI 额度已用完（云端同步等其他 Pro 权益依然永久有效）。",
     "description": {
       "ready": "填写可选的自定义要求后，点击「开始润色」",
       "polishing": "正在为您润色内容...",
       "finished": "已经为您优化了内容，请查看效果"
     },
     "error": {
-      "configRequired": "请先配置 AI 模型",
+      "configRequired": "该功能仅限 iOS Pro 买断会员使用，请先通过 Apple 登录同步权益。",
+      "missingApiKey": "该功能仅限 iOS Pro 买断会员使用，请先通过 Apple 登录同步权益。",
+      "invalidApiKey": "服务端 AI 鉴权失败，请稍后重试。",
+      "rateLimited": "AI 请求过于频繁或额度不足，请稍后再试。",
+      "insufficientCredits": "会员赠送的 20 次云端 AI 额度已用完（其他 Pro 永久权益不受影响）。",
+      "proRequired": "AI 润色与翻译仅限 iOS Pro 买断会员使用，请先在 iOS App 解锁 Pro 并通过 Apple 登录同步。",
+      "sessionExpired": "Apple 登录凭证已过期，请前往设置页重新登录。",
       "polishFailed": "润色失败",
       "applied": "已应用润色内容"
     },
@@ -1315,7 +2099,26 @@
       "regenerate": "重新生成",
       "generating": "生成中...",
       "apply": "应用内容"
-    }
+    },
+    "refreshStatus": "刷新权益",
+    "modes": {
+      "light": "保原声轻润色",
+      "star": "STAR 量化（缺数留 [X%]）",
+      "pivot": "转行经验转译",
+      "pivotRolePlaceholder": "输入目标转行岗位或行业（如：产品经理、IT 支持）"
+    },
+    "guidedQuestions": {
+      "scopePlaceholder": "补充真实背景：团队规模 / 用户量 / 业务体量？",
+      "outcomePlaceholder": "补充真实结果：量化提升比例、耗时或营收变化？"
+    },
+    "honestBadge": "零幻觉 · 忠实原文事实",
+    "clicheWarning": "原文检测到 AI 套话/空泛词：{phrases}，建议替换为具体业务名词与真实数据。",
+    "diffReviewTitle": "逐条红绿 Diff 审阅",
+    "diffReviewHint": "可逐条独立选择接受、微调或保留原文",
+    "metricFollowUpPrompt": "含待补充量化占位符 — 请点击「编辑」填入你自己的真实数据，切勿编造。",
+    "diffAccept": "接受",
+    "diffEdit": "编辑",
+    "diffReject": "保留原文"
   },
   "templates": {
     "switchTemplate": "切换模板"
@@ -1344,7 +2147,15 @@
     "applied_success": "已应用修改",
     "apply_error": "未找到对应文本，无法自动修改",
     "no_errors_title": "太棒了！",
-    "no_errors_desc": "文档非常完美，没有发现任何错别字或标点错误。"
+    "no_errors_desc": "文档非常完美，没有发现任何错别字或标点错误。",
+    "errors": {
+      "modelRequired": "请先在 AI 设置中选择文字助手模型",
+      "invalidAuth": "ApiKey 或 模型Id 不正确",
+      "noErrors": "无语法错误",
+      "parseFailed": "解析AI响应失败",
+      "requestFailed": "语法检查请求失败，请检查网络连接或稍后重试。",
+      "invalidPayload": "语法检查服务返回了无法解析的响应格式。"
+    }
   },
   "faqDialog": {
     "title": "常见问题 (FAQ)",
@@ -1366,6 +2177,518 @@
         "question": "如何拖拽调整模块顺序？",
         "answer": "在左侧编辑面板的“布局”设置中，将光标悬停在模块卡片左侧的「拖拽手柄」（通常表现为六个点状图标）上，按住鼠标左键即可上下拖拽模块以重新排序整个简历的章节。"
       }
+    }
+  },
+  "atsCheckDialog": {
+    "trigger": "ATS 体检",
+    "title": "美国 ATS 合规体检与 JD 关键词匹配",
+    "description": "实时检查单栏 ATS 友好度、US Letter/无照片反歧视规范，以及目标 JD 关键词覆盖率。",
+    "overallScore": "综合 ATS 评分",
+    "structuralScore": "结构与合规度",
+    "keywordScore": "JD 关键词匹配度",
+    "checklistTitle": "ATS 合规检查项",
+    "jdLabel": "粘贴目标职位描述 (JD) 检测关键词",
+    "jdPlaceholder": "粘贴英文/德文/法文职位描述，立即识别已匹配与缺失的核心技能词...",
+    "missingKeywords": "待补充的 JD 关键词 ({count})",
+    "matchedKeywords": "已匹配的关键词 ({count})",
+    "fix": {
+      "switchToClassic": "切为经典单栏",
+      "applyUsAts": "套用美式 ATS"
+    },
+    "checks": {
+      "singleColumnTemplate": {
+        "title": "单栏 ATS 友好排版",
+        "pass": "当前使用单栏结构，ATS 解析顺畅。",
+        "warn": "建议切换为单栏 ATS 模板。",
+        "fail": "当前为双栏或区域专用模板，可能打乱 ATS 读取顺序。"
+      },
+      "paperSizeLetter": {
+        "title": "US Letter 纸张尺寸",
+        "pass": "已设置为北美标准 US Letter（8.5 × 11 英寸）。",
+        "warn": "投递美国/加拿大建议切换为 US Letter 纸张。",
+        "fail": "当前纸张不是 US Letter。"
+      },
+      "paperSizeA4": {
+        "title": "A4 纸张尺寸",
+        "pass": "已设置为 A4（210 × 297 mm），适用于英国、欧洲、澳洲及亚太地区；投递美加可切换 US-ATS 模式。",
+        "warn": "英国、欧洲、澳洲及亚太地区建议使用 A4 纸张。",
+        "fail": "当前纸张不是 A4。"
+      },
+      "noPhoto": {
+        "title": "隐藏个人照片",
+        "pass": "已隐藏照片，符合美/加/英反歧视投递规范。",
+        "warn": "投递北美/英国岗位建议隐藏头像。",
+        "fail": "当前头像可见，美式 ATS 简历应去除照片。"
+      },
+      "noSensitiveFields": {
+        "title": "隐藏生日/婚姻状态等敏感字段",
+        "pass": "生日与在职/婚姻状态已隐藏。",
+        "warn": "北美岗位建议隐藏生日与个人状态字段。",
+        "fail": "当前仍显示生日或状态字段，建议按美式规范隐藏。"
+      },
+      "contactComplete": {
+        "title": "核心联系方式完整",
+        "pass": "邮箱、电话与所在地均已填写。",
+        "warn": "请补全邮箱、电话和所在城市以便招聘方联系。",
+        "fail": "缺少核心联系方式。"
+      },
+      "quantifiedImpact": {
+        "title": "成果量化指标",
+        "pass": "经历要点包含充足的量化数字（%、金额、规模、耗时等）。",
+        "warn": "建议在工作/项目要点中补充更多量化结果（%、耗时、用户量等）。",
+        "fail": "暂未检测到量化成果数据。"
+      },
+      "actionVerbs": {
+        "title": "强动作动词开头",
+        "pass": "工作经历要点多以强动作动词开头。",
+        "warn": "建议用强动作动词（如 Architected、Engineered、Reduced）替代平铺直叙。",
+        "fail": "经历要点较多使用被动或弱动词开头。"
+      }
+    },
+    "overAlignedTitle": "过度照搬 JD 预警",
+    "overAlignedDesc": "关键词堆砌接近 100% 或整句照搬 JD 容易被招聘官判定为 AI 批量假简历，请保持自然人话表达。",
+    "headlineGapTitle": "职位头衔对齐建议",
+    "headlineGapDesc": "当前简历头衔未覆盖“{targetTitle}”，可使用诚实斜杠双写（如：目标标准头衔 / 原岗位头衔）。",
+    "deAiCountLabel": "AI 套话预警",
+    "tabs": {
+      "audit": "ATS 与 JD 匹配",
+      "recruiter": "10秒招聘官诊断 & 去AI腔",
+      "rawText": "ATS 原始纯文本"
+    },
+    "synonymAlertTitle": "术语措辞差异提醒（{count} 处）",
+    "synonymAlertItem": "JD 要求「{jdTerm}」，你的简历写了「{foundAlias}」，建议补充 JD 原词避免漏判。",
+    "recruiterScanTitle": "招聘官 10 秒扫读批注",
+    "deAiSectionTitle": "去 AI 腔 / 空洞套话检测",
+    "deAiClean": "表现自然 — 未检测到高频机器套话。",
+    "deAiSuggestionPrefix": "建议替换为",
+    "rawTextHint": "以下为 ATS 系统实际提取的线性纯文本顺序：",
+    "copyRawText": "复制纯文本",
+    "rawTextCopied": "已复制 ATS 原始纯文本",
+    "rawTextCopyFailed": "复制失败",
+    "rawTextEmpty": "暂无可提取文本。",
+    "recruiterScan": {
+      "structurePass": {
+        "title": "清晰的从上到下浏览路径",
+        "detail": "单栏阅读顺序可让招聘方在 10 秒内快速扫读求职标题、岗位名称与核心数据。"
+      },
+      "structureWarn": {
+        "title": "多栏视觉割裂",
+        "detail": "双栏布局在快速扫读与 ATS 解析时容易导致日期和职位名称分散错位。"
+      },
+      "impactPass": {
+        "title": "量化成果密度（{matched}/{total}）",
+        "detail": "包含充足的具体数据（百分比、金额、规模、延迟等），在 10 秒扫读中一目了然。"
+      },
+      "impactWarn": {
+        "title": "量化成果密度（{matched}/{total}）",
+        "detail": "建议在核心 3 条经历要点中补充真实规模或前后对比指标（百分比、用户数、耗时节省等），切勿虚构数字。"
+      },
+      "deAiPass": {
+        "title": "自然真实表达（0 处 AI 套话）",
+        "detail": "未检测到容易引起招聘方审美疲劳的模板化 AI 空话。"
+      },
+      "deAiWarn": {
+        "title": "检测到 {count} 处机械化 AI 套话",
+        "detail": "建议将空泛高频词（{phrases}）替换为具体业务对象与可验证结果。"
+      },
+      "readabilityPass": {
+        "title": "要点篇幅简洁易读",
+        "detail": "各条要点保持在 1–2 行，便于招聘方快速浏览。"
+      },
+      "readabilityWarn": {
+        "title": "存在 {count} 条过长文字墙要点",
+        "detail": "建议将超过 180 字符的要点精简为 1–2 行的清晰成果陈述。"
+      }
+    },
+    "parserDiagnostics": {
+      "title": "ATS 解析诊断",
+      "tenureLabel": "解析在职年限",
+      "tenureYears": "{years} 年",
+      "unparseableDatesLabel": "无法解析的日期",
+      "unparseableDatesWarn": "建议使用 YYYY-MM - YYYY-MM 格式",
+      "emDashLabel": "长破折号（—）",
+      "emDashWarn": "建议改用标准连字符",
+      "iconBulletLabel": "图标项目符号",
+      "iconBulletWarn": "建议使用普通圆点项目符号"
+    }
+  },
+  "footer": {
+    "siteInfoAria": "站点信息",
+    "languagesAria": "语言切换",
+    "about": "关于我们",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "contact": "联系我们",
+    "templatesTitle": "简历模板",
+    "allTemplates": "全部 17 套免费模板",
+    "featuresTitle": "特色功能",
+    "allFeatures": "全部功能",
+    "useCasesTitle": "按场景找方案",
+    "guidesTitle": "求职指南",
+    "allGuides": "全部求职与写作指南",
+    "security": "安全性与本地隐私",
+    "tokushoho": "日本特定商取引法标示"
+  },
+  "legal": {
+    "contact": "联系我们",
+    "operator": "运营主体",
+    "privacy": {
+      "title": "隐私政策",
+      "paragraphs": [
+        "默认情况下，简历草稿和设置保存在当前浏览器本地。常规编辑、多国合规排版以及本地 PDF / 投递套包导出全部在你的设备上完成。你可以随时在工作台删除草稿或清除站点缓存。",
+        "如果你主动选择通过 Sign in with Apple 登录以同步 iOS Pro 买断权益或云端简历，你的权益状态与同步的简历 JSON 将保存在启用了行级权限隔离（RLS）的 Supabase 中，仅你本人登录态可读写。",
+        "使用可选的 DeepSeek AI 润色或英文翻译功能时，仅你选中的文本片段会通过本站接口发送给 DeepSeek 模型处理（使用你浏览器本地保存的个人 Key 或 Pro 共享额度），服务端不留存个人 Key。",
+        "访问网站时，Cloudflare 会处理网页请求。若你主动发送邮件，我们会收到邮件内容和发件地址。"
+      ]
+    },
+    "terms": {
+      "title": "使用条款",
+      "paragraphs": [
+        "请使用你有权提供的信息制作与管理简历。使用可选 AI 功能时，请避免提交无关机密信息。",
+        "正式投递前请自行核对简历内容、多国合规字段及 AI 润色建议的准确性，并定期导出 JSON 备份与 PDF 成品。"
+      ]
+    }
+  },
+  "seoUi": {
+    "breadcrumbAria": "面包屑导航",
+    "home": "首页",
+    "templates": "简历模板",
+    "features": "特色功能",
+    "guides": "求职指南",
+    "faqTitle": "常见问题",
+    "useTemplateFree": "免费使用此模板",
+    "importJson": "导入 Web/iOS 简历 JSON",
+    "bestFor": "推荐适用岗位与场景",
+    "aboutLayout": "模板设计特点",
+    "keyHighlights": "核心优势",
+    "writingTips": "使用与排版建议",
+    "previewCaption": "标准 A4 / Letter 实时预览 · 字体/主题色/合规模式均可自由微调 · 无水印 PDF 导出",
+    "moreTemplates": "更多免费简历模板",
+    "allTemplatesLink": "查看全部 17 套模板",
+    "whyWorkflow": "核心特性与优势",
+    "howItWorks": "4 步快速上手流程",
+    "recommendedTemplates": "搭配推荐的免费简历模板",
+    "browseAllTemplates": "浏览全部 17 套模板",
+    "readMinutes": "阅读约 {minutes} 分钟",
+    "updatedAt": "更新于 {date}",
+    "authorLabel": "作者：EasyResume 编辑团队",
+    "guideCtaTitle": "边看指南边动手改简历？",
+    "guideCtaDesc": "打开 EasyResume，无需注册登录，免费套用 17 套通用与多国合规模板并导出无水印高清 PDF。",
+    "guideCtaButton": "免费开始制作简历",
+    "moreGuides": "延伸阅读"
+  },
+  "notFound": {
+    "title": "页面不存在",
+    "description": "你访问的页面可能已移动，可以返回首页或直接浏览全部 17 套免费简历模板。",
+    "home": "返回首页",
+    "templates": "浏览简历模板"
+  },
+  "importPage": {
+    "loading": "正在导入简历草稿并跳转至工作台...",
+    "success": "简历草稿已导入工作台",
+    "errorTitle": "无法导入简历草稿",
+    "missingDraft": "链接中缺少简历草稿数据（#draft=...）。请重新生成导入链接后再试。",
+    "invalidDraft": "简历草稿链接已损坏或格式无效，无法解析。",
+    "backToResumes": "返回简历列表",
+    "confirmTitle": "导入简历草稿？",
+    "confirmDescription": "请确认以下草稿信息后再添加到你的工作区。",
+    "nameLabel": "姓名/标题",
+    "templateLabel": "模板",
+    "sectionsLabel": "模块数量",
+    "unnamedDraft": "未命名简历",
+    "confirmButton": "确认导入并打开",
+    "cancelButton": "取消"
+  },
+  "dateRangeInput": {
+    "startDate": "开始日期",
+    "endDate": "结束日期",
+    "present": "至今"
+  },
+  "resumeStore": {
+    "untitledItem": "未命名模块",
+    "copySuffix": "复制",
+    "newResumeTitle": "新建简历"
+  },
+  "githubWidget": {
+    "starOnGitHub": "Star on GitHub",
+    "contributions": "{count} 次贡献",
+    "loadError": "加载 GitHub 贡献记录失败"
+  },
+  "aboutUi": {
+    "home": "首页",
+    "brandLabel": "产品名称",
+    "openLabel": "前往查看"
+  },
+  "iosApp": {
+    "navLabel": "下载 App",
+    "footerLabel": "下载 EasyResume iOS App",
+    "downloadCta": "前往 App Store 下载",
+    "exportBannerTitle": "手机随时改简历 · EasyResume iOS App",
+    "exportBannerDesc": "支持 JSON 互通与 Apple 云同步，在 iPhone / iPad 上也能随时修改简历、扫描证书与导出投递。",
+    "proGateCta": "下载 iOS App 开通 Pro",
+    "pricingCta": "前往 App Store 下载 iOS App"
+  },
+  "jpTools": {
+    "editor": {
+      "heading": "日本履歴書・職務経歴書设置（厚生劳动省标准）",
+      "switchRirekisho": "查看履歴書",
+      "switchShokumu": "查看職務経歴書（自动联动）",
+      "calendarLabel": "年号格式（全表一键统一）",
+      "calendarSeireki": "西历（2026年）",
+      "calendarWareki": "和历（令和8年）",
+      "presetLabel": "履歴書场景模板",
+      "presets": {
+        "mhlw": "厚生劳动省标准样式例（推荐默认）",
+        "tenshoku": "中途转职（职历栏加宽）",
+        "shinsotsu": "应届新卒（含ゼミ・ガクチカ栏）",
+        "arbeit": "兼职打工（A4一页・希望排班栏）",
+        "no-photo": "无照片版（外资・IT・网申适用）",
+        "foreigner": "在日外国人专用（在留资格・JLPT栏）",
+        "jis-legacy": "旧JIS兼容版（含通勤・扶养栏，仅企业指定时用）"
+      },
+      "shokumuFormatLabel": "職務経歴書体裁（三大形式一键切换）",
+      "shokumuFormats": {
+        "reverse-chronological": "逆编年体（最新优先・社招推荐）",
+        "chronological": "编年体（按时间正序）",
+        "career": "职业/技能模块式（キャリア式）"
+      },
+      "postalLabel": "7位日本邮编自动补全住所与ふりがな（纯本地离线）",
+      "postalPlaceholder": "例: 150-0041",
+      "postalAction": "自动补全",
+      "postalInvalid": "请输入3位或7位日本邮政编码（如 150-0041）",
+      "postalFilled": "已补全住所与假名读音（{address}）",
+      "furiganaLabel": "姓名ふりがな（平假名）",
+      "furiganaPlaceholder": "例: さとう けんた",
+      "submissionDateLabel": "提交日期（留空自动）",
+      "today": "今天",
+      "genderLabel": "性别（任意记载・符合厚劳省标准）",
+      "genderUnset": "不记载（默认推荐）",
+      "genderMale": "男",
+      "genderFemale": "女",
+      "genderOther": "自由填写",
+      "genderCustomLabel": "性别自由填写内容",
+      "genderCustomPlaceholder": "输入希望展示的性别表述",
+      "addressFuriganaLabel": "现住所ふりがな（平假名）",
+      "addressFuriganaPlaceholder": "例: とうきょうとしぶやくじんなん",
+      "targetCompanyLabel": "目标应聘公司名（防漏改检查・送付状联动）",
+      "targetCompanyPlaceholder": "例: 株式会社〇〇",
+      "altContactSameLabel": "联络方式（现住所以外）填「同上」",
+      "altContactFuriganaPlaceholder": "联络地址ふりがな",
+      "altContactLocationPlaceholder": "联络地址（现住所以外）",
+      "altContactPhonePlaceholder": "联络电话",
+      "altContactEmailPlaceholder": "联络邮箱",
+      "motivationLabel": "志望动机・特长・自我推荐（履歴書专用）",
+      "motivationPlaceholder": "留空时将自动沿用「职务摘要/自我评价」内容。",
+      "personalRequestsLabel": "本人希望栏（可自由编辑）",
+      "personalRequestsDefault": "貴社規定に従います。",
+      "shokumuSelfPrLabel": "自己PR（显示于職務経歴書末尾）",
+      "shokumuSelfPrPlaceholder": "用 PREP 法概括核心优势与可量化业绩",
+      "seminarLabel": "研究室・毕业论文・学生经历（新卒专用）",
+      "seminarPlaceholder": "例: 情报工学研究室从事分布式系统延迟优化研究。",
+      "shiftLabel": "希望排班星期・时段・可入职日（兼职专用）",
+      "shiftPlaceholder": "例: 每周3〜4天（周二/四/六/日）10:00〜18:00",
+      "foreignerHeading": "在日外国人专用栏（在留资格・日语水平）",
+      "nationalityPlaceholder": "国籍（例: 中国 / 美国 / 越南）",
+      "commonNamePlaceholder": "日本通称名（可选）",
+      "visaStatusPlaceholder": "在留资格（例: 技術・人文知識・国際業務 / 永住者）",
+      "visaExpiryPlaceholder": "在留期限（例: 2028年10月）",
+      "japaneseLevelPlaceholder": "日语水平（例: JLPT N1 / 商务流利）",
+      "visaSponsorPlaceholder": "就劳限制/签证支持（例: 无就劳限制）",
+      "legacyJisNotice": "旧JIS兼容栏（仅目标企业明确指定时填写）",
+      "nearestStationPlaceholder": "最近车站（例: 渋谷駅）",
+      "commuteTimePlaceholder": "通勤时间（例: 約35分）",
+      "dependentsPlaceholder": "扶养家族人数（不含配偶）",
+      "spousePlaceholder": "配偶（有 / 無）",
+      "companyMismatchTitle": "检测到应聘公司名称不一致",
+      "companyMismatchDesc": "志望动机或求职信中仍包含旧公司名称「{found}」，与当前应聘公司「{target}」不一致。",
+      "companyMismatchReplaceAction": "一键替换为 {target}",
+      "companyMismatchFixed": "已全部替换为「{target}」"
+    },
+    "gakureki": {
+      "title": "按出生日期自动计算日本学历（入学/毕业年份）",
+      "open": "打开自动计算",
+      "close": "收起",
+      "birthDateLabel": "出生日期（自动判定早生まれ 1/1〜4/1）",
+      "finalLevelLabel": "最高学历",
+      "levels": {
+        "highschool": "高中毕业",
+        "vocational2": "专门学校（2年制）",
+        "juniorCollege2": "短期大学（2年制）",
+        "university4": "大学本科（4年制）",
+        "master2": "大学院硕士（2年制）"
+      },
+      "roninLabel": "复读/浪人年数（0〜5年）",
+      "repeatLabel": "留级/休学年数（0〜5年）",
+      "applyButton": "一键填入计算后的学历年表",
+      "invalidBirthDate": "请输入有效的出生日期",
+      "applied": "已自动计算并填入 {count} 条学历（请替换学校名称）",
+      "overwriteConfirmMessage": "将覆盖当前已有的 {count} 条教育经历，是否继续？",
+      "overwriteConfirmAction": "确认覆盖"
+    },
+    "educationLabels": {
+      "entryLabel": "入学动词（入学/编入）",
+      "entryPlaceholder": "入学 / 編入",
+      "exitLabel": "毕业动词（卒業/卒業見込み/修了）",
+      "exitPlaceholder": "卒業 / 卒業見込み / 修了 / 在学中"
+    },
+    "experienceLabels": {
+      "heading": "日本履歴書・職務経歴書扩展字段",
+      "entryLabel": "入职动词（入社/入職/採用）",
+      "entryPlaceholder": "入社 / 入職 / 採用",
+      "exitLabel": "离职动词（退社/退職/一身上の都合）",
+      "exitPlaceholder": "退社 / 退職 / 一身上の都合により退職",
+      "employmentType": "雇佣形态",
+      "employmentTypePlaceholder": "正社員 / 契約社員 / 業務委託",
+      "employees": "员工规模",
+      "employeesPlaceholder": "例: 180名",
+      "business": "主营业务",
+      "businessPlaceholder": "例: SaaS产品研发",
+      "capital": "注册资本/上市区分（可选）",
+      "capitalPlaceholder": "例: 1億円 / 東証プライム",
+      "techStack": "使用技术与工具",
+      "techStackPlaceholder": "例: TypeScript / React / AWS / PostgreSQL"
+    },
+    "photoCrop": {
+      "title": "3:4 证件照（40×30mm）本地裁切",
+      "subtitle": "完全在浏览器本地处理，照片绝不上传服务器",
+      "selectPhoto": "选择照片",
+      "emptyHint": "选择照片后调整位置与缩放以对齐人脸参考框",
+      "zoom": "缩放",
+      "offsetX": "左右微调",
+      "offsetY": "上下微调",
+      "brightness": "亮度",
+      "bg": {
+        "white": "纯白底",
+        "lightblue": "淡蓝底",
+        "gray": "浅灰底",
+        "original": "原背景"
+      },
+      "showGuide": "显示人脸参考线",
+      "hideGuide": "隐藏参考线",
+      "reset": "重置",
+      "applyToResume": "应用到当前简历",
+      "downloadSingle": "保存单张 40×30mm",
+      "downloadLSize": "保存 L判6连图（便利店30日元打印）",
+      "noPhotoError": "请先选择一张照片",
+      "appliedToast": "已将 3:4 证件照应用到简历",
+      "downloadedSingleToast": "已保存单张 40×30mm 证件照",
+      "downloadedSheetToast": "已保存便利店 L判 6连打印图",
+      "loadError": "无法加载该照片进行裁剪，请选择本地图片文件。",
+      "exportError": "受浏览器跨域安全限制无法导出该图片，请上传本地图片文件。"
+    },
+    "aiMask": {
+      "label": "发送 AI 前自动脱敏（隐藏姓名、联系方式与企业名）"
+    },
+    "selfCheck": {
+      "title": "日式投递前礼仪与防错自检（提出前セルフチェック）",
+      "checks": {
+        "jpRequiredBasics": {
+          "title": "基本必填项完整度",
+          "pass": "氏名、生年月日、电话与邮箱均已填写。",
+          "warn": "部分基本必填项未填写。",
+          "fail": "缺少氏名、生年月日、电话或邮箱。"
+        },
+        "jpCalendarConsistency": {
+          "title": "西历 / 和历全表统一",
+          "pass": "文档内年号格式一致。",
+          "warn": "请核对日期格式是否统一。",
+          "fail": "检测到西历与和历混用，请统一为单一历法。"
+        },
+        "jpNoAbbreviatedCompany": {
+          "title": "公司全称检查（禁用 (株) 缩写）",
+          "pass": "未发现 (株)/(有) 等不规范缩写。",
+          "warn": "请核对公司名称是否使用正式全称。",
+          "fail": "检测到「(株)」等略称，请改为「株式会社」。"
+        },
+        "jpTargetCompanyMismatch": {
+          "title": "群投防漏改目标公司名检查",
+          "pass": "志望动机中未发现与目标公司冲突的社名。",
+          "warn": "请确认志望动机中的目标公司名准确。",
+          "fail": "志望动机中疑似残留其他公司名称，请检查是否忘记替换。"
+        },
+        "jpMhlwCompliance": {
+          "title": "厚生劳动省样式例与公正采用合规",
+          "pass": "符合最新厚劳省样式例，未混入敏感/禁止项目。",
+          "warn": "当前为旧JIS兼容模式（除企业指定外建议使用厚劳省样式例）。",
+          "fail": "检测到不符合日本公正采用规范的字段（如出生地）。"
+        },
+        "jpMotivationFilled": {
+          "title": "志望动机与自己PR字数",
+          "pass": "内容充实完整。",
+          "warn": "志望动机偏短，建议补充具体经历与量化成果。",
+          "fail": "志望动机/自己PR为空。"
+        },
+        "jpNaturalWording": {
+          "title": "套话与 AI 腔检测",
+          "pass": "表达具体自然。",
+          "warn": "包含多处常见套话，建议结合自身具体项目与数据改写。",
+          "fail": "模板套话比例偏高。"
+        }
+      }
+    },
+    "export": {
+      "a3SpreadTitle": "A3/B4 对折跨页 PDF（便利店单面打印用）",
+      "a3SpreadDesc": "将 2 页内容自动排成横向单张对折版式，适合日本便利店复合机打印。",
+      "konbiniTitle": "日本便利店 20 日元低成本打印指南（7-Eleven / 全家 / 罗森）",
+      "konbiniStep1": "先点击上方免费保存 PDF 到手机或电脑（无需花 380–500 日元使用付费打印码）。",
+      "konbiniStep2": "7-Eleven 使用免注册的「かんたんnetprint」，全家/罗森使用「ネットワークプリント / PrintSmash」上传 PDF。",
+      "konbiniStep3": "到店选择普通纸黑白单面打印，每张仅需 10–20 日元（彩色 50–80 日元）。",
+      "sofujoButton": "生成送付状（添え状）",
+      "copyEmailButton": "复制日语应聘邮件",
+      "emailCopied": "已复制日语应聘邮件主题与正文",
+      "companyMismatchBlockedToast": "志望动机或求职信仍包含「{found}」（与当前应聘公司「{target}」不一致）。请先核对或替换，再次点击可确认导出。"
+    },
+    "clearLocal": {
+      "title": "一键清除浏览器全部本地数据（共用电脑/网吧安全退出）",
+      "description": "立即清空当前浏览器 localStorage 中保存的所有简历草稿与本地配置，操作不可撤销。",
+      "button": "彻底清除本地数据",
+      "confirmButton": "确认全部清除",
+      "clearedToast": "已清空当前浏览器中的全部简历数据",
+      "errorToast": "清除本地数据失败"
+    }
+  },
+  "tailorTrack": {
+    "triggerButton": "定制与投递",
+    "title": "主简历按岗勾选与本地投递追踪",
+    "description": "按目标岗位无损开关单条经历要点、按标签一键筛选、本地归档 JD 快照，并导出求职日志 CSV。",
+    "tabs": {
+      "tailor": "主简历按岗组装",
+      "tracker": "投递与 JD 快照"
+    },
+    "filterByTag": "按技能标签一键筛选经历与项目",
+    "allTags": "显示全部",
+    "tagFiltered": "已按标签“{tag}”筛选可见条目",
+    "tagFilterCleared": "已恢复显示全部经历与项目",
+    "jdLabel": "粘贴目标岗位 JD（100% 本地比对）",
+    "jdPlaceholder": "粘贴 JD，边看缺失关键词边勾选下方要点...",
+    "jdMatchSummary": "已匹配 {matched}/{total} 个 JD 关键词 · 缺失：",
+    "experienceBank": "工作经历子弹库",
+    "projectBank": "项目经历子弹库",
+    "untitledCompany": "未命名经历",
+    "untitledRole": "目标岗位",
+    "shown": "显示中",
+    "hidden": "已隐藏",
+    "saveSnapshotTitle": "保存本次投递版本与 JD 快照到本地",
+    "companyPlaceholder": "公司名称",
+    "rolePlaceholder": "投递岗位",
+    "urlPlaceholder": "职位链接（可选）",
+    "saveSnapshotButton": "记录到本地追踪",
+    "missingCompanyOrRole": "请先填写公司或岗位名称",
+    "applicationSaved": "已保存到本地投递追踪",
+    "trackerLocalHint": "数据 100% 存储在本地浏览器，面试回电不怕原 JD 下架。",
+    "exportUnemploymentCsv": "导出求职记录日志 (.csv)",
+    "noRecordsToExport": "暂无可导出的投递记录",
+    "csvExported": "已导出求职记录 CSV",
+    "emptyTracker": "暂无投递记录，可在左侧定制页或导出 PDF/DOCX 时一键保存。",
+    "viewJd": "查看 JD",
+    "hideJd": "收起 JD",
+    "deleteRecord": "删除记录",
+    "status": {
+      "saved": "待投递",
+      "applied": "已投递",
+      "interview": "面试中",
+      "offer": "已拿 Offer",
+      "rejected": "已结束"
     }
   }
 }

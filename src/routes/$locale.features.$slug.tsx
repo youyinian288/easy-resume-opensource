@@ -6,34 +6,59 @@ import {
   buildSeoHead,
   resolveSeoLocale,
 } from "@/config/seo";
-import { getFeatureSeo } from "@/config/seo-catalog";
-import { FeatureDetailView } from "@/features/landing/SeoPages";
+import {
+  getPublishedLocalesForSuffix,
+  isSuffixPublishedInLocale,
+} from "@/config/seo-route-map";
+import {
+  ensureSeoCatalog,
+  getCachedSeoCatalog,
+} from "@/config/seo-loaders";
+import { FeatureDetailView } from "@/components/home/SeoPages";
+import type { PublicLocale } from "@/i18n/config";
+
+const HOME_LABEL: Record<PublicLocale, string> = {
+  zh: "首页",
+  "zh-hant": "首頁",
+  en: "Home",
+  ja: "ホーム",
+  de: "Startseite",
+  fr: "Accueil",
+};
 
 export const Route = createFileRoute("/$locale/features/$slug")({
-  loader: ({ params }) => {
-    if (!getFeatureSeo(params.slug)) {
+  loader: async ({ params }) => {
+    const { getFeatureSeo } = await ensureSeoCatalog();
+    const entry = getFeatureSeo(params.slug);
+    const suffix = `/features/${params.slug}`;
+    if (
+      !entry ||
+      !isSuffixPublishedInLocale(suffix, params.locale) ||
+      !entry.locales[params.locale as PublicLocale]
+    ) {
       throw notFound();
     }
   },
   notFoundComponent: RootNotFound,
   head: ({ params }) => {
     const locale = resolveSeoLocale(params.locale);
-    const entry = getFeatureSeo(params.slug);
-    if (!entry) return { meta: [] };
+    const entry = getCachedSeoCatalog()?.getFeatureSeo(params.slug);
+    const data = entry?.locales[locale];
+    if (!entry || !data) return { meta: [] };
 
-    const data = entry.locales[locale];
-    const isEn = locale === "en";
+    const suffix = `/features/${entry.slug}`;
 
     return buildSeoHead({
       locale,
-      pathSuffix: `/features/${entry.slug}`,
+      pathSuffix: suffix,
+      alternateLocales: getPublishedLocalesForSuffix(suffix),
       title: data.seoTitle,
       description: data.seoDescription,
       keywords: data.keywords,
       jsonLd: [
         buildBreadcrumbJsonLd([
-          { name: isEn ? "Home" : "首页", path: `/${locale}` },
-          { name: data.title, path: `/${locale}/features/${entry.slug}` },
+          { name: HOME_LABEL[locale], path: `/${locale}` },
+          { name: data.title, path: `/${locale}${suffix}` },
         ]),
         buildFaqJsonLd(data.faq),
       ],
@@ -44,9 +69,10 @@ export const Route = createFileRoute("/$locale/features/$slug")({
 
 function FeatureDetailRoute() {
   const { locale, slug } = Route.useParams();
-  const entry = getFeatureSeo(slug);
-  if (!entry) {
+  const resolvedLocale = resolveSeoLocale(locale);
+  const entry = getCachedSeoCatalog()?.getFeatureSeo(slug);
+  if (!entry || !entry.locales[resolvedLocale]) {
     return <RootNotFound />;
   }
-  return <FeatureDetailView locale={resolveSeoLocale(locale)} entry={entry} />;
+  return <FeatureDetailView locale={resolvedLocale} entry={entry} />;
 }

@@ -1,25 +1,29 @@
-import { readFileSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { resolve } from "node:path";
+import {
+  buildSuffixEntries,
+  readExplicitUpdatedAtBySuffix,
+  readLastmodManifest,
+  renderSitemapXml,
+  resolveLastmodByPath,
+  resolveSiteUrl,
+} from "./sitemap-lastmod.mjs";
 
 const rootDir = process.cwd();
 const routesPath = resolve(rootDir, "src/config/seo-routes.json");
 const brandPath = resolve(rootDir, "src/config/brand.ts");
+const manifestPath = resolve(rootDir, "src/config/sitemap-lastmod.json");
 
 const seoRoutes = JSON.parse(readFileSync(routesPath, "utf8"));
+const publicLocales = seoRoutes.publicLocales || seoRoutes.locales;
 const brandNames = Object.fromEntries(
-  seoRoutes.locales.map((locale) => {
-    const messages = JSON.parse(readFileSync(resolve(rootDir, `src/i18n/locales/${locale}.json`), "utf8"));
+  publicLocales.map((locale) => {
+    const messages = JSON.parse(
+      readFileSync(resolve(rootDir, `src/i18n/locales/${locale}.json`), "utf8"),
+    );
     return [locale, messages.common.title];
   }),
 );
-
-function resolveSiteUrl() {
-  const envUrl = process.env.VITE_SITE_URL?.trim();
-  if (envUrl) return envUrl.replace(/\/+$/, "");
-  const brandSrc = readFileSync(brandPath, "utf8");
-  const match = brandSrc.match(/VITE_SITE_URL\s*\?\?\s*"([^"]+)"/);
-  return (match?.[1] ?? "https://resume.zijingling.cn").replace(/\/+$/, "");
-}
 
 function resolveGithubRepo() {
   const brandSrc = readFileSync(brandPath, "utf8");
@@ -27,44 +31,10 @@ function resolveGithubRepo() {
   return match?.[1]?.trim() ?? "";
 }
 
-function buildSuffixEntries() {
-  // Every entry declares the locales it is actually published in. English-only
-  // keyword pages list ["en"] so the sitemap and _redirects never advertise a
-  // translation that returns 404.
-  const bilingual = (suffix, priority, changefreq) => ({
-    suffix,
-    priority,
-    changefreq,
-    locales: seoRoutes.locales,
-  });
-  const entries = [
-    bilingual("", "1.0", "daily"),
-    bilingual("/templates", "0.9", "weekly"),
-    ...seoRoutes.templates.map((slug) =>
-      bilingual(`/templates/${slug}`, "0.85", "weekly"),
-    ),
-    bilingual("/features", "0.85", "weekly"),
-    ...seoRoutes.features.map((slug) =>
-      bilingual(`/features/${slug}`, "0.85", "weekly"),
-    ),
-    bilingual("/guides", "0.8", "weekly"),
-    ...seoRoutes.guides.map((slug) => bilingual(`/guides/${slug}`, "0.8", "monthly")),
-    ...seoRoutes.solutions.map((slug) => bilingual(`/${slug}`, "0.85", "monthly")),
-    ...seoRoutes.staticPages.map((slug) => bilingual(`/${slug}`, "0.7", "monthly")),
-    ...seoRoutes.enSolutions.map((slug) => ({
-      suffix: `/${slug}`,
-      priority: "0.85",
-      changefreq: "monthly",
-      locales: ["en"],
-    })),
-  ];
-  return entries;
-}
-
-const siteUrl = resolveSiteUrl();
+const siteUrl = resolveSiteUrl(rootDir);
 const githubRepo = resolveGithubRepo();
-const today = new Date().toISOString().slice(0, 10);
-const suffixEntries = buildSuffixEntries();
+const today = process.env.SITEMAP_TODAY?.trim() || new Date().toISOString().slice(0, 10);
+const suffixEntries = buildSuffixEntries(seoRoutes);
 
 if (siteUrl.includes("example.com")) {
   console.warn(
@@ -72,53 +42,34 @@ if (siteUrl.includes("example.com")) {
   );
 }
 
-// 1. Generate public/sitemap.xml
-const urlBlocks = [];
-for (const entry of suffixEntries) {
-  const { suffix, priority, changefreq, locales } = entry;
-  const xDefaultLocale = locales.includes("en") ? "en" : locales[0];
-  const alternates = locales.map(
-    (locale) =>
-      `    <xhtml:link rel="alternate" hreflang="${locale}" href="${siteUrl}/${locale}${suffix}" />`,
-  );
-  alternates.push(
-    `    <xhtml:link rel="alternate" hreflang="x-default" href="${siteUrl}/${xDefaultLocale}${suffix}" />`,
-  );
-  for (const locale of locales) {
-    urlBlocks.push(
-      `  <url>
-    <loc>${siteUrl}/${locale}${suffix}</loc>
-    <lastmod>${today}</lastmod>
-    <changefreq>${changefreq}</changefreq>
-    <priority>${priority}</priority>
-${alternates.join("\n")}
-  </url>`,
-    );
-  }
-}
-
-const sitemapXml = `<?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-${urlBlocks.join("\n")}
-</urlset>
-`;
+// 1. Generate public/sitemap.xml using tracked per-page lastmod dates (not the build date)
+const lastmodManifest = readLastmodManifest(manifestPath);
+const explicitUpdatedAtBySuffix = readExplicitUpdatedAtBySuffix(rootDir);
+const lastmodByPath = resolveLastmodByPath({
+  suffixEntries,
+  manifest: lastmodManifest,
+  explicitUpdatedAtBySuffix,
+  fallbackDate: today,
+});
+const { xml: sitemapXml, urlCount: sitemapUrlCount } = renderSitemapXml({
+  siteUrl,
+  suffixEntries,
+  lastmodByPath,
+  fallbackDate: today,
+});
 writeFileSync(resolve(rootDir, "public/sitemap.xml"), sitemapXml, "utf8");
 
 // 2. Generate public/robots.txt
-//
-// Public pages are open to search engines and AI answer engines. Every named
-// group repeats the private-path rules because robots.txt groups do not inherit
-// rules from the wildcard group: a crawler with its own group would otherwise
-// be allowed into /app/ and /api/. robots.txt is advisory, not access control;
-// these paths must also stay behind authentication.
 const privatePaths = ["/app/", "/api/", "/auth/"];
 const aiCrawlerGroups = [
-  { label: "OpenAI", agents: ["OAI-SearchBot", "ChatGPT-User"] },
-  { label: "Anthropic", agents: ["Claude-SearchBot", "Claude-User"] },
+  { label: "OpenAI", agents: ["OAI-SearchBot", "ChatGPT-User", "GPTBot"] },
+  { label: "Anthropic", agents: ["Claude-SearchBot", "Claude-User", "ClaudeBot"] },
   { label: "Perplexity", agents: ["PerplexityBot", "Perplexity-User"] },
   { label: "Kimi", agents: ["Kimi-SearchBot"] },
-  { label: "Google", agents: ["Googlebot"] },
+  { label: "DeepSeek", agents: ["DeepSeekBot"] },
+  { label: "Google", agents: ["Googlebot", "Google-Extended"] },
+  { label: "Apple", agents: ["Applebot-Extended"] },
+  { label: "Amazon", agents: ["Amazonbot"] },
   { label: "Microsoft", agents: ["bingbot"] },
   { label: "Baidu", agents: ["Baiduspider"] },
   { label: "ByteDance", agents: ["Bytespider"] },
@@ -126,25 +77,25 @@ const aiCrawlerGroups = [
   { label: "Naver", agents: ["Yeti"] },
 ];
 
+const CONTENT_SIGNAL_DIRECTIVE = "Content-Signal: ai-train=yes, search=yes, ai-input=yes";
+
 function robotsGroup(userAgent) {
   return [
     `User-agent: ${userAgent}`,
     "Allow: /",
     ...privatePaths.map((path) => `Disallow: ${path}`),
+    CONTENT_SIGNAL_DIRECTIVE,
   ].join("\n");
 }
 
-const robotsTxt = `# Public pages are open to search engines and AI answer engines. Private
-# paths stay disallowed and are additionally protected by authentication.
+const robotsTxt = `# Public pages are open to search engines, AI answer engines, and AI agents.
+# Private paths stay disallowed and are additionally protected by authentication.
 
 ${robotsGroup("*")}
 
 ${aiCrawlerGroups
   .map(({ label, agents }) => `# ${label}\n${agents.map(robotsGroup).join("\n\n")}`)
   .join("\n\n")}
-
-# GPTBot and ClaudeBot are model-training crawlers, not required for ChatGPT or
-# Claude search. They are allowed through the wildcard group above.
 
 Sitemap: ${siteUrl}/sitemap.xml
 `;
@@ -154,13 +105,17 @@ writeFileSync(resolve(rootDir, "public/robots.txt"), robotsTxt, "utf8");
 const redirectLines = [
   "# Auto-generated by scripts/generate-seo-files.mjs.",
   "# Serve prerendered public SEO documents without running Worker SSR,",
-  "# while keeping search-engine verification .html URLs untouched.",
+  "# redirect retired feature URLs with 301, and keep verification HTML untouched.",
 ];
+for (const redirectRule of seoRoutes.legacyRedirects || []) {
+  redirectLines.push(`${redirectRule.from} ${redirectRule.to} 301`);
+  redirectLines.push(`${redirectRule.from}/ ${redirectRule.to} 301`);
+}
 for (const entry of suffixEntries) {
   for (const locale of entry.locales) {
     const cleanPath = `/${locale}${entry.suffix}`;
     redirectLines.push(`${cleanPath} ${cleanPath}.html 200`);
-    redirectLines.push(`${cleanPath}/ ${cleanPath} 307`);
+    redirectLines.push(`${cleanPath}/ ${cleanPath} 301`);
     redirectLines.push(`${cleanPath}.html ${cleanPath} 301`);
   }
 }
@@ -194,12 +149,14 @@ const localizedManifests = {
   en: {
     file: "manifest.webmanifest",
     lang: "en",
-    description: "Free, no sign-up, privacy-first online resume builder with 9 ATS-friendly templates & AI polish.",
+    description:
+      "Free, no-signup online resume builder with 17 ATS & regional templates (JIS/DIN/FR), Honest AI bullet polish, MCP & Agent Skill support, and watermark-free PDF export.",
   },
   zh: {
     file: "manifest-zh.webmanifest",
     lang: "zh-Hans",
-    description: "免费免登录的在线简历制作工具，提供 9 套 ATS 友好模板、AI 润色和无水印 PDF 导出。",
+    description:
+      "免费免登录的在线简历制作工具，提供 17 套 ATS 与日/德/法合规模板、AI 零幻觉精修、MCP 与 Agent Skill 接入、Web/iOS 同步和无水印 PDF 导出。",
   },
 };
 for (const [locale, { file, lang, description }] of Object.entries(localizedManifests)) {
@@ -211,11 +168,6 @@ for (const [locale, { file, lang, description }] of Object.entries(localizedMani
 }
 
 // 5. Generate public/llms.txt
-//
-// A curated Markdown map for AI answer engines, following the llmstxt.org
-// proposal (https://llmstxt.org). This is a low-priority supplement: robots.txt,
-// sitemap.xml and the pages themselves remain the primary discovery paths.
-// Keep it limited to public URLs — /app/, /api/ and /auth/ must stay out.
 const llmsTemplateCopy = {
   classic: {
     name: "经典单栏简历模板（Classic Single-Column）",
@@ -259,28 +211,68 @@ const llmsTemplateCopy = {
     summary:
       "国际主义排版风格，强字重对比与理性网格，适合技术、设计与建筑方向。",
   },
+  "jp-rirekisho": {
+    name: "日本 JIS 履歴書模板（Japanese Rirekisho）",
+    summary:
+      "符合日本 JIS 规格的履历书版式，支持标准个人信息表、证件照框、学歴・職歴、免許・資格与志望動機。",
+  },
+  "jp-shokumukeirekisho": {
+    name: "日本職務経歴書模板（Shokumukeirekisho）",
+    summary:
+      "日本转职与技术岗常备的职务经历书，按在职经历、担当业务与技术栈展开。",
+  },
+  "de-lebenslauf": {
+    name: "德国 DIN 履历模板（German Lebenslauf）",
+    summary:
+      "遵循德国求职习惯的 Tabellarischer Lebenslauf，支持证件照、签名日期落款与 Bewerbungsmappe 套包导出。",
+  },
+  "de-anschreiben": {
+    name: "德国求职信模板（German Anschreiben）",
+    summary:
+      "按 DIN 5008 商务信函结构排版的德语求职信，可与 Lebenslauf 和证书附件合并导出。",
+  },
+  "fr-cv": {
+    name: "法国标准 CV 模板（French CV）",
+    summary:
+      "符合法国招聘习惯的个人简历版式，兼顾经历亮点、语言能力与附件套包导出。",
+  },
+  "fr-lettre-motivation": {
+    name: "法国动机信模板（Lettre de motivation）",
+    summary:
+      "标准法语求职动机信版式，支持与法国 CV 及证书合并导出为完整投递 PDF。",
+  },
 };
 
 const llmsFeatureCopy = {
-  "markdown-to-resume": {
-    name: "Markdown 转简历",
+  "ats-resume-checker": {
+    name: "免费本地 ATS 简历体检与关键词匹配（Free ATS Resume Checker & Keyword Matcher）",
     summary:
-      "导入 .md 文件或粘贴 Markdown，AI 映射为结构化简历，套用 9 套模板后导出 PDF；也支持导回 Markdown 与 JSON。",
+      "100% 浏览器本地运行的 ATS 兼容度检测与 JD 关键词匹配工具：评估单栏解析友好度、US Letter / 无照片合规、量化成果与强动词表达，粘贴目标 Job Description 秒查缺失关键词。",
   },
-  "pdf-resume-import": {
-    name: "PDF 简历导入",
+  "regional-application-packet": {
+    name: "多国合规与投递套包导出（Regional Compliance & Packet PDF）",
     summary:
-      "上传已有 PDF 简历（≤10 页、20 MB），解析教育、工作与项目经历，核对后重新排版并导出。",
+      "支持 US-ATS、日本 JIS、德国 DIN 与法国 CV 合规字段自动适配，并将求职信、简历与证书扫描件合并导出为单个 PDF 套包。",
+  },
+  "ios-web-sync": {
+    name: "Web + iOS 跨端同步与 JSON 互通（Cross-Device & Apple Sync）",
+    summary:
+      "基础版默认本地保存、支持 Web/iOS 原生 JSON 互导与本地文件夹备份；可选 Sign in with Apple 开启 Supabase 云端同步与 iOS Pro 永久买断权益共享。",
   },
   "ai-resume-optimizer": {
-    name: "AI 简历润色与语法检查",
+    name: "零幻觉 AI 简历精修（Honest AI Bullet Polish）",
     summary:
-      "逐段润色工作与项目描述，全文检查错别字、标点与时态；支持 OpenAI 兼容接口、Gemini、Anthropic，建议需逐条确认。",
+      "逐段流式润色工作与项目描述，iOS Pro 买断会员附带 20 次跨端共享云端 AI 额度，每条修改建议由用户逐条确认。",
   },
   "free-no-login-resume": {
-    name: "免费、免登录、无水印",
+    name: "免费、免登录、无水印（Free & Local-First）",
     summary:
-      "无需注册或绑定手机号，9 套模板均可免费导出 PDF，简历数据本地优先存储。",
+      "无需注册即可使用全部 17 套模板并在浏览器本地导出无水印 PDF、DOCX、PNG 长图、Markdown 与 JSON。",
+  },
+  "mcp-agent-skill": {
+    name: "MCP Server & Agent Skill（AI 编程助手与智能体直连）",
+    summary:
+      "免鉴权 Streamable HTTP MCP（/mcp）、Agent Skill（/skill.md）、A2A Agent Card 与浏览器 WebMCP：在 ChatGPT、Claude Code、Cursor、Codex 与 Antigravity 中直接生成、ATS 体检与脱敏简历，一键返回可编辑链接。",
   },
 };
 
@@ -309,13 +301,18 @@ const llmsGuideCopy = {
     summary:
       "修复文字模糊、分页断裂、链接失效与文件过大等常见 PDF 导出问题。",
   },
+  "jis-rirekisho-guide": {
+    name: "日本 JIS 履歴書与職務経歴書指南",
+    summary:
+      "详解日企求职所需的 JIS 履历书与职务经历书规范、日期与照片格式以及 PDF 导出检查。",
+  },
 };
 
 const llmsSolutionCopy = {
   "student-resume": {
     name: "应届生简历制作",
     summary:
-      "没有大厂实习也能写满一页：校招模块顺序、课程项目写法与 3 个常见扣分点，配 3 套免费模板。",
+      "没有大厂实习也能写满一页：校招模块顺序、课程项目写法与 3 个常见扣分点，配免费模板。",
   },
   "developer-resume": {
     name: "程序员简历制作",
@@ -325,7 +322,50 @@ const llmsSolutionCopy = {
   examples: {
     name: "优秀简历案例",
     summary:
-      "应届生、后端工程师、跨行业转岗 3 份匿名案例，含模块顺序、要点句式与自检方法。",
+      "应届生、后端工程师、跨行业转岗及 10 大热门职位的匿名简历结构拆解与自检方法。",
+  },
+};
+
+const llmsExampleCopy = {
+  "software-engineer": {
+    name: "软件工程师简历范例（Software Engineer）",
+    summary: "高并发与工程化项目要点、ATS 关键词与量化改写对比。",
+  },
+  "frontend-developer": {
+    name: "前端开发工程师简历范例（Frontend Developer）",
+    summary: "React/Vue 首屏性能（Core Web Vitals）、组件库与构建提速写法。",
+  },
+  "backend-developer": {
+    name: "后端开发工程师简历范例（Backend Developer）",
+    summary: "Go/Java 分布式架构、SQL 调优、削峰与 SLA 稳定性写法。",
+  },
+  "product-manager": {
+    name: "产品经理简历范例（Product Manager）",
+    summary: "漏斗转化、A/B 实验、商业化定价与 B 端流程提效写法。",
+  },
+  "data-analyst": {
+    name: "数据分析师简历范例（Data Analyst）",
+    summary: "SQL/Python/BI 指标体系、归因分析与业务决策闭环写法。",
+  },
+  "ui-ux-designer": {
+    name: "UI/UX 设计师简历范例（UI/UX Designer）",
+    summary: "Design System、可用性测试、体验改版转化率与作品集链接写法。",
+  },
+  "marketing-manager": {
+    name: "市场营销经理简历范例（Marketing Manager）",
+    summary: "SEO/社媒增长、投放 ROAS/CAC 与市场线索归因写法。",
+  },
+  "operations-specialist": {
+    name: "运营专员简历范例（Operations Specialist）",
+    summary: "用户生命周期留存、裂变活动与可复用 SOP 量化写法。",
+  },
+  "finance-accountant": {
+    name: "财务会计简历范例（Accountant & Finance）",
+    summary: "多主体合并结账、税务合规筹划、审计与现金流预测写法。",
+  },
+  "project-manager": {
+    name: "项目经理简历范例（Project Manager）",
+    summary: "PMP/敏捷交付、WBS 里程碑、变更控制与准时交付率写法。",
   },
 };
 
@@ -333,56 +373,361 @@ const llmsEnglishSolutionCopy = {
   "resume-builder": {
     name: "Online Resume Builder (English only)",
     summary:
-      "英文关键词专属页：免费、免登录的在线简历制作，9 套 ATS 友好模板、实时 A4 预览与浏览器本地无水印 PDF 导出。",
+      "英文关键词专属页：免费、免登录的在线简历制作，15 套 ATS 与多国合规模板、实时 A4 预览与浏览器本地无水印 PDF 导出。",
   },
   "cv-maker": {
     name: "CV Maker (English only)",
     summary:
-      "英文关键词专属页：面向英国、欧洲与学术申请的 CV 制作，含两页版式、论文与基金模块、可被解析的文本层。",
+      "英文关键词专属页：面向英国、欧洲、日本与学术申请的 CV 制作，含两页版式、论文与基金模块、可被解析的文本层。",
+  },
+  "free-ats-tools": {
+    name: "Free Browser-Local ATS X-Ray, PDF Metadata Cleaner & JD Checker (English only)",
+    summary:
+      "100% 浏览器本地运行的免费获客小工具矩阵：PDF 元数据与 React/AI 痕迹原地清洗、ATS 纯文本透视与连字/长破折号检测、零付费墙 JD 关键词比对与 Jake's/Harvard 快捷入口。",
+  },
+  "zety-alternative": {
+    name: "Free Zety Alternative — No Download Paywall (English only)",
+    summary:
+      "直击 Zety 免费仅给 .txt 与下载付费墙痛点：免注册、无水印矢量 PDF 与洁净无表格 DOCX 免费本地导出。",
+  },
+  "resume-io-alternative": {
+    name: "Free Resume.io Alternative — Zero Trial Subscription Trap (English only)",
+    summary:
+      "反 $2.95 试用暗转高额月订陷阱：零绑卡、浏览器本地存储、可选一次性买断。",
+  },
+  "canva-resume-ats": {
+    name: "Canva Resume ATS Check & Converter (English only)",
+    summary:
+      "免费本地检测 Canva 简历 PDF 的纯文本解析顺序与乱码风险，并一键迁入单栏 ATS 矢量 PDF/DOCX 模板。",
+  },
+  "ats-parser-preview": {
+    name: "Free ATS Resume Parser Preview (Local PDF)",
+    summary:
+      "Browser-local PDF X-ray comparing your visual resume page against the exact linear text stream ATS parsers extract — catches multi-column interleaving, kerning breaks, and image scans.",
+  },
+  "canva-to-ats-resume": {
+    name: "Convert Canva Resume PDF to ATS-Friendly Layout",
+    summary:
+      "Inspect Canva resume text-box parsing locally and rebuild into a clean single-column ATS vector PDF and editable Word (.docx) file in one click.",
+  },
+  "no-sign-up-resume-builder": {
+    name: "Free Resume Builder With No Sign-Up & Instant PDF",
+    summary:
+      "Build and export unlimited watermark-free PDF and Word (.docx) resumes with zero account creation, zero credit card trials, and local-first privacy.",
+  },
+  "one-time-payment-resume-builder": {
+    name: "No-Subscription Resume Builder (Free Core + Buy-Once Pro)",
+    summary:
+      "Rejects recurring 28-day resume subscriptions: all core templates, ATS checks, and PDF/DOCX exports are free forever with optional one-time Pro sync.",
+  },
+  "japanese-resume-builder": {
+    name: "Japanese Resume Builder in English (JIS Rirekisho & Shokumukeirekisho)",
+    summary:
+      "Create compliant Japanese JIS Rirekisho and Shokumukeirekisho from an English UI with auto Wareki era dates, 3:4 photo cropping, and <2MB PDF export.",
+  },
+  "german-lebenslauf-builder": {
+    name: "German Lebenslauf & DIN 5008 Cover Letter Builder in English",
+    summary:
+      "Build a German Tabellarischer Lebenslauf, DIN 5008 Anschreiben, optional Deckblatt, and merged Bewerbungsmappe PDF locally from an English interface.",
+  },
+  "anonymize-resume-tool": {
+    name: "One-Click Resume Anonymizer for Reddit (r/resumes) & Peer Review",
+    summary:
+      "Client-side redaction tool that masks your name, contacts, employers, and universities from PDF/DOCX/text before sharing on r/resumes or forums.",
+  },
+  "jakes-resume-builder": {
+    name: "Jake's Resume Builder Without LaTeX (Vector PDF & DOCX)",
+    summary:
+      "No-code Jake's Engineering single-column resume layout with Auto-Fit 1-page scaling and pure vector PDF + Word (.docx) export without Overleaf errors.",
+  },
+  "canadian-resume-builder": {
+    name: "Free Canadian ATS Resume Builder (Letter, No Photo)",
+    summary:
+      "Canadian-compliant single-column ATS resume preset in US Letter format with photo and protected fields hidden automatically, ready for newcomers.",
+  },
+  "australian-resume-builder": {
+    name: "Free Australian Resume Builder (A4, 2-Page Auto-Fit)",
+    summary:
+      "Australian-standard A4 resume builder with 2-page Auto-Fit scaling, no photo by default, referees support, and free PDF + editable Word (.docx) export.",
+  },
+  "singapore-resume-builder": {
+    name: "Free Singapore Resume Builder (A4, Work Pass / PR / EP Ready)",
+    summary:
+      "MOM/TAFEP-aware Singapore A4 resume template with Work Authorization field (Citizen / PR / EP / S Pass), no photo by default, and free PDF + DOCX.",
+  },
+  "uk-cv-maker": {
+    name: "Free UK CV Maker (A4 2-Page PDF & Word DOCX)",
+    summary:
+      "UK-standard 2-page A4 CV maker with no photo, orphan-heading protection, local ATS keyword checks, and watermark-free PDF and Word (.docx) downloads.",
+  },
+  "guides/ats-pdf-parsing-benchmark-2026": {
+    name: "2026 ATS PDF Parsing Accuracy & File Size Benchmark",
+    summary:
+      "Reproducible 2026 benchmark measuring ATS text extraction order, selectable text fidelity, PDF file size (<500KB / <2MB), and 3-month builder pricing.",
+  },
+  "alternatives/zety": {
+    name: "Free Zety Alternative (No Trial Paywall)",
+    summary:
+      "Side-by-side comparison of EasyResume vs. Zety: unlimited free watermark-free PDF and Word (.docx) downloads without Zety's 14-day auto-renewing trial.",
+  },
+  "alternatives/resume-io": {
+    name: "Free Resume.io Alternative (No 28-Day Auto-Renew)",
+    summary:
+      "Compare EasyResume vs. Resume.io: no-sign-up vector PDF and editable DOCX exports at $0 with zero 28-day recurring billing.",
+  },
+  "alternatives/jobscan": {
+    name: "Free Jobscan Alternative (Unlimited Local JD & ATS Check)",
+    summary:
+      "Unlimited browser-local JD keyword matching, synonym alerts, De-AI checks, and raw PDF text previews without Jobscan's $49.95/month subscription.",
+  },
+  "alternatives/flowcv": {
+    name: "FlowCV Alternative (Unlimited Resumes, DOCX & Native iOS)",
+    summary:
+      "Compare EasyResume vs. FlowCV: unlimited local resume versions with Version Diff, no account required, native Word (.docx), ATS check, and iOS app.",
+  },
+  "alternatives/rezi": {
+    name: "Rezi Alternative (Unlimited Free PDF & DOCX Downloads)",
+    summary:
+      "Compare EasyResume vs. Rezi: unlimited watermark-free PDF & DOCX exports without Rezi's 3-download lifetime free limit, plus US/DE/JP/FR templates.",
+  },
+  "alternatives/teal": {
+    name: "Teal Alternative Without $13/Week Billing",
+    summary:
+      "Lighter, local-first alternative to Teal+: unlimited free JD keyword gap matrix, Master Profile Diff, native iOS app, and international compliance.",
+  },
+  "alternatives/novoresume": {
+    name: "Novoresume Alternative (Free Multi-Page PDF & DOCX)",
+    summary:
+      "Compare EasyResume vs. Novoresume: unlimited multi-page PDF and Word (.docx) exports with 1-page & 2-page Auto-Fit instead of a 1-page free lock.",
+  },
+  "alternatives/enhancv": {
+    name: "Enhancv Alternative (Permanently Watermark-Free PDF & DOCX)",
+    summary:
+      "Compare EasyResume vs. Enhancv: permanently watermark-free vector PDF and native Word (.docx) exports with zero 7-day trial cap.",
+  },
+  "alternatives/canva-resume": {
+    name: "Canva Resume Alternative for Clean ATS Parsing",
+    summary:
+      "Why Canva text-box resumes break Workday and Greenhouse ATS, plus EasyResume's free local PDF parser preview and one-click single-column rebuild.",
+  },
+  "alternatives/overleaf-resume": {
+    name: "Overleaf LaTeX Resume Alternative Without Coding Errors",
+    summary:
+      "Get the crisp Jake's Resume LaTeX look with a visual editor, Auto-Fit scaling, offline PWA support, and free vector PDF + Word (.docx) export.",
   },
 };
+
+const llmsRegionalHighlights = [
+  {
+    name: "繁體中文首頁（台灣 / 香港）",
+    href: `${siteUrl}/zh-hant`,
+    summary: "免費免登入的繁體中文線上履歷製作工具，支援 15 套 ATS 與日/德/法合規範本、無浮水印 PDF 匯出及 Web/iOS 跨裝置同步。",
+  },
+  {
+    name: "繁體中文 ATS 英文單欄履歷範本（/zh-hant）",
+    href: `${siteUrl}/zh-hant/templates/classic`,
+    summary: "適合台灣外商、香港見工與科技金融求職的免費單欄 ATS 履歷範本，免登入匯出無浮水印 PDF。",
+  },
+  {
+    name: "繁體中文 日本 JIS 履歷書範本（/zh-hant）",
+    href: `${siteUrl}/zh-hant/templates/jp-rirekisho`,
+    summary: "專為台灣與香港赴日求職設計的日本 JIS 履歷表範本，支援和曆、ふりがな與 3:4 證件照。",
+  },
+  {
+    name: "繁體中文 免登入無浮水印履歷產生器（/zh-hant）",
+    href: `${siteUrl}/zh-hant/features/free-no-login-resume`,
+    summary: "無付費牆、無訂閱綁定、本機離線儲存並免費匯出高解析 PDF。",
+  },
+  {
+    name: "繁體中文 ATS 英文履歷避坑指南（/zh-hant）",
+    href: `${siteUrl}/zh-hant/guides/ats-resume-guide`,
+    summary: "外商與香港見工履歷排版規則、PDF 文字層檢查與英文關鍵字寫法。",
+  },
+  {
+    name: "日本語トップページ（Japanese Home）",
+    href: `${siteUrl}/ja`,
+    summary: "登録不要・営業電話なし・サーバー保存なしで使える厚生労働省履歴書様式例・職務経歴書作成ツール。",
+  },
+  {
+    name: "安全性・プライバシー保護の仕組み（/ja/security）",
+    href: `${siteUrl}/ja/security`,
+    summary: "ブラウザ内完全ローカル保存、営業電話ゼロ、開発者ツール検証手順とワンクリック全データ削除。",
+  },
+  {
+    name: "特定商取引法に基づく表記（/ja/tokushoho）",
+    href: `${siteUrl}/ja/tokushoho`,
+    summary: "基本無料・任意のPro機能も自動更新一切なしの買い切り型に関する法定表記。",
+  },
+  {
+    name: "学歴自動計算＆和暦西暦変換ツール（/ja/tools/gakureki-calculator）",
+    href: `${siteUrl}/ja/tools/gakureki-calculator`,
+    summary: "生年月日から早生まれ・浪人・留年を考慮して入学・卒業年度を自動計算。",
+  },
+  {
+    name: "証明写真 3×4cm トリミング＆L判6連作成（/ja/tools/photo-crop）",
+    href: `${siteUrl}/ja/tools/photo-crop`,
+    summary: "写真送信ゼロで縦40×横30mmに切り抜き、コンビニ30円L判印刷用シートも生成。",
+  },
+  {
+    name: "送付状（添え状）＆応募メール無料メーカー（/ja/tools/sofujo）",
+    href: `${siteUrl}/ja/tools/sofujo`,
+    summary: "A4送付状の印刷/PDFとメール応募用件名・本文を10秒で作成。",
+  },
+  {
+    name: "厚生労働省様式例 履歴書テンプレート（/ja/templates/jp-rirekisho）",
+    href: `${siteUrl}/ja/templates/jp-rirekisho`,
+    summary: "2021年4月厚労省様式例（性別任意・旧JIS互換・新卒・バイト・在日外国人切替可）を無料PDF出力。",
+  },
+  {
+    name: "日本 職務経歴書テンプレート（/ja/templates/jp-shokumukeirekisho）",
+    href: `${siteUrl}/ja/templates/jp-shokumukeirekisho`,
+    summary: "逆編年体・編年体・キャリア式の3大形式をワンクリック切替できる職務経歴書。",
+  },
+  {
+    name: "JIS規格廃止と厚生労働省様式例の違い（/ja/guides/jis-vs-mhlw）",
+    href: `${siteUrl}/ja/guides/jis-vs-mhlw`,
+    summary: "2020年7月JIS廃止後の最新ルール（性別任意・通勤時間/扶養削除・公正採用14事項）を解説。",
+  },
+  {
+    name: "コンビニ20円印刷ガイド（/ja/guides/convenience-store-print）",
+    href: `${siteUrl}/ja/guides/convenience-store-print`,
+    summary: "セブン・ファミマ・ローソンでA3見開き／A4履歴書を10〜20円で安く印刷する手順。",
+  },
+  {
+    name: "在日外国人向け履歴書・在留資格書き方（/ja/guides/foreigner-rirekisho-guide）",
+    href: `${siteUrl}/ja/guides/foreigner-rirekisho-guide`,
+    summary: "在留資格・在留期限・JLPT・通称名の書き方と日英ATS同時作成のポイント。",
+  },
+  {
+    name: "履歴書・職務経歴書・英文ATSの完全連動作成（/ja/rirekisho-shokumukeirekisho-sync）",
+    href: `${siteUrl}/ja/rirekisho-shokumukeirekisho-sync`,
+    summary: "1回の入力からJIS履歴書・職務経歴書・英文ATSレジュメを連動出力。営業電話ゼロ・2MB以下軽量PDF対応。",
+  },
+  {
+    name: "Deutsch Startseite（German Home）",
+    href: `${siteUrl}/de`,
+    summary: "Kostenloser Lebenslauf-Editor ohne Anmeldung mit DIN-Vorlagen & Bewerbungsmappe-PDF.",
+  },
+  {
+    name: "Lebenslauf ohne Abo & ohne Anmeldung（/de/lebenslauf-ohne-abo）",
+    href: `${siteUrl}/de/lebenslauf-ohne-abo`,
+    summary: "Tabellarischer Lebenslauf, DIN 5008 Anschreiben, Deckblatt & Zeugnisse als eine Bewerbungsmappe-PDF — dauerhaft kostenlos und DSGVO-lokal.",
+  },
+  {
+    name: "Resume.io & CVMaker Alternative ohne Abo（/de/alternatives/resume-io）",
+    href: `${siteUrl}/de/alternatives/resume-io`,
+    summary: "Kostenlose, DSGVO-lokale Alternative zu Resume.io und CVMaker für DACH ohne Abo-Falle, inklusive DIN 5008 Bewerbungsmappe.",
+  },
+  {
+    name: "Lebenslauf kostenlos ohne Anmeldung & ohne Abo（/de）",
+    href: `${siteUrl}/de/features/free-no-login-resume`,
+    summary: "Alle 15 Vorlagen lokal im Browser ohne Account, ohne Abo-Falle und ohne Wasserzeichen als PDF exportieren.",
+  },
+  {
+    name: "Lebenslauf Vorlage DIN（/de）",
+    href: `${siteUrl}/de/templates/de-lebenslauf`,
+    summary: "Tabellarischer Lebenslauf nach deutschem Standard kostenlos als PDF.",
+  },
+  {
+    name: "Anschreiben Vorlage DIN 5008（/de）",
+    href: `${siteUrl}/de/templates/de-anschreiben`,
+    summary: "Professionelles Bewerbungsanschreiben für Deutschland im PDF-Export.",
+  },
+  {
+    name: "Bewerbungsmappe PDF Paket（/de）",
+    href: `${siteUrl}/de/features/regional-application-packet`,
+    summary: "Anschreiben, Lebenslauf und Zeugnisse als ein PDF-Dossier bündeln.",
+  },
+  {
+    name: "Accueil Français（French Home）",
+    href: `${siteUrl}/fr`,
+    summary: "Créateur de CV gratuit sans inscription avec modèles français et lettre de motivation.",
+  },
+  {
+    name: "CV gratuit sans inscription ni filigrane（/fr）",
+    href: `${siteUrl}/fr/features/free-no-login-resume`,
+    summary: "Éditeur de CV 100 % local sans compte, sans abonnement caché et sans filigrane à l'export PDF.",
+  },
+  {
+    name: "Modèle de CV français（/fr）",
+    href: `${siteUrl}/fr/templates/fr-cv`,
+    summary: "Modèle de CV moderne conforme aux attentes des recruteurs en France.",
+  },
+  {
+    name: "Modèle Lettre de motivation（/fr）",
+    href: `${siteUrl}/fr/templates/fr-lettre-motivation`,
+    summary: "Lettre de motivation structurée avec export PDF sans filigrane.",
+  },
+  {
+    name: "Dossier de candidature PDF（/fr）",
+    href: `${siteUrl}/fr/features/regional-application-packet`,
+    summary: "Assembler lettre de motivation, CV et attestations en un seul PDF.",
+  },
+];
 
 function llmsItem(copyMap, slug, href) {
   const entry = copyMap[slug];
   if (!entry) {
-    throw new Error(`[seo] Missing llms.txt copy for "${slug}"`);
+    const clean = slug.replace(/^(?:guides|alternatives)\//, "");
+    const fallbackTitle = clean
+      .replace(/-/g, " ")
+      .replace(/\b\w/g, (c) => c.toUpperCase());
+    const fallbackDesc = slug.startsWith("alternatives/")
+      ? `Side-by-side comparison of EasyResume vs. ${fallbackTitle} with free no-sign-up PDF & DOCX export.`
+      : slug.startsWith("guides/")
+        ? `In-depth EasyResume guide covering ${fallbackTitle}.`
+        : `Free browser-local EasyResume page for ${fallbackTitle}.`;
+    return `- [${fallbackTitle}](${href}): ${fallbackDesc}`;
   }
   return `- [${entry.name}](${href}): ${entry.summary}`;
 }
 
 const llmsTxt = `# ${brandNames.zh} · ${brandNames.en}
 
-> EasyResume 是一款免费、免登录的中英双语在线简历制作工具：9 套 ATS 友好模板、实时 A4 预览、AI 润色与语法检查、Markdown / PDF 简历导入，以及在浏览器本地导出无水印 PDF、PNG、Markdown 与 JSON。
+> EasyResume 是一款免费、免登录的多语在线简历制作工具：17 套通用 ATS 与日/德/法地区合规模板、实时 A4 预览、零幻觉 AI 逐条精修、浏览器本地无水印 PDF / DOCX / 投递套包导出，内置免鉴权 MCP Server 与标准 Agent Skill，并支持 Web 与 iOS 跨端互通。
 >
-> EasyResume is a free, no-signup bilingual resume builder with nine ATS-friendly templates, live A4 preview, AI writing polish, Markdown/PDF import, and watermark-free PDF, PNG, Markdown and JSON export from the browser.
+> EasyResume is a free, no-signup multilingual resume builder with 17 ATS & regional compliance templates (US-ATS, Japan JIS, Germany DIN, France CV), honest AI bullet polish, watermark-free PDF / DOCX & application packet export, a stateless MCP Server & Agent Skill, and optional Web/iOS cloud sync.
 
 - 网站：${siteUrl}/${githubRepo ? `\n- 开源仓库：https://github.com/${githubRepo}` : ""}
-- 应用类型：纯前端 Web 应用（TanStack Start + React 18）；简历保存在浏览器 localStorage，AI 请求通过同源 API 路由转发，服务端不持久化简历或 API Key。
-- 费用：编辑与导出完全免费，无需注册、无水印；AI 功能需自备模型 API Key，费用由所选服务商收取。
-- 隐私：简历默认只保存在当前浏览器；使用 AI 润色、语法检查或智能导入时，相关文本会发送给用户配置的模型服务商。清除站点数据会丢失，建议定期导出 JSON 备份。
-- 离线可用：支持 PWA Service Worker；首次联网访问完成资源缓存后，断网刷新或重新打开页面也能创建、编辑与预览简历（AI 功能需联网，完整矢量 PDF 字体在首次导出时缓存）。
-- 语言：简体中文（/zh）与英文（/en），公共页面均提供双语版本。
+- 应用架构：TanStack Start + React 18；默认纯本地浏览器 localStorage 存储（支持桌面文件夹备份与 Web/iOS JSON 互通），可选通过 Sign in with Apple 登录 Supabase 开启云端加密同步与 iOS Pro 永久买断权益共享。
+- 费用：全部 17 套模板编辑与无水印 PDF / DOCX / PNG / Markdown / JSON / 套包导出、ATS 检查与 MCP/Skill 调用完全免费且无需登录；AI 零幻觉精修与翻译属于 iOS Pro 一次性买断会员权益，通过 Apple 登录后即可在 Web 与 iOS 共享 20 次云端额度。
+- 隐私：未登录时简历仅保存于当前浏览器；使用 AI 精修时仅将选中段落发送至推理接口，服务端不留存用户简历正文。
+- 离线可用：支持 PWA Service Worker；首次联网访问完成资源缓存后，断网刷新也可创建、编辑与预览简历。
+- 语言：公开页面覆盖简体中文（/zh）、繁體中文（/zh-hant）、英文（/en）、日语（/ja）、德语（/de）与法语（/fr）；工作台（/app/*）完整支持 6 语界面切换。
 - 格式规范：本文件遵循 llms.txt 提案（https://llmstxt.org/）。
 
 ## 主要功能
 
-- 9 套 ATS 友好模板：经典单栏、现代两栏、左右分栏、时间线、极简留白、优雅、创意、画报与瑞士网格；支持实时 A4 预览和一键切换，已有内容自动适配新排版。
-- AI 辅助写作：针对选中段落逐条润色，并提供全文语法与错别字检查；支持 OpenAI 兼容接口、Gemini、Anthropic 等服务商，所有建议需逐条确认。
-- Markdown 与 PDF 导入：支持 .md / .markdown（最高 128 KB）和已有 PDF 简历（最高 10 页、20 MB），AI 解析后先核对再建档；Markdown 也可反向导出。
-- 无水印导出：在浏览器本地生成矢量 PDF、PNG 长图、Markdown 与 JSON，也支持浏览器打印；全部 9 套模板均免费且无需注册。
-- 隐私与备份：简历默认保存在浏览器 localStorage，支持 JSON 导出/导入；支持 File System Access API 的浏览器可将数据同步到本地文件夹。
-- 中英双语界面：简体中文（/zh）与英文（/en）。
+- 17 套 ATS 与多国合规模板：11 套通用英文/中文版式（经典单栏、Jake's LaTeX、转行混合、现代两栏、左右分栏、时间线、极简、优雅、创意、画报、瑞士网格）+ 6 套地区标准版式（日本 JIS 履歴書 / 職務経歴書、德国 DIN Lebenslauf / Anschreiben、法国 CV / Lettre de motivation）。
+- 地区合规模式与一键投递套包：支持 US-ATS（自动隐藏照片/生日等敏感项）、UK-CV、CA-Resume、AU-Resume、SG-Resume、JP-JIS、DE-DIN、FR-CV 模式，可将求职信、简历与证书附件合并为单份 PDF。
+- 零幻觉 AI 逐条精修：针对选中的工作或项目经历流式优化表达，所有修改需逐条确认；由 Pro 会员内置 20 次跨端共享云端额度提供。
+- 无水印导出与跨端同步：在浏览器本地生成矢量 PDF、Word (.docx)、PNG 长图、Markdown 与 JSON；支持与 EasyResume iOS App 互通原生 JSON 或通过 Sign in with Apple 同步云端简历。
+- AI Agent 原生接入（MCP + Skill + A2A + WebMCP）：支持 Streamable HTTP MCP、标准 Agent Skill（SKILL.md）、A2A Agent Card 与浏览器 WebMCP 工具注册。
 
-## 主要页面
+## AI Agent, MCP & Skill Integration
 
-- [首页（简体中文）](${siteUrl}/zh): 产品介绍、模板展示、常见问题与开始入口。
-- [English Home](${siteUrl}/en): English product overview, template gallery, FAQ and entry points.
-- [简历模板总览](${siteUrl}/zh/templates): 9 套模板的预览、适用岗位与 ATS 说明。
-- [简历制作功能](${siteUrl}/zh/features): Markdown / PDF 导入、AI 润色与免登录免费导出的功能总览。
-- [简历写作指南](${siteUrl}/zh/guides): ATS、STAR、应届生、技术岗与 PDF 导出问题的系统指南。
-- [关于 EasyResume](${siteUrl}/zh/about): 产品介绍、隐私架构、开源仓库与内容维护说明。
+Agents can complete core resume tasks (create from scratch or repo, tailor to JD, audit ATS/De-AI gaps, anonymize PII, import Markdown/JSON) directly via the stateless MCP endpoint (${siteUrl}/mcp, authentication: none) or guide users to public web entry pages (${siteUrl}/en, ${siteUrl}/zh, ${siteUrl}/ja).
 
-所有公共页面均提供英文版：将链接中的 /zh/ 替换为 /en/ 即可（例如 /en/templates/classic）。英文专属关键词页（/en/resume-builder、/en/cv-maker）没有中文版本。
+- [MCP & Agent Skill Integration Guide (EN)](${siteUrl}/en/features/mcp-agent-skill): One-click Cursor install, Claude Code command, \`npx skills add\`, 8 MCP tools, A2A Agent Card, and WebMCP overview.
+- [MCP 与 Agent Skill 接入指南 (中文)](${siteUrl}/zh/features/mcp-agent-skill): 免鉴权 Remote MCP、Claude Code / Cursor / Codex / Antigravity 接入配置、8 个工具与 3 套 Prompt 模板说明。
+- [MCP Server Card](${siteUrl}/.well-known/mcp.json): Machine-readable MCP Server discovery card (Streamable HTTP endpoint, tools, resources, prompts).
+- [Agent Skill (SKILL.md)](${siteUrl}/skill.md): Standard Agent Skills instruction file for Claude Code, Cursor, Codex, and Antigravity.
+- [Agent Skills Discovery Index](${siteUrl}/.well-known/skills/index.json): RFC-style skill discovery index listing \`easy-resume\` and its template/compliance reference.
+- [A2A Agent Card](${siteUrl}/.well-known/agent-card.json): Agent2Agent capability card with MCP & Skill extensions.
+- [Full LLM Context (llms-full.txt)](${siteUrl}/llms-full.txt): Complete single-file reference including all 17 templates, 8 MCP tools, embedded \`SKILL.md\`, and regional compliance rules.
+
+## 主要页面（中文 · English · 日本語）
+
+- [首页（简体中文）](${siteUrl}/zh): 产品介绍、模板展示、定价说明、常见问题与开始入口。
+- [English Home](${siteUrl}/en): English product overview, template gallery, pricing, FAQ and entry points.
+- [日本語トップページ](${siteUrl}/ja): 日本JIS規格履歴書・職務経歴書・ATS対応テンプレート一覧と無料作成入口。
+- [简历模板总览](${siteUrl}/zh/templates) · [17 Free Templates](${siteUrl}/en/templates) · [無料テンプレート 17 選](${siteUrl}/ja/templates)
+- [简历制作功能](${siteUrl}/zh/features) · [Features](${siteUrl}/en/features) · [主な機能一覧](${siteUrl}/ja/features)
+- [简历写作指南](${siteUrl}/zh/guides) · [Resume Guides](${siteUrl}/en/guides) · [書き方ガイド](${siteUrl}/ja/guides)
+- [优秀简历案例](${siteUrl}/zh/examples) · [Resume Examples](${siteUrl}/en/examples) · [職種別サンプル 10 選](${siteUrl}/ja/examples)
+- [关于 EasyResume](${siteUrl}/zh/about) · [About EasyResume](${siteUrl}/en/about) · [EasyResume について](${siteUrl}/ja/about)
+
+全部核心模板、功能、指南、场景页、10 大职位范例与关于页均完整提供简体中文（/zh）、英文（/en）与日语（/ja）三语版本；英文专属关键词页（/en/resume-builder、/en/cv-maker）提供英文版；繁體中文（/zh-hant）及德/法专属高频落地页发布于 /zh-hant、/de、/fr。
 
 ## 功能专题
 
@@ -408,20 +753,181 @@ ${seoRoutes.solutions
   .map((slug) => llmsItem(llmsSolutionCopy, slug, `${siteUrl}/zh/${slug}`))
   .join("\n")}
 
+## 职位简历范例（Role Resume Examples）
+
+${seoRoutes.examples
+  .map((slug) => llmsItem(llmsExampleCopy, slug, `${siteUrl}/zh/examples/${slug}`))
+  .join("\n")}
+
 ## English Keyword Pages
 
 ${seoRoutes.enSolutions
   .map((slug) => llmsItem(llmsEnglishSolutionCopy, slug, `${siteUrl}/en/${slug}`))
   .join("\n")}
 
-## 可选
+## Regional Pages (日本語 · Deutsch · Français)
 
-- [Sitemap](${siteUrl}/sitemap.xml): 全部可索引的双语公共页面。
+${llmsRegionalHighlights
+  .map((item) => `- [${item.name}](${item.href}): ${item.summary}`)
+  .join("\n")}
+
+## Optional
+
+- [Sitemap](${siteUrl}/sitemap.xml): 全部可索引的多语公共页面（${sitemapUrlCount} 个 URL）。
 - [robots.txt](${siteUrl}/robots.txt): 抓取规则；/app/、/api/、/auth/ 不对搜索引擎与 AI 爬虫开放。
 - [llms.txt 规范](https://llmstxt.org/): 本文件采用的标准与格式说明。
 `;
 writeFileSync(resolve(rootDir, "public/llms.txt"), llmsTxt, "utf8");
 
+// 6. Generate Agent Skill static discovery files, Markdown landing pages, llms-full.txt, and src/generated/skillDoc.ts
+const skillMd = readFileSync(resolve(rootDir, "skills/easy-resume/SKILL.md"), "utf8");
+const templatesRefMd = readFileSync(
+  resolve(rootDir, "skills/easy-resume/references/templates-and-compliance.md"),
+  "utf8",
+);
+
+const wellKnownSkillDir = resolve(rootDir, "public/.well-known/skills/easy-resume");
+const wellKnownSkillRefsDir = resolve(wellKnownSkillDir, "references");
+mkdirSync(wellKnownSkillRefsDir, { recursive: true });
+mkdirSync(resolve(rootDir, "src/generated"), { recursive: true });
+
+writeFileSync(resolve(rootDir, "public/skill.md"), skillMd, "utf8");
+writeFileSync(resolve(wellKnownSkillDir, "SKILL.md"), skillMd, "utf8");
+writeFileSync(
+  resolve(wellKnownSkillRefsDir, "templates-and-compliance.md"),
+  templatesRefMd,
+  "utf8",
+);
+
+const skillsIndex = {
+  version: "1.0",
+  skills: [
+    {
+      name: "easy-resume",
+      description:
+        "Build, tailor, audit ATS/JD keyword gaps, anonymize PII, and import/export multilingual resumes across 17 templates via EasyResume MCP.",
+      url: `${siteUrl}/.well-known/skills/easy-resume/SKILL.md`,
+      mcp: `${siteUrl}/mcp`,
+      files: ["SKILL.md", "references/templates-and-compliance.md"],
+    },
+  ],
+};
+writeFileSync(
+  resolve(rootDir, "public/.well-known/skills/index.json"),
+  `${JSON.stringify(skillsIndex, null, 2)}\n`,
+  "utf8",
+);
+
+const landingMd = {
+  en: `# ${brandNames.en}
+
+> Free, no-signup multilingual resume builder with 17 ATS & regional compliance templates (US-ATS, Japan JIS, Germany DIN, France CV), local watermark-free PDF & DOCX export, Honest AI bullet polish, and native MCP / Agent Skill support.
+
+- **Website**: ${siteUrl}/en
+- **Templates Gallery**: ${siteUrl}/en/templates
+- **MCP Endpoint (Streamable HTTP, no auth)**: ${siteUrl}/mcp
+- **MCP Discovery Card**: ${siteUrl}/.well-known/mcp.json
+- **Agent Skill (SKILL.md)**: ${siteUrl}/skill.md
+- **A2A Agent Card**: ${siteUrl}/.well-known/agent-card.json
+- **Full LLM Context**: ${siteUrl}/llms-full.txt${githubRepo ? `\n- **Source Repository**: https://github.com/${githubRepo}` : ""}
+
+## Core Capabilities
+
+1. **17 Built-In Templates**: 11 general & ATS layouts (\`classic\`, \`jakes-latex\`, \`career-hybrid\`, \`minimalist\`, \`timeline\`, \`editorial\`, \`swiss\`, \`modern\`, \`left-right\`, \`elegant\`, \`creative\`) plus 6 regional compliance layouts (\`jp-rirekisho\`, \`jp-shokumukeirekisho\`, \`de-lebenslauf\`, \`de-anschreiben\`, \`fr-cv\`, \`fr-lettre-motivation\`).
+2. **Browser-Local Privacy & Exports**: Zero account required. Data stays in browser \`localStorage\` with optional folder backup and watermark-free PDF, Word (.docx), PNG, Markdown, and JSON exports.
+3. **Free Local ATS Checker & Anonymizer**: Check single-column parsing, quantified impact, De-AI clichés, JD keyword gaps, and redact PII for peer review.
+4. **AI Agent Integration**: Connect ChatGPT, Claude Code, Cursor, Codex, or Antigravity via \`${siteUrl}/mcp\` or install the skill with \`npx skills add ${githubRepo || "youyinian288/easy-resume-opensource"}\`.
+
+## MCP Tools
+
+- \`list_templates\`: Filter all 17 templates by region, documentKind, or ATS support.
+- \`get_resume_schema\`: Inspect ResumeData schema, compliance modes, and runnable examples.
+- \`create_resume\`: Build a structured resume and return a clickable \`editorUrl\`.
+- \`update_resume\`: Patch or append sections on an existing draftToken / editorUrl / JSON.
+- \`import_resume_markdown\`: Parse Markdown into ResumeData JSON and \`editorUrl\`.
+- \`export_resume\`: Normalize Web/iOS resume JSON into Markdown, JSON, and \`editorUrl\`.
+- \`audit_resume_ats\`: Run ATS compatibility, De-AI cliché, and JD keyword gap analysis.
+- \`anonymize_resume\`: Redact personal info, employers, schools, and photos for safe sharing.
+`,
+  zh: `# ${brandNames.zh}
+
+> 免费、免登录的多语在线简历制作工具：17 套通用 ATS 与日/德/法地区合规模板、本地无水印 PDF / DOCX / 投递套包导出、零幻觉 AI 逐条精修，内置免鉴权 MCP Server 与标准 Agent Skill。
+
+- **网站首页**：${siteUrl}/zh
+- **全部模板**：${siteUrl}/zh/templates
+- **Remote MCP 端点（Streamable HTTP，免鉴权）**：${siteUrl}/mcp
+- **MCP 自动发现卡片**：${siteUrl}/.well-known/mcp.json
+- **Agent Skill（SKILL.md）**：${siteUrl}/skill.md
+- **A2A Agent Card**：${siteUrl}/.well-known/agent-card.json
+- **完整上下文（llms-full.txt）**：${siteUrl}/llms-full.txt${githubRepo ? `\n- **开源仓库**：https://github.com/${githubRepo}` : ""}
+
+## 核心能力
+
+1. **17 套专业与多国合规模板**：包含 11 套通用版式（\`classic\`、\`jakes-latex\`、\`career-hybrid\`、\`minimalist\`、\`timeline\`、\`editorial\`、\`swiss\`、\`modern\`、\`left-right\`、\`elegant\`、\`creative\`）及 6 套日/德/法地区合规模板（JIS 履歴書/職務経歴書、德国 DIN Lebenslauf/Anschreiben、法国 CV/Lettre de motivation）。
+2. **纯本地隐私与无水印导出**：无需注册登录，简历保存在浏览器本地，支持本地文件夹备份与无水印矢量 PDF、Word (.docx)、PNG 长图、Markdown、JSON 导出。
+3. **免费本地 ATS 体检与简历脱敏**：支持 JD 关键词匹配、De-AI 腔调检测，以及一键隐去姓名/公司/学校用于论坛匿名求职评审。
+4. **AI Agent 生态直连**：支持 ChatGPT、Claude Code、Cursor、Codex、Antigravity 直接挂载 \`${siteUrl}/mcp\` 或通过 \`npx skills add ${githubRepo || "youyinian288/easy-resume-opensource"}\` 安装 Skill。
+
+## MCP 工具列表（8 个）
+
+- \`list_templates\`：按地区、文档类型或 ATS 友好度筛选全部 17 套模板。
+- \`get_resume_schema\`：获取 ResumeData 字段规范、地区合规模式与调用示例。
+- \`create_resume\`：创建结构化简历并返回一键打开的 \`editorUrl\`。
+- \`update_resume\`：基于 \`draftToken\`、\`editorUrl\` 或 JSON 局部更新/追加简历内容。
+- \`import_resume_markdown\`：将 Markdown 简历解析为结构化 JSON 与 \`editorUrl\`。
+- \`export_resume\`：校验并标准化 Web / iOS 原生简历 JSON。
+- \`audit_resume_ats\`：执行 ATS 合规评分、De-AI 检测与 JD 关键词缺口分析。
+- \`anonymize_resume\`：对个人联系方式、公司、学校与头像进行脱敏处理。
+`,
+  ja: `# ${brandNames.ja}
+
+> 登録不要・無料で使えるオンライン履歴書・職務経歴書メーカー。全 17 種類の ATS・日本 JIS / 厚労省様式例・ドイツ DIN・フランス CV テンプレート、透かしなし PDF / DOCX 書き出し、MCP Server・Agent Skill に対応。
+
+- **ホームページ**：${siteUrl}/ja
+- **テンプレート一覧**：${siteUrl}/ja/templates
+- **Remote MCP（認証不要）**：${siteUrl}/mcp
+- **Agent Skill（SKILL.md）**：${siteUrl}/skill.md
+- **A2A Agent Card**：${siteUrl}/.well-known/agent-card.json
+- **詳細コンテキスト（llms-full.txt）**：${siteUrl}/llms-full.txt
+
+## 主な機能
+
+1. **17 種類のテンプレート**：日本厚労省様式例履歴書（\`jp-rirekisho\`）・職務経歴書（\`jp-shokumukeirekisho\`）および ATS 単一カラムテンプレートを搭載。
+2. **完全ローカル保存＆透かしなし PDF / DOCX 出力**：登録・営業電話ゼロでブラウザ内保存、A4 / JIS B5 PDF や Word (.docx) を無料生成。
+3. **ATS チェック＆匿名化**：職務記述書（JD）とのキーワード照合や、レビュー向けの個人情報マスクに対応。
+4. **AI エージェント連携**：ChatGPT・Claude Code・Cursor・Codex・Antigravity から \`${siteUrl}/mcp\` および \`${siteUrl}/skill.md\` を直接利用可能。
+`,
+};
+
+for (const [locale, content] of Object.entries(landingMd)) {
+  writeFileSync(resolve(rootDir, `public/${locale}.md`), content, "utf8");
+}
+
+const llmsFullTxt = `${llmsTxt}
+
+---
+
+## Embedded Agent Skill (SKILL.md)
+
+${skillMd}
+
+---
+
+## Templates & Regional Compliance Reference
+
+${templatesRefMd}
+`;
+writeFileSync(resolve(rootDir, "public/llms-full.txt"), llmsFullTxt, "utf8");
+
+const skillDocTs = `// Auto-generated by scripts/generate-seo-files.mjs. Do not edit manually.
+export const EASY_RESUME_SKILL_MD = ${JSON.stringify(skillMd)};
+
+export const EASY_RESUME_TEMPLATES_REF_MD = ${JSON.stringify(templatesRefMd)};
+
+export const EASY_RESUME_LANDING_MD = ${JSON.stringify(landingMd, null, 2)} as const;
+`;
+writeFileSync(resolve(rootDir, "src/generated/skillDoc.ts"), skillDocTs, "utf8");
+
 console.log(
-  `[seo] Generated sitemap.xml (${urlBlocks.length} URLs), robots.txt, _redirects, manifest.webmanifest, and llms.txt for ${siteUrl}`,
+  `[seo] Generated sitemap.xml (${sitemapUrlCount} URLs), robots.txt, _redirects, manifest.webmanifest, llms.txt, llms-full.txt, skill.md, Markdown landing docs, and src/generated/skillDoc.ts for ${siteUrl}`,
 );

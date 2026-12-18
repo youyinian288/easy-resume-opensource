@@ -1,24 +1,34 @@
 <div align="center">
 
-# ✨ EasyResume - CV Builder ✨
+# ✨ EasyResume - Resume Builder ✨
 
 A bilingual (Chinese / English) online resume editor with live preview, templates, and AI-assisted writing.
 
-**No Sign-Up · Offline PWA · 9 ATS Templates · Watermark-Free PDF · Open Source**
+**No Sign-Up · Offline PWA · 17 ATS & Regional Templates · Watermark-Free PDF & DOCX · MCP & Agent Skill**
 
-[Live Demo (EN)](https://resume.zijingling.cn/en) · [在线体验 (中文)](https://resume.zijingling.cn/zh) · English | [简体中文](./README.zh-CN.md)
+[Live Demo (EN)](https://cv.oncebench.com/en) · [在线体验 (中文)](https://cv.oncebench.com/zh) · [MCP & Agent Skill](https://cv.oncebench.com/en/features/mcp-agent-skill) · English | [简体中文](./README.zh-CN.md)
 
 </div>
 
 ## ✨ Features
 
 - **Real-time preview & auto-save**: Local-first persistence with instant layout feedback
-- **Nine professional layouts**: Live template switching and automatic one-page fitting
-- **AI writing assistant**: AI polish, grammar checking, and resume import (PDF / Markdown)
-- **Versatile export**: In-browser vector PDF, browser print, long PNG image, JSON, and Markdown
+- **17 ATS & regional layouts**: 11 general/ATS templates (`classic`, `jakes-latex`, `career-hybrid`, `minimalist`, etc.) + 6 regional standards (Japan JIS, Germany DIN, France CV)
+- **AI writing & Agent ecosystem**: Honest AI bullet polish, local ATS/JD checker, PII anonymizer, stateless **MCP Server** (`/mcp`), **Agent Skill** (`SKILL.md`), **A2A Agent Card**, and **WebMCP**
+- **Versatile export**: In-browser vector PDF, Word (`.docx`), application packet PDF, browser print, long PNG image, JSON, and Markdown
 - **Privacy first**: Stored locally in your browser with optional local directory sync; no account required
 - **Offline editing**: After one online visit finishes caching, reopen or refresh offline to create, edit, and preview resumes. AI features require a connection. Vector PDF fonts download on first use.
-- **Bilingual & responsive**: Chinese / English UI, light / dark themes, desktop & mobile workbench
+- **6-language UI**: `zh`, `zh-hant`, `en`, `ja`, `de`, `fr` public & workbench support
+
+## 🤖 AI Agents: MCP Server & Agent Skill
+
+Connect ChatGPT, Claude Code, Cursor, Codex, Windsurf, or Antigravity with zero auth to build, ATS-audit, tailor, and anonymize resumes and get a one-click `editorUrl`:
+
+- **Remote MCP (Streamable HTTP)**: `https://cv.oncebench.com/mcp`
+- **Claude Code**: `claude mcp add --transport http easy-resume https://cv.oncebench.com/mcp`
+- **Install Agent Skill**: `npx skills add youyinian288/easy-resume-opensource` (or read [`SKILL.md`](./skills/easy-resume/SKILL.md) / `https://cv.oncebench.com/skill.md`)
+- **Discovery**: `/.well-known/mcp.json` · `/.well-known/agent-card.json` · `/.well-known/skills/index.json` · `/llms.txt` · `/llms-full.txt`
+- **Full Guide**: [`docs/mcp.md`](./docs/mcp.md)
 
 ## 🛠️ Tech Stack
 

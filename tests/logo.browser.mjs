@@ -141,8 +141,8 @@ test("old resumes support logo uploads, ratios, remote images, all templates and
   assert.equal(schoolRequests.length, requestsAfterChoosing, "saved logo previews do not reload the catalog or source image");
 
   const templates = await page.evaluate(async () => {
-    const { DEFAULT_TEMPLATES } = await import("/src/features/resume-renderer/catalog.ts");
-    return DEFAULT_TEMPLATES.map(template => template.id);
+    const { DEFAULT_TEMPLATES } = await import("/src/components/templates/registry.ts");
+    return DEFAULT_TEMPLATES.filter(template => !template.region).map(template => template.id);
   });
   assert.equal(templates.length, 9);
   for (const templateId of templates) {

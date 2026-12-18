@@ -1,11 +1,12 @@
-# Public pages are open to search engines and AI answer engines. Private
-# paths stay disallowed and are additionally protected by authentication.
+# Public pages are open to search engines, AI answer engines, and AI agents.
+# Private paths stay disallowed and are additionally protected by authentication.
 
 User-agent: *
 Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # OpenAI
 User-agent: OAI-SearchBot
@@ -13,12 +14,21 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 User-agent: ChatGPT-User
 Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: GPTBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Anthropic
 User-agent: Claude-SearchBot
@@ -26,12 +36,21 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 User-agent: Claude-User
 Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Perplexity
 User-agent: PerplexityBot
@@ -39,12 +58,14 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 User-agent: Perplexity-User
 Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Kimi
 User-agent: Kimi-SearchBot
@@ -52,6 +73,15 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# DeepSeek
+User-agent: DeepSeekBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Google
 User-agent: Googlebot
@@ -59,6 +89,30 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# Apple
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
+
+# Amazon
+User-agent: Amazonbot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Microsoft
 User-agent: bingbot
@@ -66,6 +120,7 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Baidu
 User-agent: Baiduspider
@@ -73,6 +128,7 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # ByteDance
 User-agent: Bytespider
@@ -80,6 +136,7 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Sogou
 User-agent: Sogou web spider
@@ -87,6 +144,7 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
 # Naver
 User-agent: Yeti
@@ -94,8 +152,6 @@ Allow: /
 Disallow: /app/
 Disallow: /api/
 Disallow: /auth/
+Content-Signal: ai-train=yes, search=yes, ai-input=yes
 
-# GPTBot and ClaudeBot are model-training crawlers, not required for ChatGPT or
-# Claude search. They are allowed through the wildcard group above.
-
-Sitemap: https://resume.zijingling.cn/sitemap.xml
+Sitemap: https://cv.oncebench.com/sitemap.xml

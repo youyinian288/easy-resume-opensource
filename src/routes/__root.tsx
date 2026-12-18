@@ -2,46 +2,63 @@ import {
   createRootRoute,
   HeadContent,
   Outlet,
+  redirect,
   Scripts,
   useRouter,
   useRouterState,
 } from "@tanstack/react-router";
-import appCss from "../styles/app.css?url";
-import landingCss from "@/styles/landing.css?url";
-import { NextIntlClientProvider } from "@/i18n/LocaleProvider";
+import { NextIntlClientProvider } from "@/i18n/compat/client";
+import { createTranslator } from "@/i18n/compat/utils";
 import { useEffect, useState } from "react";
-import zhMessages from "@/i18n/locales/zh.json";
-import enMessages from "@/i18n/locales/en.json";
-import { Providers } from "@/features/shell/AppProviders";
-import { getLocaleFromPathname, getPreferredLocale } from "@/i18n/localeConfig";
-import { LOCALE_CHANGE_EVENT } from "@/features/i18n/useLocaleSwitch";
-import type { Locale } from "@/i18n/localeConfig";
-import { DevInspector } from "@/features/shell/DevInspector";
-import { BRAND, brandName } from "@/config/brand";
+import { Providers } from "@/app/providers";
+import {
+  getLocaleFromPathname,
+  getPreferredAppLocale,
+  getPreferredLocale,
+  isSupportedAppLocale,
+} from "@/i18n/runtime";
+import {
+  getCachedLocaleMessages,
+  loadAvailableLocale,
+} from "@/i18n/messages";
+import { LOCALE_CHANGE_EVENT } from "@/hooks/useLocaleSwitch";
+import { fallbackLocale, type AppLocale, type PublicLocale } from "@/i18n/config";
+import { resolvePublicLink } from "@/config/seo-route-map";
+import { toHtmlLang } from "@/lib/utils";
+import { ReactGrab } from "@/components/dev/ReactGrab";
+import { BRAND, HAS_IOS_APP_STORE, IOS_APP_STORE_ID, brandName } from "@/config/brand";
 
 export const Route = createRootRoute({
-  head: () => ({
-    meta: [
-      { charSet: "utf-8" },
-      {
-        name: "viewport",
-        content: "width=device-width, initial-scale=1, viewport-fit=cover",
-      },
-      { name: "theme-color", content: BRAND.themeColor },
-      { title: BRAND.name.en },
-    ],
-    links: [
-      {
-        rel: "stylesheet",
-        href: appCss,
-      },
-      // Keep landing styles ready before client-side navigation renders the page.
-      {
-        rel: "stylesheet",
-        href: landingCss,
-      },
-    ],
-  }),
+  beforeLoad: async ({ location }) => {
+    const preferredLocale = getPreferredAppLocale(location.pathname);
+    const locale = await loadAvailableLocale(preferredLocale);
+    if (locale !== preferredLocale && getLocaleFromPathname(location.pathname)) {
+      throw redirect({ to: "/$locale", params: { locale }, replace: true });
+    }
+    return { locale };
+  },
+  head: ({ match }) => {
+    const locale = match.context?.locale ?? fallbackLocale;
+    return {
+      meta: [
+        { charSet: "utf-8" },
+        {
+          name: "viewport",
+          content: "width=device-width, initial-scale=1, viewport-fit=cover",
+        },
+        { name: "theme-color", content: BRAND.themeColor },
+        ...(HAS_IOS_APP_STORE && IOS_APP_STORE_ID
+          ? [
+              {
+                name: "apple-itunes-app",
+                content: `app-id=${IOS_APP_STORE_ID}`,
+              },
+            ]
+          : []),
+        { title: brandName(locale) },
+      ],
+    };
+  },
   component: RootComponent,
   notFoundComponent: RootNotFound,
 });
@@ -56,39 +73,71 @@ function RootComponent() {
   });
   const landingLocale = getLocaleFromPathname(pathname);
   const isLandingPage = landingLocale !== null;
-  const forceLight = isLandingPage;
 
-  const [locale, setLocale] = useState<Locale>(() => getPreferredLocale(pathname));
+  const [appLocale, setAppLocale] = useState<AppLocale>(
+    () => landingLocale ?? fallbackLocale
+  );
+  const locale = landingLocale ?? appLocale;
 
   useEffect(() => {
     if (!import.meta.env.PROD || !window.isSecureContext || !("serviceWorker" in navigator)) {
       return;
     }
-    const register = () => {
+    let idleId: number | null = null;
+    let timerId: number | null = null;
+    const registerNow = () => {
       void navigator.serviceWorker.register("/sw.js").catch((error) => {
         console.warn("Failed to enable offline access:", error);
       });
     };
+    const scheduleRegister = () => {
+      // Wait for browser idle after load so SW install never competes with
+      // landing paint or initial hydration while still activating quickly.
+      if (typeof window.requestIdleCallback === "function") {
+        idleId = window.requestIdleCallback(registerNow, { timeout: 1500 });
+      } else {
+        timerId = window.setTimeout(registerNow, 300);
+      }
+    };
     if (document.readyState === "complete") {
-      register();
+      scheduleRegister();
     } else {
-      window.addEventListener("load", register, { once: true });
-      return () => window.removeEventListener("load", register);
+      window.addEventListener("load", scheduleRegister, { once: true });
     }
+    return () => {
+      window.removeEventListener("load", scheduleRegister);
+      if (idleId !== null && typeof window.cancelIdleCallback === "function") {
+        window.cancelIdleCallback(idleId);
+      }
+      if (timerId !== null) {
+        window.clearTimeout(timerId);
+      }
+    };
   }, []);
 
   useEffect(() => {
-    const nextFromPath = getLocaleFromPathname(pathname);
-    if (nextFromPath && nextFromPath !== locale) {
-      setLocale(nextFromPath);
-    }
-  }, [pathname, locale]);
+    let cancelled = false;
+    const preferredLocale = landingLocale ?? getPreferredAppLocale(pathname);
+    void loadAvailableLocale(preferredLocale).then((resolved) => {
+      if (cancelled || preferredLocale !== (landingLocale ?? getPreferredAppLocale(pathname))) {
+        return;
+      }
+      setAppLocale(resolved);
+      if (resolved === preferredLocale) {
+        document.cookie = `NEXT_LOCALE=${resolved}; path=/; max-age=31536000; SameSite=Lax`;
+      }
+    });
+    return () => {
+      cancelled = true;
+    };
+  }, [landingLocale, pathname]);
 
   useEffect(() => {
     const handleLocaleChange = (e: Event) => {
-      const customEvent = e as CustomEvent<Locale>;
-      if (customEvent.detail && (customEvent.detail === "zh" || customEvent.detail === "en")) {
-        setLocale(customEvent.detail);
+      const customEvent = e as CustomEvent<AppLocale>;
+      const nextLocale = customEvent.detail;
+      if (nextLocale && isSupportedAppLocale(nextLocale) && getCachedLocaleMessages(nextLocale)) {
+        setAppLocale(nextLocale);
       }
     };
     window.addEventListener(LOCALE_CHANGE_EVENT, handleLocaleChange);
@@ -97,15 +146,42 @@ function RootComponent() {
     };
   }, []);
 
-  const messages = locale === "en" ? enMessages : zhMessages;
+  const messages =
+    getCachedLocaleMessages(locale) ??
+    (locale === "zh-hant" ? getCachedLocaleMessages("zh") : undefined) ??
+    getCachedLocaleMessages("en") ??
+    {};
+  const fallbackMessages =
+    locale === "zh-hant"
+      ? getCachedLocaleMessages("zh")
+      : locale === "zh" || locale === "en"
+        ? undefined
+        : getCachedLocaleMessages("en");
 
   useEffect(() => {
-    document.cookie = `NEXT_LOCALE=${locale}; path=/; max-age=31536000; SameSite=Lax`;
-  }, [locale]);
+    if (typeof navigator === "undefined" || !("modelContext" in navigator)) {
+      return;
+    }
+    let cleanup: (() => void) | undefined;
+    let cancelled = false;
+    void import("@/lib/webMcp")
+      .then((mod) => {
+        if (!cancelled) {
+          cleanup = mod.registerEasyResumeWebMcpTools();
+        }
+      })
+      .catch(() => {
+        // WebMCP is progressive enhancement only
+      });
+    return () => {
+      cancelled = true;
+      cleanup?.();
+    };
+  }, []);
 
   useEffect(() => {
     if (isOffline) {
-      document.documentElement.lang = locale;
+      document.documentElement.lang = toHtmlLang(locale);
     }
     if (isOffline || pathname.startsWith("/app/")) {
       document.title = brandName(locale);
@@ -113,9 +189,14 @@ function RootComponent() {
   }, [isOffline, locale, pathname]);
 
   const content = (
-    <NextIntlClientProvider locale={locale} messages={messages} timeZone="Asia/Shanghai">
-      <Providers forcedTheme={forceLight ? "light" : undefined}>
-        <DevInspector />
+    <NextIntlClientProvider
+      locale={locale}
+      messages={messages}
+      fallbackMessages={fallbackMessages}
+      timeZone="Asia/Shanghai"
+    >
+      <Providers loadAppProviders={!isLandingPage}>
+        <ReactGrab />
         <Outlet />
       </Providers>
     </NextIntlClientProvider>
@@ -124,12 +205,16 @@ function RootComponent() {
   if (isOffline) return content;
 
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={toHtmlLang(locale)} className="light" suppressHydrationWarning>
       <head>
         <HeadContent />
         <link
           rel="manifest"
-          href={locale === "zh" ? "/manifest-zh.webmanifest" : "/manifest.webmanifest"}
+          href={
+            locale === "zh" || locale === "zh-hant"
+              ? "/manifest-zh.webmanifest"
+              : "/manifest.webmanifest"
+          }
         />
         <link rel="icon" href="/favicon.ico?v=3" />
         <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
@@ -145,38 +230,121 @@ function RootComponent() {
   );
 }
 
+const NOT_FOUND_FALLBACK = {
+  notFound: {
+    title: "Page not found",
+    description:
+      "The page you are looking for may have moved. Head back home or browse all 17 free resume templates.",
+    home: "Back to Home",
+    templates: "Browse Templates",
+  },
+};
+
+function resolveNotFoundTemplatesHref(locale: PublicLocale): string {
+  if (locale === "de") return "/de/templates/de-lebenslauf";
+  if (locale === "fr") return "/fr/templates/fr-cv";
+  if (locale === "zh-hant") return "/zh-hant/templates/classic";
+  return resolvePublicLink(locale, "/templates");
+}
+
 export function RootNotFound() {
   const pathname = useRouterState({
     select: (state) => (state.resolvedLocation ?? state.location).pathname,
   });
   const locale = getPreferredLocale(pathname);
-  const isEn = locale === "en";
+  const messages = getCachedLocaleMessages(locale) ?? {};
+  const fallbackMessages =
+    (locale === "zh-hant"
+      ? getCachedLocaleMessages("zh")
+      : getCachedLocaleMessages("en")) ?? NOT_FOUND_FALLBACK;
+  const t = createTranslator(messages, "notFound", fallbackMessages, locale);
+  const templatesHref = resolveNotFoundTemplatesHref(locale);
 
   return (
-    <main className="min-h-screen flex flex-col items-center justify-center gap-4 px-6 text-center">
-      <p className="text-sm font-medium tracking-widest uppercase text-muted-foreground">
+    <main
+      style={{
+        minHeight: "100vh",
+        display: "flex",
+        flexDirection: "column",
+        alignItems: "center",
+        justifyContent: "center",
+        gap: "16px",
+        padding: "0 24px",
+        textAlign: "center",
+        background: "#f8f7f3",
+        color: "#1b1b18",
+        fontFamily: "system-ui, sans-serif",
+      }}
+    >
+      <p
+        style={{
+          fontSize: "14px",
+          fontWeight: 500,
+          letterSpacing: "0.1em",
+          textTransform: "uppercase",
+          color: "#666664",
+          margin: 0,
+        }}
+      >
         404
       </p>
-      <h1 className="text-2xl font-semibold">
-        {isEn ? "Page not found" : "页面不存在"}
+      <h1 style={{ fontSize: "24px", fontWeight: 600, margin: 0 }}>
+        {t("title")}
       </h1>
-      <p className="max-w-md text-sm text-muted-foreground">
-        {isEn
-          ? "The page you are looking for may have moved. Head back home or browse all 9 free resume templates."
-          : "你访问的页面可能已移动，可以返回首页或直接浏览全部 9 套免费简历模板。"}
+      <p
+        style={{
+          maxWidth: "28rem",
+          fontSize: "14px",
+          color: "#666664",
+          margin: 0,
+          lineHeight: 1.6,
+        }}
+      >
+        {t("description")}
       </p>
-      <div className="mt-2 flex flex-wrap items-center justify-center gap-3">
+      <div
+        style={{
+          marginTop: "8px",
+          display: "flex",
+          flexWrap: "wrap",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: "12px",
+        }}
+      >
         <a
           href={`/${locale}`}
-          className="inline-flex h-10 items-center rounded-md bg-foreground px-5 text-sm font-medium text-background"
+          style={{
+            display: "inline-flex",
+            height: "40px",
+            alignItems: "center",
+            borderRadius: "6px",
+            background: "#1b1b18",
+            padding: "0 20px",
+            fontSize: "14px",
+            fontWeight: 500,
+            color: "#f8f7f3",
+            textDecoration: "none",
+          }}
         >
-          {isEn ? "Back to Home" : "返回首页"}
+          {t("home")}
         </a>
         <a
-          href={`/${locale}/templates`}
-          className="inline-flex h-10 items-center rounded-md border border-border px-5 text-sm font-medium text-foreground"
+          href={templatesHref}
+          style={{
+            display: "inline-flex",
+            height: "40px",
+            alignItems: "center",
+            borderRadius: "6px",
+            border: "1px solid #e4e1d8",
+            padding: "0 20px",
+            fontSize: "14px",
+            fontWeight: 500,
+            color: "#1b1b18",
+            textDecoration: "none",
+          }}
         >
-          {isEn ? "Browse Templates" : "浏览简历模板"}
+          {t("templates")}
         </a>
       </div>
     </main>

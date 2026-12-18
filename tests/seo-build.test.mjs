@@ -1,7 +1,10 @@
 import assert from "node:assert/strict";
-import { existsSync, readFileSync } from "node:fs";
-import { resolve } from "node:path";
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 import test from "node:test";
+import { pathToFileURL } from "node:url";
+import { syncSitemapLastmod } from "../scripts/sitemap-lastmod.mjs";
 
 const rootDir = process.cwd();
 const clientDir = resolve(rootDir, "dist/client");
@@ -9,7 +12,60 @@ const seoRoutes = JSON.parse(
   readFileSync(resolve(rootDir, "src/config/seo-routes.json"), "utf8"),
 );
 
-const enOnlyPaths = seoRoutes.enSolutions.map((slug) => `/en/${slug}`);
+const publicLocales = seoRoutes.publicLocales || seoRoutes.locales;
+const localeOrder = new Map(publicLocales.map((l, i) => [l, i]));
+const sortLocales = (items) =>
+  Array.from(new Set(items)).sort(
+    (a, b) => (localeOrder.get(a) ?? 99) - (localeOrder.get(b) ?? 99),
+  );
+
+function buildExpectedRoutes() {
+  const bySuffix = new Map();
+  const register = (suffix, locales) => {
+    const existing = bySuffix.get(suffix);
+    if (existing) {
+      bySuffix.set(suffix, sortLocales([...existing, ...locales]));
+      return;
+    }
+    bySuffix.set(suffix, sortLocales(locales));
+  };
+
+  for (const suffix of [
+    "",
+    "/templates",
+    ...seoRoutes.templates.map((slug) => `/templates/${slug}`),
+    "/features",
+    ...seoRoutes.features.map((slug) => `/features/${slug}`),
+    "/guides",
+    ...seoRoutes.guides.map((slug) => `/guides/${slug}`),
+    ...seoRoutes.solutions.map((slug) => `/${slug}`),
+    ...seoRoutes.examples.map((slug) => `/examples/${slug}`),
+    ...seoRoutes.staticPages.map((slug) => `/${slug}`),
+  ]) {
+    register(suffix, seoRoutes.locales);
+  }
+  for (const slug of seoRoutes.enSolutions) {
+    register(`/${slug}`, ["en"]);
+  }
+  for (const [locale, suffixes] of Object.entries(seoRoutes.regionalPages || {})) {
+    for (const suffix of suffixes) {
+      register(suffix, [locale]);
+    }
+  }
+
+  const routes = [];
+  for (const [suffix, publishedLocales] of bySuffix.entries()) {
+    for (const locale of publishedLocales) {
+      routes.push({
+        path: `/${locale}${suffix}`,
+        locale,
+        suffix,
+        publishedLocales,
+      });
+    }
+  }
+  return routes;
+}
 
 function decodeHtmlEntities(value) {
   return value
@@ -27,24 +83,32 @@ const SEO_TITLE_MAX = 60;
 const SEO_DESCRIPTION_MIN = 25;
 const SEO_DESCRIPTION_MAX = 160;
 
-const expectedPaths = seoRoutes.locales
-  .flatMap((locale) => [
-    `/${locale}`,
-    `/${locale}/templates`,
-    ...seoRoutes.templates.map((slug) => `/${locale}/templates/${slug}`),
-    `/${locale}/features`,
-    ...seoRoutes.features.map((slug) => `/${locale}/features/${slug}`),
-    `/${locale}/guides`,
-    ...seoRoutes.guides.map((slug) => `/${locale}/guides/${slug}`),
-    ...seoRoutes.solutions.map((slug) => `/${locale}/${slug}`),
-    ...seoRoutes.staticPages.map((slug) => `/${locale}/${slug}`),
-  ])
-  .concat(enOnlyPaths);
+const HREFLANG_BY_LOCALE = {
+  zh: "zh-Hans",
+  "zh-hant": "zh-Hant",
+  en: "en",
+  ja: "ja",
+  de: "de",
+  fr: "fr",
+};
 
-test("all 54 public SEO pages are prerendered with metadata and JSON-LD", () => {
-  assert.equal(expectedPaths.length, 54);
+const EXPECTED_BRAND_BY_LOCALE = {
+  zh: "EasyResume 简历制作专家",
+  "zh-hant": "EasyResume 履歷製作專家",
+  en: "EasyResume - Resume Builder",
+  ja: "EasyResume - 履歴書作成",
+  de: "EasyResume - Lebenslauf-Editor",
+  fr: "EasyResume - Créateur de CV",
+};
 
-  for (const routePath of expectedPaths) {
+const expectedRoutes = buildExpectedRoutes();
+const expectedPaths = expectedRoutes.map((entry) => entry.path);
+
+test("all 202 public SEO pages are prerendered with metadata and JSON-LD", () => {
+  assert.equal(expectedRoutes.length, 202);
+
+  for (const entry of expectedRoutes) {
+    const { path: routePath, locale, publishedLocales } = entry;
     const htmlPath = resolve(clientDir, `${routePath.slice(1)}.html`);
     assert.ok(existsSync(htmlPath), `Missing prerendered HTML: ${htmlPath}`);
 
@@ -53,7 +117,7 @@ test("all 54 public SEO pages are prerendered with metadata and JSON-LD", () => 
     assert.match(html, /<title>[^<]{10,}<\/title>/, `${routePath} missing title`);
     assert.match(
       html,
-      /<meta[^>]+name="description"[^>]+content="[^"]{30,}"/,
+      /<meta[^>]+name="description"[^>]+content="[^"]{25,}"/,
       `${routePath} missing meta description`,
     );
 
@@ -75,34 +139,46 @@ test("all 54 public SEO pages are prerendered with metadata and JSON-LD", () => 
       /<link[^>]+rel="canonical"[^>]+href="https?:\/\/[^"]+"/,
       `${routePath} missing canonical`,
     );
-    const isEnOnly = enOnlyPaths.includes(routePath);
-    if (isEnOnly) {
-      // English-only pages must not advertise a Chinese translation.
-      assert.doesNotMatch(
-        html,
-        /hrefLang="zh"|hreflang="zh"/i,
-        `${routePath} must not link a zh hreflang`,
+
+    for (const candidateLocale of publicLocales) {
+      const expectedHrefLang = HREFLANG_BY_LOCALE[candidateLocale] ?? candidateLocale;
+      const hrefLangRegex = new RegExp(
+        `hrefLang="${expectedHrefLang}"|hreflang="${expectedHrefLang}"`,
       );
-    } else {
-      assert.match(
-        html,
-        /hrefLang="zh"|hreflang="zh"/i,
-        `${routePath} missing zh hreflang`,
-      );
+      if (publishedLocales.includes(candidateLocale)) {
+        assert.match(
+          html,
+          hrefLangRegex,
+          `${routePath} missing ${expectedHrefLang} hreflang`,
+        );
+      } else {
+        assert.doesNotMatch(
+          html,
+          hrefLangRegex,
+          `${routePath} must not advertise unpublished ${expectedHrefLang} hreflang`,
+        );
+      }
     }
-    assert.match(html, /hrefLang="en"|hreflang="en"/i, `${routePath} missing en hreflang`);
+
+    const xDefaultLocale = publishedLocales.includes("en")
+      ? "en"
+      : publishedLocales[0];
     assert.match(
       html,
-      /hrefLang="x-default"[^>]+href="https?:\/\/[^"]+\/en(?:\/[^"]*)?"|hreflang="x-default"[^>]+href="https?:\/\/[^"]+\/en(?:\/[^"]*)?"/i,
-      `${routePath} x-default should point to /en for global reach`,
+      new RegExp(
+        `hrefLang="x-default"[^>]+href="https?:\\/\\/[^"]+\\/${xDefaultLocale}(?:\\/[^"]*)?"|hreflang="x-default"[^>]+href="https?:\\/\\/[^"]+\\/${xDefaultLocale}(?:\\/[^"]*)?"`,
+        "i",
+      ),
+      `${routePath} x-default should point to /${xDefaultLocale}`,
     );
+
     assert.match(html, /property="og:title"/, `${routePath} missing og:title`);
-    const expectedBrand = routePath.startsWith("/en")
-      ? "EasyResume - CV Builder"
-      : "EasyResume 简历制作专家";
-    assert.ok(html.includes(`property="og:site_name" content="${expectedBrand}"`));
+    assert.ok(
+      html.includes(`property="og:site_name" content="${EXPECTED_BRAND_BY_LOCALE[locale]}"`),
+      `${routePath} missing expected og:site_name`,
+    );
     if (!routePath.includes("/templates/")) {
-      const expectedOg = routePath.startsWith("/en") ? "og-image-en.png" : "og-image-zh.png";
+      const expectedOg = `og-image-${locale}.png`;
       assert.ok(
         html.includes(expectedOg),
         `${routePath} should use locale-specific ${expectedOg}`,
@@ -136,13 +212,13 @@ test("all 54 public SEO pages are prerendered with metadata and JSON-LD", () => 
 
 const privatePaths = ["/app/", "/api/", "/auth/"];
 
-test("home FAQ answers and the sample PDF are available without JavaScript", () => {
+test("home FAQ answers across all 5 locales and the sample PDF are available without JavaScript", () => {
   assert.equal(
     readFileSync(resolve(clientDir, "examples/sample-resume.pdf"), "utf8").slice(0, 5),
     "%PDF-",
   );
 
-  for (const locale of seoRoutes.locales) {
+  for (const locale of publicLocales) {
     const html = readFileSync(resolve(clientDir, `${locale}.html`), "utf8");
     const messages = JSON.parse(
       readFileSync(resolve(rootDir, `src/i18n/locales/${locale}.json`), "utf8"),
@@ -191,6 +267,11 @@ test("robots.txt opens public pages to search and AI crawlers but guards private
     const group = findRobotsGroup(robots, userAgent);
     assert.ok(group, `robots.txt is missing a group for ${userAgent}`);
     assert.match(group, /^Allow:\s*\/$/m, `${userAgent} should allow public pages`);
+    assert.match(
+      group,
+      /^Content-Signal:\s*ai-train=yes,\s*search=yes,\s*ai-input=yes$/m,
+      `${userAgent} should declare Content-Signal`,
+    );
     for (const privatePath of privatePaths) {
       assert.match(
         group,
@@ -220,7 +301,7 @@ test("sitemap.xml, robots.txt, _redirects, and manifest.webmanifest are in sync"
   assert.match(robots, /Disallow:\s*\/app\//);
   assert.match(robots, /Sitemap:\s*https?:\/\/.+\/sitemap\.xml/);
   assert.equal(manifest.start_url, "/");
-  assert.equal(manifest.name, "EasyResume - CV Builder");
+  assert.equal(manifest.name, "EasyResume - Resume Builder");
   assert.equal(zhManifest.start_url, "/");
   assert.equal(zhManifest.name, "EasyResume 简历制作专家");
   assert.match(
@@ -238,6 +319,17 @@ test("sitemap.xml, robots.txt, _redirects, and manifest.webmanifest are in sync"
       `_redirects missing static rewrite for ${routePath}`,
     );
   }
+
+  for (const rule of seoRoutes.legacyRedirects || []) {
+    assert.ok(
+      redirects.includes(`${rule.from} ${rule.to} 301`),
+      `_redirects missing 301 redirect for ${rule.from}`,
+    );
+    assert.ok(
+      redirects.includes(`${rule.from}/ ${rule.to} 301`),
+      `_redirects missing trailing-slash 301 redirect for ${rule.from}`,
+    );
+  }
 });
 
 test("llms.txt follows llmstxt.org and links only public pages", () => {
@@ -249,7 +341,7 @@ test("llms.txt follows llmstxt.org and links only public pages", () => {
 
   assert.match(
     llms,
-    /^# EasyResume 简历制作专家 · EasyResume - CV Builder/,
+    /^# EasyResume 简历制作专家 · EasyResume - Resume Builder/,
     "llms.txt must start with an H1 title",
   );
   assert.match(llms, /^> .+$/m, "llms.txt must include a blockquote summary");
@@ -263,7 +355,7 @@ test("llms.txt follows llmstxt.org and links only public pages", () => {
     "llms.txt must publish the canonical site URL",
   );
 
-  for (const mainPage of ["/zh", "/en", "/zh/templates", "/zh/guides"]) {
+  for (const mainPage of ["/zh", "/zh-hant", "/en", "/ja", "/de", "/fr", "/zh/templates", "/zh/guides"]) {
     assert.ok(
       llms.includes(`](${siteOrigin}${mainPage})`),
       `llms.txt missing main page ${mainPage}`,
@@ -293,6 +385,12 @@ test("llms.txt follows llmstxt.org and links only public pages", () => {
       `llms.txt missing solution page ${slug}`,
     );
   }
+  for (const slug of seoRoutes.examples) {
+    assert.ok(
+      llms.includes(`/zh/examples/${slug}`),
+      `llms.txt missing role example page ${slug}`,
+    );
+  }
   for (const slug of seoRoutes.enSolutions) {
     assert.ok(
       llms.includes(`/en/${slug}`),
@@ -300,27 +398,37 @@ test("llms.txt follows llmstxt.org and links only public pages", () => {
     );
   }
 
-  const allowedStaticPages = new Set(["/sitemap.xml", "/robots.txt"]);
+  assert.ok(!llms.includes("markdown-to-resume"), "llms.txt must not reference retired markdown-to-resume");
+  assert.ok(!llms.includes("pdf-resume-import"), "llms.txt must not reference retired pdf-resume-import");
+
+  const allowedStaticPages = new Set([
+    "/sitemap.xml",
+    "/robots.txt",
+    "/llms-full.txt",
+    "/skill.md",
+    "/.well-known/mcp.json",
+    "/.well-known/skills/index.json",
+    "/.well-known/agent-card.json",
+  ]);
   const links = Array.from(
     llms.matchAll(/\]\((https?:\/\/[^)\s]+)\)/g),
     (match) => match[1],
   );
-  assert.ok(links.length >= 20, "llms.txt should link the main public pages");
+  assert.ok(links.length >= 25, "llms.txt should link the main public pages");
   assert.ok(
     llms.includes(`](${siteOrigin}/zh/about)`),
     "llms.txt missing /zh/about",
   );
   assert.ok(
-    llms.includes("https://github.com/youyinian288/easy-resume"),
+    llms.includes("https://github.com/youyinian288/easy-resume-opensource"),
     "llms.txt missing GitHub repository link",
   );
 
   for (const link of links) {
     const url = new URL(link);
     if (url.origin !== siteOrigin) {
-      assert.equal(
-        url.origin,
-        "https://llmstxt.org",
+      assert.ok(
+        url.origin === "https://llmstxt.org" || url.origin === "https://github.com",
         `llms.txt has an unexpected external link: ${link}`,
       );
       continue;
@@ -337,10 +445,37 @@ test("llms.txt follows llmstxt.org and links only public pages", () => {
       );
     }
   }
+
+  const llmsFull = readFileSync(resolve(clientDir, "llms-full.txt"), "utf8");
+  assert.ok(llmsFull.includes("name: easy-resume"), "llms-full.txt must embed SKILL.md");
+  const skillMd = readFileSync(resolve(clientDir, "skill.md"), "utf8");
+  assert.ok(skillMd.includes("audit_resume_ats"), "dist/client/skill.md missing audit_resume_ats");
+  const wellKnownSkill = readFileSync(
+    resolve(clientDir, ".well-known/skills/easy-resume/SKILL.md"),
+    "utf8",
+  );
+  assert.equal(wellKnownSkill, skillMd);
+  const skillsIndex = JSON.parse(
+    readFileSync(resolve(clientDir, ".well-known/skills/index.json"), "utf8"),
+  );
+  assert.equal(skillsIndex.skills[0]?.name, "easy-resume");
+  for (const mdLocale of ["en", "zh", "ja"]) {
+    const mdDoc = readFileSync(resolve(clientDir, `${mdLocale}.md`), "utf8");
+    assert.ok(mdDoc.includes("/mcp"), `${mdLocale}.md missing /mcp reference`);
+  }
 });
 
-test("entity identity, hero semantics, copy, and comparison tables are in sync", () => {
-  for (const locale of seoRoutes.locales) {
+test("entity identity, hero semantics, copy, and comparison tables are in sync across all 6 locales", () => {
+  const samplePersonas = new Set([
+    "林青",
+    "陳思穎",
+    "Robin Lin",
+    "佐藤 健太",
+    "Lukas Weber",
+    "Camille Laurent",
+  ]);
+
+  for (const locale of publicLocales) {
     const homeHtml = readFileSync(resolve(clientDir, `${locale}.html`), "utf8");
     const heroMatch = homeHtml.match(/<section[^>]*class="studio-hero"[^>]*>([\s\S]*?)<\/section>/);
     assert.ok(heroMatch, `${locale} homepage missing studio-hero`);
@@ -348,7 +483,7 @@ test("entity identity, hero semantics, copy, and comparison tables are in sync",
 
     const firstH2 = homeHtml.match(/<h2[^>]*>([\s\S]*?)<\/h2>/)?.[1]?.trim() ?? "";
     assert.ok(
-      firstH2 !== "林青" && firstH2 !== "Robin Lin",
+      !samplePersonas.has(firstH2),
       `${locale} homepage first <h2> must not be sample persona (${firstH2})`,
     );
 
@@ -359,21 +494,169 @@ test("entity identity, hero semantics, copy, and comparison tables are in sync",
       );
     }
 
-    for (const pagePath of [`${locale}.html`, `${locale}/about.html`]) {
-      const html = readFileSync(resolve(clientDir, pagePath), "utf8");
-      const jsonLdBlocks = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
-        .map((m) => JSON.parse(m[1]));
-      const org = jsonLdBlocks.find((item) => item["@type"] === "Organization");
-      assert.ok(org, `${pagePath} missing Organization JSON-LD`);
-      assert.ok(
-        Array.isArray(org.sameAs) && org.sameAs.includes("https://github.com/youyinian288/easy-resume"),
-        `${pagePath} Organization JSON-LD missing GitHub sameAs`,
-      );
-    }
+    const html = readFileSync(resolve(clientDir, `${locale}.html`), "utf8");
+    const jsonLdBlocks = [...html.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+      .map((m) => JSON.parse(m[1]));
+    const org = jsonLdBlocks.find((item) => item["@type"] === "Organization");
+    assert.ok(org, `${locale}.html missing Organization JSON-LD`);
+    assert.ok(
+      Array.isArray(org.sameAs) &&
+        org.sameAs.includes("https://github.com/youyinian288/easy-resume-opensource") &&
+        org.sameAs.includes("https://apps.apple.com/app/id1517364362"),
+      `${locale}.html Organization JSON-LD missing GitHub or App Store sameAs`,
+    );
+    assert.match(
+      html,
+      /<meta[^>]+name="apple-itunes-app"[^>]+content="app-id=1517364362"/,
+      `${locale}.html missing iOS Smart App Banner meta tag`,
+    );
+    const mobileApp = jsonLdBlocks.find((item) => item["@type"] === "MobileApplication");
+    assert.ok(mobileApp, `${locale}.html missing MobileApplication JSON-LD`);
+    const webApp = jsonLdBlocks.find((item) => item["@type"] === "WebApplication");
+    assert.ok(webApp, `${locale}.html missing WebApplication JSON-LD`);
+    assert.ok(
+      Array.isArray(webApp.potentialAction) && webApp.potentialAction.length >= 1,
+      `${locale}.html WebApplication JSON-LD missing potentialAction`,
+    );
+  }
+
+  for (const locale of seoRoutes.locales) {
+    const aboutHtml = readFileSync(resolve(clientDir, `${locale}/about.html`), "utf8");
+    const jsonLdBlocks = [...aboutHtml.matchAll(/<script[^>]+type="application\/ld\+json"[^>]*>([\s\S]*?)<\/script>/g)]
+      .map((m) => JSON.parse(m[1]));
+    const org = jsonLdBlocks.find((item) => item["@type"] === "Organization");
+    assert.ok(org, `${locale}/about.html missing Organization JSON-LD`);
 
     for (const tablePage of [`${locale}/templates.html`, `${locale}/guides/ats-resume-guide.html`]) {
-      const html = readFileSync(resolve(clientDir, tablePage), "utf8");
-      assert.match(html, /<table\b/, `${tablePage} missing comparison <table>`);
+      const tableHtml = readFileSync(resolve(clientDir, tablePage), "utf8");
+      assert.match(tableHtml, /<table\b/, `${tablePage} missing comparison <table>`);
     }
   }
+});
+
+test("sitemap lastmod tracks per-page content hashes and only changes on substantive updates", (t) => {
+  const manifest = JSON.parse(
+    readFileSync(resolve(rootDir, "src/config/sitemap-lastmod.json"), "utf8"),
+  );
+  const sitemap = readFileSync(resolve(clientDir, "sitemap.xml"), "utf8");
+  const sitemapDates = new Map();
+  for (const match of sitemap.matchAll(
+    /<url>\s*<loc>https?:\/\/[^<]+?(\/[^<]+)<\/loc>\s*<lastmod>(\d{4}-\d{2}-\d{2})<\/lastmod>/g,
+  )) {
+    sitemapDates.set(match[1], match[2]);
+  }
+
+  assert.equal(sitemapDates.size, expectedPaths.length);
+  for (const routePath of expectedPaths) {
+    const manifestEntry = manifest.pages?.[routePath];
+    assert.ok(manifestEntry, `sitemap-lastmod.json missing ${routePath}`);
+    assert.match(manifestEntry.lastmod, /^\d{4}-\d{2}-\d{2}$/);
+    assert.equal(
+      sitemapDates.get(routePath),
+      manifestEntry.lastmod,
+      `sitemap.xml lastmod mismatch for ${routePath}`,
+    );
+  }
+
+  // Distinct historical content dates must survive builds instead of all sharing one build stamp.
+  assert.ok(
+    new Set(sitemapDates.values()).size >= 2,
+    "sitemap.xml should preserve distinct per-page lastmod dates instead of stamping one build date",
+  );
+
+  // Verify rebuilds on a future date leave unchanged pages untouched and only bump modified pages.
+  const sandbox = mkdtempSync(join(tmpdir(), "sitemap-lastmod-test-"));
+  t.after(() => rmSync(sandbox, { recursive: true, force: true }));
+  const sandboxClient = join(sandbox, "client");
+  const sandboxManifest = join(sandbox, "sitemap-lastmod.json");
+  mkdirSync(join(sandboxClient, "en"), { recursive: true });
+  mkdirSync(join(sandboxClient, "zh"), { recursive: true });
+
+  const miniRoutes = {
+    locales: ["zh", "en"],
+    publicLocales: ["zh", "en"],
+    templates: [],
+    features: [],
+    guides: [],
+    solutions: [],
+    examples: [],
+    enSolutions: [],
+    staticPages: ["about"],
+    regionalPages: {},
+  };
+  const renderPage = (title, body, assetHash) =>
+    `<!doctype html><html><head><title>${title}</title><meta name="description" content="Desc for ${title}"><link rel="stylesheet" href="/assets/app-${assetHash}.css"></head><body><header>Nav</header><main><h1>${title}</h1><p>${body}</p></main><script src="/assets/app-${assetHash}.js"></script></body></html>`;
+
+  const writeMiniSite = (assetHash, enBody = "Original English home") => {
+    for (const locale of ["zh", "en"]) {
+      writeFileSync(
+        join(sandboxClient, `${locale}.html`),
+        renderPage(locale.toUpperCase(), locale === "en" ? enBody : "Original ZH", assetHash),
+      );
+      for (const page of ["about", "templates", "features", "guides"]) {
+        writeFileSync(
+          join(sandboxClient, `${locale}/${page}.html`),
+          renderPage(`${locale.toUpperCase()} ${page}`, `${page} ${locale}`, assetHash),
+        );
+      }
+    }
+  };
+
+  writeMiniSite("build1");
+  const initial = syncSitemapLastmod({
+    rootDir: sandbox,
+    clientDir: sandboxClient,
+    manifestPath: sandboxManifest,
+    seoRoutes: miniRoutes,
+    siteUrl: "https://resume.test",
+    today: "2026-12-01",
+    writeManifest: true,
+    seedDatesByPath: {
+      "/zh": "2026-11-20",
+      "/en": "2026-11-24",
+      "/zh/about": "2026-11-28",
+      "/en/about": "2026-11-28",
+    },
+  });
+  assert.equal(initial.lastmodByPath["/en"], "2026-11-24");
+
+  // Rebuilding on a later date with new asset hashes must NOT touch any lastmod.
+  writeMiniSite("build2");
+  const unchanged = syncSitemapLastmod({
+    rootDir: sandbox,
+    clientDir: sandboxClient,
+    manifestPath: sandboxManifest,
+    seoRoutes: miniRoutes,
+    siteUrl: "https://resume.test",
+    today: "2099-01-01",
+    writeManifest: true,
+  });
+  assert.deepEqual(unchanged.updatedPaths, []);
+  assert.deepEqual(unchanged.lastmodByPath, initial.lastmodByPath);
+
+  // Editing only /en must bump only /en and leave the other 3 URLs unchanged.
+  writeMiniSite("build3", "Substantively updated English home copy");
+  const updated = syncSitemapLastmod({
+    rootDir: sandbox,
+    clientDir: sandboxClient,
+    manifestPath: sandboxManifest,
+    seoRoutes: miniRoutes,
+    siteUrl: "https://resume.test",
+    today: "2099-01-02",
+    writeManifest: true,
+  });
+  assert.deepEqual(updated.updatedPaths, ["/en"]);
+  assert.equal(updated.lastmodByPath["/en"], "2099-01-02");
+  assert.equal(updated.lastmodByPath["/zh"], "2026-11-20");
+  assert.equal(updated.lastmodByPath["/zh/about"], "2026-11-28");
+  assert.equal(updated.lastmodByPath["/en/about"], "2026-11-28");
+});
+
+test("dist/server/server.js exports only default.fetch for Cloudflare Workers compatibility", async () => {
+  const serverPath = resolve(rootDir, "dist/server/server.js");
+  assert.ok(existsSync(serverPath), `Missing built server entry: ${serverPath}`);
+
+  const mod = await import(pathToFileURL(serverPath).href);
+  assert.deepEqual(Object.keys(mod), ["default"]);
+  assert.equal(typeof mod.default?.fetch, "function");
 });

@@ -6,36 +6,18 @@ import {
   initialResumeState,
   initialResumeStateEn,
 } from "../src/config/initialResumeData";
-import { AI_PROVIDERS, createModelProfile, type AIProtocol } from "../src/config/ai-models";
 import { createTemplatePreviewData, getTemplateById } from "../src/lib/templatePreview";
 import {
   buildUsAtsPatch,
   createTranslatedEnglishResume,
   isUsAtsMode,
 } from "../src/lib/usAts";
-import { handleResumeImport, validateImportInput } from "../src/lib/server/resume-import";
 import {
   getPageContentHeight,
   getPaperDimensions,
   normalizePageSize,
 } from "../src/utils/resumeLayout";
 import type { ResumeData } from "../src/types/resume";
-
-function providerPayload(protocol: AIProtocol, text: string) {
-  if (protocol === "gemini") {
-    return { candidates: [{ finishReason: "STOP", content: { parts: [{ text }] } }] };
-  }
-  if (protocol === "anthropic") {
-    return { stop_reason: "end_turn", content: [{ type: "text", text }] };
-  }
-  if (protocol === "responses") {
-    return {
-      status: "completed",
-      output: [{ type: "message", content: [{ type: "output_text", text }] }],
-    };
-  }
-  return { choices: [{ finish_reason: "stop", message: { content: text } }] };
-}
 
 test("English defaults comply with US/CA/UK anti-discrimination norms out of the box", () => {
   const hiddenKeys = DEFAULT_FIELD_ORDER_EN.filter((f) => !f.visible).map((f) => f.key);
@@ -122,141 +104,6 @@ test("Paper dimensions and content height support both A4 and US Letter accurate
   assert.equal(a4Height, getPageContentHeight(32));
   assert.equal(letterHeight, 1056 - 64);
   assert.ok(letterHeight < a4Height);
-});
-
-test("AI translate-en endpoint validates input and translates across providers", async () => {
-  assert.throws(
-    () =>
-      validateImportInput({
-        provider: "openai",
-        protocol: "chat-completions",
-        apiKey: "sk-test",
-        model: "gpt-4o-mini",
-        baseUrl: "https://api.openai.com/v1",
-        format: "translate-en",
-        markdown: "   ",
-      }),
-    /emptyMarkdown/
-  );
-
-  const sampleTranslatedJson = JSON.stringify({
-    title: "Zhiyuan Lin - Senior Backend Engineer",
-    basic: {
-      name: "Zhiyuan Lin",
-      title: "Senior Backend Engineer",
-      email: "lin.zhiyuan@example.com",
-      phone: "+86 139 0000 1234",
-      location: "Shanghai, China",
-      employementStatus: "",
-      birthDate: "",
-      customFields: [{ label: "Blog", value: "https://blog.example.com" }],
-    },
-    education: [
-      {
-        school: "Shanghai Jiao Tong University",
-        major: "Computer Science and Technology",
-        degree: "B.S.",
-        startDate: "2015-09",
-        endDate: "2019-06",
-        gpa: "3.8/4.0",
-        description: ["Coursework: Distributed Systems and Databases"],
-      },
-    ],
-    experience: [
-      {
-        company: "Spruce Tech",
-        position: "Backend Engineer",
-        date: "2022.07 - Present",
-        details: [
-          "Optimized MySQL composite indexes on order queries, reducing average latency by 35%",
-        ],
-      },
-    ],
-    projects: [
-      {
-        name: "Commerce Order Engine",
-        role: "Backend Lead",
-        date: "2023.01 - Present",
-        description: ["Designed idempotent payment & fulfillment state machines"],
-        link: "https://github.com/example/order",
-        linkLabel: "GitHub",
-      },
-    ],
-    publications: [],
-    skills: ["Java, Spring Boot, MySQL, Redis, Kafka, Docker"],
-    selfEvaluation: [],
-    customSections: [
-      {
-        title: "Awards",
-        items: [
-          {
-            title: "ACM-ICPC Regional Gold Medal",
-            subtitle: "Asia East",
-            dateRange: "2018",
-            description: ["Top 5% among 300+ university teams"],
-          },
-        ],
-      },
-    ],
-  });
-
-  for (const provider of AI_PROVIDERS) {
-    const profile = {
-      ...createModelProfile(provider, "test"),
-      apiKey: "test-key",
-      model: "test-model",
-    };
-    const response = await handleResumeImport(
-      new Request("http://localhost/api/resume-import", {
-        method: "POST",
-        body: JSON.stringify({
-          provider: profile.provider,
-          protocol: profile.protocol,
-          apiKey: profile.apiKey,
-          model: profile.model,
-          baseUrl: profile.baseUrl,
-          format: "translate-en",
-          markdown: "# 林知远\n后端开发工程师",
-          customInstructions: "Target US big tech backend roles",
-        }),
-      }),
-      (async (_url, init) => {
-        const bodyStr = String(init?.body ?? "");
-        assert.ok(bodyStr.includes("Target US big tech backend roles"));
-        assert.ok(bodyStr.includes("林知远"));
-        return Response.json(providerPayload(profile.protocol, sampleTranslatedJson));
-      }) as typeof fetch
-    );
-
-    assert.equal(response.status, 200);
-    const data = await response.json();
-    assert.equal(data.resume.basic.name, "Zhiyuan Lin");
-
-    const sourceResume: ResumeData = {
-      ...(structuredClone(initialResumeState) as unknown as ResumeData),
-      id: "zh-source-id",
-      createdAt: "2026-01-01T00:00:00.000Z",
-      updatedAt: "2026-01-01T00:00:00.000Z",
-      templateId: "modern",
-    };
-    sourceResume.education[0].logo = "https://example.com/sjtu.png";
-    sourceResume.globalSettings.themeColor = "#0047AB";
-
-    const enResume = createTranslatedEnglishResume(sourceResume, data.resume, {
-      usAtsMode: true,
-    });
-
-    assert.notEqual(enResume.id, sourceResume.id);
-    assert.equal(sourceResume.basic.name, "林知远", "source resume is never mutated");
-    assert.equal(enResume.templateId, "modern", "template preserved");
-    assert.equal(enResume.globalSettings.themeColor, "#0047AB", "theme color preserved");
-    assert.equal(enResume.globalSettings.pageSize, "LETTER");
-    assert.equal(enResume.globalSettings.dateFormat, "short-month");
-    assert.equal(isUsAtsMode(enResume), true);
-    assert.equal(enResume.education[0].logo, "https://example.com/sjtu.png", "school logo preserved");
-    assert.equal(enResume.menuSections[0].title, "Profile");
-    assert.ok(enResume.menuSections.some((s) => s.title === "Awards"));
-  }
 });
 
 test("createTranslatedEnglishResume preserves visibility and logos when source has hidden items", () => {

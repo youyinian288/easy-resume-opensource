@@ -2,7 +2,7 @@ import { createFileRoute, redirect } from "@tanstack/react-router";
 import {
   detectLocaleFromHeaders,
   getPreferredLocale,
-} from "@/i18n/localeConfig";
+} from "@/i18n/runtime";
 
 function redirectToPreferredLocale(request: Request) {
   const url = new URL(request.url);

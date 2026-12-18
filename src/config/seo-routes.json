@@ -1,7 +1,10 @@
 {
-  "locales": ["zh", "en"],
+  "locales": ["zh", "en", "ja"],
+  "publicLocales": ["zh", "zh-hant", "en", "ja", "de", "fr"],
   "templates": [
     "classic",
+    "jakes-latex",
+    "career-hybrid",
     "modern",
     "left-right",
     "timeline",
@@ -9,22 +12,133 @@
     "elegant",
     "creative",
     "editorial",
-    "swiss"
+    "swiss",
+    "jp-rirekisho",
+    "jp-shokumukeirekisho",
+    "de-lebenslauf",
+    "de-anschreiben",
+    "fr-cv",
+    "fr-lettre-motivation"
   ],
   "features": [
-    "markdown-to-resume",
-    "pdf-resume-import",
+    "ats-resume-checker",
+    "regional-application-packet",
+    "ios-web-sync",
     "ai-resume-optimizer",
-    "free-no-login-resume"
+    "free-no-login-resume",
+    "mcp-agent-skill"
   ],
   "guides": [
     "ats-resume-guide",
     "star-method-resume",
     "fresh-graduate-resume",
     "tech-developer-resume",
-    "resume-pdf-export-tips"
+    "resume-pdf-export-tips",
+    "jis-rirekisho-guide"
   ],
   "solutions": ["student-resume", "developer-resume", "examples"],
-  "enSolutions": ["resume-builder", "cv-maker"],
-  "staticPages": ["about"]
+  "examples": [
+    "software-engineer",
+    "frontend-developer",
+    "backend-developer",
+    "product-manager",
+    "data-analyst",
+    "ui-ux-designer",
+    "marketing-manager",
+    "operations-specialist",
+    "finance-accountant",
+    "project-manager"
+  ],
+  "enSolutions": [
+    "resume-builder",
+    "cv-maker",
+    "free-ats-tools",
+    "zety-alternative",
+    "resume-io-alternative",
+    "canva-resume-ats",
+    "ats-parser-preview",
+    "canva-to-ats-resume",
+    "no-sign-up-resume-builder",
+    "one-time-payment-resume-builder",
+    "japanese-resume-builder",
+    "german-lebenslauf-builder",
+    "anonymize-resume-tool",
+    "jakes-resume-builder",
+    "canadian-resume-builder",
+    "australian-resume-builder",
+    "singapore-resume-builder",
+    "uk-cv-maker",
+    "guides/ats-pdf-parsing-benchmark-2026",
+    "alternatives/zety",
+    "alternatives/resume-io",
+    "alternatives/jobscan",
+    "alternatives/flowcv",
+    "alternatives/rezi",
+    "alternatives/teal",
+    "alternatives/novoresume",
+    "alternatives/enhancv",
+    "alternatives/canva-resume",
+    "alternatives/overleaf-resume"
+  ],
+  "staticPages": ["about"],
+  "regionalPages": {
+    "ja": [
+      "/security",
+      "/tokushoho",
+      "/tools/gakureki-calculator",
+      "/tools/photo-crop",
+      "/tools/sofujo",
+      "/guides/jis-vs-mhlw",
+      "/guides/convenience-store-print",
+      "/guides/safe-resume-tool-comparison",
+      "/guides/foreigner-rirekisho-guide",
+      "/guides/ai-resume-natural",
+      "/guides/resume-size-a4-b5",
+      "/rirekisho-shokumukeirekisho-sync"
+    ],
+    "zh-hant": [
+      "",
+      "/templates",
+      "/templates/classic",
+      "/templates/jp-rirekisho",
+      "/features/free-no-login-resume",
+      "/guides/ats-resume-guide"
+    ],
+    "de": [
+      "",
+      "/templates",
+      "/templates/de-lebenslauf",
+      "/templates/de-anschreiben",
+      "/features/regional-application-packet",
+      "/features/free-no-login-resume",
+      "/lebenslauf-ohne-abo",
+      "/alternatives/resume-io"
+    ],
+    "fr": [
+      "",
+      "/templates",
+      "/templates/fr-cv",
+      "/templates/fr-lettre-motivation",
+      "/features/regional-application-packet",
+      "/features/free-no-login-resume"
+    ]
+  },
+  "legacyRedirects": [
+    {
+      "from": "/zh/features/markdown-to-resume",
+      "to": "/zh/features/regional-application-packet"
+    },
+    {
+      "from": "/en/features/markdown-to-resume",
+      "to": "/en/features/regional-application-packet"
+    },
+    {
+      "from": "/zh/features/pdf-resume-import",
+      "to": "/zh/features/ios-web-sync"
+    },
+    {
+      "from": "/en/features/pdf-resume-import",
+      "to": "/en/features/ios-web-sync"
+    }
+  ]
 }

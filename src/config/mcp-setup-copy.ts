@@ -57,6 +57,7 @@ export const MCP_SETUP_COPY: Record<SeoCoreLocale, McpSetupCopy> = {
       { label: "Skills Discovery Index", href: `${SITE_URL}/.well-known/skills/index.json`, note: "Agent Skills RFC 自动发现索引" },
       { label: "A2A Agent Card", href: `${SITE_URL}/.well-known/agent-card.json`, note: "Agent2Agent 协议能力声明卡片" },
       { label: "llms.txt & llms-full.txt", href: `${SITE_URL}/llms-full.txt`, note: "面向大模型与 AI 搜索的结构化上下文全集（支持 Accept: text/markdown）" },
+      { label: "Glama MCP Connector", href: "https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume", note: "Glama 远程 MCP 目录收录页（Streamable HTTP · 免鉴权）" },
     ],
   },
   en: {
@@ -92,6 +93,7 @@ export const MCP_SETUP_COPY: Record<SeoCoreLocale, McpSetupCopy> = {
       { label: "Skills Discovery Index", href: `${SITE_URL}/.well-known/skills/index.json`, note: "RFC-style well-known skills index" },
       { label: "A2A Agent Card", href: `${SITE_URL}/.well-known/agent-card.json`, note: "Agent2Agent capability card with MCP & Skill extensions" },
       { label: "llms.txt & llms-full.txt", href: `${SITE_URL}/llms-full.txt`, note: "Full LLM context bundle (plus Accept: text/markdown & WebMCP)" },
+      { label: "Glama MCP Connector", href: "https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume", note: "Verified Glama remote MCP connector directory listing & health score" },
     ],
   },
   ja: {
@@ -127,6 +129,7 @@ export const MCP_SETUP_COPY: Record<SeoCoreLocale, McpSetupCopy> = {
       { label: "Skills Discovery Index", href: `${SITE_URL}/.well-known/skills/index.json`, note: "Agent Skills ディスカバリインデックス" },
       { label: "A2A Agent Card", href: `${SITE_URL}/.well-known/agent-card.json`, note: "Agent2Agent プロトコル対応カード" },
       { label: "llms.txt & llms-full.txt", href: `${SITE_URL}/llms-full.txt`, note: "LLM 向け統合コンテキスト（Accept: text/markdown・WebMCP 対応）" },
+      { label: "Glama MCP Connector", href: "https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume", note: "Glama リモート MCP コネクタ掲載ページ" },
     ],
   },
 };

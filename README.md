@@ -28,7 +28,10 @@ Connect ChatGPT, Claude Code, Cursor, Codex, Windsurf, or Antigravity with zero 
 - **Claude Code**: `claude mcp add --transport http easy-resume https://cv.oncebench.com/mcp`
 - **Install Agent Skill**: `npx skills add youyinian288/easy-resume-opensource` (or read [`SKILL.md`](./skills/easy-resume/SKILL.md) / `https://cv.oncebench.com/skill.md`)
 - **Discovery**: `/.well-known/mcp.json` · `/.well-known/agent-card.json` · `/.well-known/skills/index.json` · `/llms.txt` · `/llms-full.txt`
+- **Glama Directory**: [Glama MCP Connector](https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume) · [Glama MCP Server](https://glama.ai/mcp/servers/youyinian288/easy-resume-opensource)
 - **Full Guide**: [`docs/mcp.md`](./docs/mcp.md)
+
+[![EasyResume MCP connector](https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.youyinian288/easy-resume)
 
 ## 🛠️ Tech Stack
 
